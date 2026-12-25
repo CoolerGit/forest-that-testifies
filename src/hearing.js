@@ -72,6 +72,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
   const root = $('hearing');
   let index = 0, credibility = 100, picked = [], busy = false;
   const results = claims.map(() => null);
+  const record = claims.map(() => ({ held: [], broke: [] })); // what the brief reports for each claim
 
   // Ace Attorney style: the line types out; click the text box to finish it at once.
   const court = $('court');
@@ -229,9 +230,10 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     }
 
     results[index] = result.won;
+    record[index].held = result.standing;
+    record[index].broke.push(...result.attacks.filter((a) => a.broke).map((a) => a.card));
     renderNeeds(true);
     if (!result.won) setCred(-10);
-    const last = index === claims.length - 1;
     const v = $('hVerdict');
     v.hidden = false;
     v.className = `verdict panel ${result.won ? 'won' : 'lost'}`;
@@ -239,7 +241,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     $('hVText').textContent = result.won
       ? `The panel sides with the forest. Your evidence covered ${list(claim.needs.map(words))}.`
       : `The panel sides with the developer. Nothing left standing showed ${list(result.missing.map(words))}. Find it in the forest and come back.`;
-    say(result.won ? (last ? 'This is not over.' : "Fine. You won't be so lucky with the next one.") : 'As I said.', result.won ? 'hit' : 'smug');
+    say(result.won ? (results.every(Boolean) ? 'This is not over.' : "Fine. You won't be so lucky with the next one.") : 'As I said.', result.won ? 'hit' : 'smug');
     const actions = [];
     const btn = (text, primary, fn) => {
       const b = Object.assign(document.createElement('button'), { className: `btn${primary ? ' btn-primary' : ''}`, textContent: text });
@@ -251,8 +253,8 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
       $('hVText').textContent = 'Too much of your evidence broke under questioning. The case is over. Read the clues more carefully and try again.';
       say('I think we are done here.', 'smug');
       btn('Start again', true, () => location.reload());
-    } else if (result.won && last) btn('Write the brief', true, () => { root.hidden = true; onFinish({ results, credibility }); });
-    else if (result.won) btn('Next hearing', true, () => open(index + 1));
+    } else if (results.every(Boolean)) btn('Read the verdict', true, () => { root.hidden = true; onFinish({ record, credibility }); });
+    else if (result.won) btn('Next hearing', true, () => open(results.findIndex((r) => r !== true)));
     else {
       btn('Back to the forest', true, () => { root.hidden = true; onExit(); });
       if (cards.length) btn('Choose other cards', false, () => open(index));

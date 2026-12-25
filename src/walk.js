@@ -290,7 +290,7 @@ export function startWalk(evidence, { onHearing }) {
     requestAnimationFrame(frame);
   }
 
-  if (import.meta.env.DEV) window.__walk = { world, player, cam }; // test hook, stripped from builds
+  if (import.meta.env.DEV) window.__walk = { world, player, cam, examine }; // test hook, stripped from builds
 
   // Draw the first screen of tiles before the title card fades.
   tiles.ensure(tiles.range(cam.x - W / 2 / Z, cam.y - H / 2 / Z, cam.x + W / 2 / Z, cam.y + H / 2 / Z), 80);

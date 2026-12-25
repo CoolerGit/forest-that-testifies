@@ -174,6 +174,37 @@
     </div>
   </section>
 
+  <section class="ending" id="ending" hidden aria-labelledby="endTitle">
+    <div class="ending-inner">
+      <header class="end-head panel">
+        <p class="end-stamp" id="endStamp">Claims rejected</p>
+        <h2 class="end-title" id="endTitle">The forest stands</h2>
+        <p class="end-lede">You answered all three of the developer's claims with real plant records from Shah Alam Community Forest. Below is the brief your evidence makes. Print it, or save it as a PDF.</p>
+        <ul class="end-stats" id="endStats"></ul>
+        <div class="h-actions">
+          <button class="btn btn-primary btn-big" id="endPrint" type="button">Print or save the brief</button>
+          <button class="btn btn-big" id="endAgain" type="button">Play again</button>
+        </div>
+      </header>
+
+      <article class="brief" aria-labelledby="briefTitle">
+        <p class="b-kicker">Brief to the hearing panel, <span id="briefDate"></span></p>
+        <h2 id="briefTitle">The case for Shah Alam Community Forest</h2>
+        <p class="b-summary" id="briefSummary"></p>
+        <div id="briefClaims"></div>
+        <section class="b-broke" id="briefBroke">
+          <h3>Evidence withdrawn</h3>
+          <p>These cards broke under questioning and were not relied on.</p>
+          <ul id="briefBrokeList"></ul>
+        </section>
+        <section class="b-method">
+          <h3>Method and sources</h3>
+          <ul id="briefMethod"></ul>
+        </section>
+      </article>
+    </div>
+  </section>
+
   <div class="title" id="title">
     <div class="title-card panel">
       <h1>The Forest That Testifies</h1>
