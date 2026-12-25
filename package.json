@@ -7,6 +7,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "build:data": "node scripts/build-evidence.mjs",
+    "build:graph": "node scripts/build-casefile.mjs && graphify extract casefile --backend gemini --force && graphify cluster-only casefile --backend=gemini && node scripts/export-graph.mjs",
     "test": "node --test scripts/*.test.mjs"
   },
   "devDependencies": {

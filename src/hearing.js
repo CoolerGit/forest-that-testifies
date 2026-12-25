@@ -1,6 +1,7 @@
 // Hearing scene: the developer makes a claim, the player presents up to three cards, the rules decide.
 import { resolveHearing } from './rules.js';
 import { coach } from './coach.js';
+import { fieldNotes } from './graph.js';
 import { setRibbon, shownGrade, icon, mainPhoto } from './card.js';
 
 const $ = (id) => document.getElementById(id);
@@ -162,6 +163,8 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     $('hVerdict').hidden = true;
     $('hChoose').hidden = false;
     $('hTable').hidden = true; // the table appears when evidence is presented
+    $('hNotes').hidden = true;
+    $('hNotesBtn').setAttribute('aria-expanded', 'false');
     say(claim.text);
     setCred();
     renderTable();
@@ -259,6 +262,31 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     v.scrollIntoView({ block: 'nearest', behavior: reduced() ? 'auto' : 'smooth' });
     busy = false;
   }
+
+  // Field notes: Graphify paths from the claim, through what it needs, to the plants in your case file.
+  function renderNotes() {
+    const notes = fieldNotes(claims[index].id, cards.map((p) => p.species));
+    const box = $('hNotes');
+    box.replaceChildren(
+      Object.assign(document.createElement('p'), { className: 'notes-title', textContent: 'Field notes from the case graph' }),
+      ...notes.map((n) => {
+        const p = document.createElement('p');
+        p.className = n.inHand.length ? 'note-met' : 'note-gap';
+        const tag = Object.assign(document.createElement('strong'), { textContent: n.tag.replaceAll('-', ' ') });
+        p.append(tag, n.inHand.length
+          ? `: your case file links to it through ${list(n.inHand)}.`
+          : `: nothing in your case file links to it. In the forest, look for ${list(n.elsewhere.slice(0, 3)) || 'other plants'}.`);
+        return p;
+      }),
+      Object.assign(document.createElement('p'), { className: 'links-note', textContent: 'Paths found by Graphify. They show what a card claims to prove, not whether it will hold.' }),
+    );
+  }
+  $('hNotesBtn').onclick = () => {
+    const box = $('hNotes');
+    box.hidden = !box.hidden;
+    $('hNotesBtn').setAttribute('aria-expanded', String(!box.hidden));
+    if (!box.hidden) renderNotes();
+  };
 
   $('hPresent').onclick = present;
   $('hBack').onclick = () => { root.hidden = true; onExit(); };

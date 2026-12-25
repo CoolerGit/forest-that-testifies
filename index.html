@@ -55,6 +55,7 @@
         <p id="cardRole" class="role"></p>
         <p class="tags-label">What this card can prove</p>
         <ul id="cardTags" class="tags"></ul>
+        <div class="links" id="cardLinks"></div>
         <dl class="record">
           <dt>Record</dt><dd id="cardRecord"></dd>
           <dt>Position</dt><dd id="cardWhere"></dd>
@@ -207,8 +208,10 @@
           <p class="h-picked" id="hPicked"></p>
         </div>
         <ul class="hand" id="hHand"></ul>
+        <div class="notes" id="hNotes" hidden></div>
         <div class="h-actions">
           <button id="hPresent" class="btn btn-primary btn-big">Present evidence</button>
+          <button id="hNotesBtn" class="btn" type="button" aria-expanded="false" aria-controls="hNotes">Field notes</button>
           <button id="hBack" class="btn">Back to the forest</button>
         </div>
       </div>

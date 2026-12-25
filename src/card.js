@@ -1,5 +1,6 @@
 // Evidence card (native <dialog>) and the case file tray. All record text goes in via textContent.
 import { coach, coached } from './coach.js';
+import { connected } from './graph.js';
 const $ = (id) => document.getElementById(id);
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const EASE = 'cubic-bezier(.2,.8,.2,1)';
@@ -117,6 +118,19 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
     li.textContent = t.replaceAll('-', ' ');
     return li;
   }));
+  // Connected evidence from the Graphify case graph.
+  const links = connected(plant.species);
+  const words2 = (xs) => (xs.length <= 3 ? xs.join(', ') : `${xs.slice(0, 3).join(', ')} and ${xs.length - 3} more`);
+  $('cardLinks').replaceChildren(...(links.length ? [
+    Object.assign(document.createElement('p'), { className: 'links-title', textContent: 'Connected in the case graph' }),
+    ...links.map((l) => {
+      const p = document.createElement('p');
+      const b = Object.assign(document.createElement('strong'), { textContent: l.tag.replaceAll('-', ' ') });
+      p.append(b, `: also shown by ${words2(l.others)}`);
+      return p;
+    }),
+    (() => { const p = Object.assign(document.createElement('p'), { className: 'links-note' }); p.append('Links inferred by Graphify from the case notes. ', link('Open the case graph', '/case-graph.html')); return p; })(),
+  ] : []));
   const acc = plant.uncertaintyM == null ? 'accuracy not recorded' : `accurate to ${Math.round(plant.uncertaintyM)} m`;
   $('cardRecord').replaceChildren(link(`GBIF ${plant.gbifId}`, `https://www.gbif.org/occurrence/${plant.gbifId}`),
     `, ${words(plant.basisOfRecord)}${plant.recordedBy ? ` by ${plant.recordedBy}` : ''}, ${date(plant.eventDate)}, ${acc}`);

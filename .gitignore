@@ -9,3 +9,6 @@ __pycache__/
 .venv/
 data/raw/
 .DS_Store
+casefile/graphify-out/cache/
+casefile/graphify-out/manifest.json
+casefile/graphify-out/2026-*/
