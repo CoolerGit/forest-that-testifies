@@ -88,13 +88,15 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     });
   }
   $('textbox').onclick = () => typing?.finish();
-  function burst(text) {
+  // Ace Attorney style interjection: the whole stage stops for one shout, then the line types out.
+  async function burst(text) {
     if (reduced()) return;
     $('burstText').textContent = text;
     court.classList.remove('burst', 'shake');
     void court.offsetWidth;
     court.classList.add('burst', 'shake');
-    setTimeout(() => court.classList.remove('burst'), 900);
+    await wait(750);
+    court.classList.remove('burst');
   }
 
   function setCred(delta = 0) {
@@ -157,9 +159,6 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
       li.setAttribute('aria-label', `Hearing ${k + 1}${results[k] ? ', won' : k === i ? ', current' : ''}`);
       return li;
     }));
-    $('hClaimSrc').replaceChildren(claim.paraphrase, ' ', Object.assign(document.createElement('a'), {
-      href: claim.sources[0], textContent: 'Read the report', target: '_blank', rel: 'noopener noreferrer',
-    }));
     $('hVerdict').hidden = true;
     $('hChoose').hidden = false;
     $('hTable').hidden = true; // the table appears when evidence is presented
@@ -207,7 +206,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     await wait(300);
     for (const { card, broke } of result.attacks) {
       const el = table.querySelector(`[data-gbif="${card.gbifId}"]`);
-      if (broke) burst(card.grade === 'trap' ? 'Not native!' : 'Says who?');
+      if (broke) await burst(card.grade === 'trap' ? 'Not native!' : 'Says who?');
       await say(attackLine(card), broke ? 'point' : 'hit');
       await wait(250);
       if (!reduced()) el.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-10px) rotate(-2deg)' }, { transform: 'translateX(10px) rotate(2deg)' }, { transform: 'none' }], { duration: 300 });
