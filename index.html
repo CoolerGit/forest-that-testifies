@@ -23,6 +23,8 @@
   </div>
 
   <p class="hud hud-hint panel" id="hint"></p>
+  <button class="hud hud-guide btn" id="openGuide" type="button">Field guide</button>
+  <div class="hud coach panel" id="coach" data-at="top" hidden role="status"></div>
 
   <section class="hud hud-case panel" aria-label="Case file">
     <p class="case-count" id="caseCount"></p>
@@ -46,6 +48,7 @@
         <figcaption id="cardCredit"></figcaption>
       </figure>
       <div class="card-body">
+        <div class="coach coach-inline" id="cardCoach" hidden role="status"></div>
         <h2 id="cardName" class="binomial"></h2>
         <p id="cardFamily" class="family"></p>
         <p id="cardReason" class="reason"></p>
@@ -74,6 +77,39 @@
     </div>
   </dialog>
 
+ <dialog id="guide" class="card guide" aria-labelledby="guideTitle">
+    <div class="guide-body">
+      <h2 id="guideTitle" tabindex="-1" autofocus>Field guide</h2>
+      <section>
+        <h3>Your goal</h3>
+        <p>A road is being built through Shah Alam Community Forest. At the hearing, the developer argues three claims about why that harms nothing. Walk the forest, collect real plant records as evidence, and use them to reject each claim.</p>
+      </section>
+      <section>
+        <h3>How cards are graded</h3>
+        <p>Every card stays <strong>ungraded</strong> until you present it at the hearing. Its real grade comes from the facts printed on it:</p>
+        <ul class="grades">
+          <li><span class="stamp-chip stamp-observed" data-grade="observed">Observed</span><span>Native, with a published source, located to 100 m or better, and photographed within 250 m of the road. <strong>Holds.</strong></span></li>
+          <li><span class="stamp-chip stamp-cited" data-grade="cited">Cited</span><span>Native, with a published source and a precise location, but farther from the road or without its own photo. <strong>Holds.</strong></span></li>
+          <li><span class="stamp-chip stamp-inferred" data-grade="inferred">Inferred</span><span>No published source for its role, or a location worse than 100 m or never recorded. <strong>Breaks.</strong></span></li>
+          <li><span class="stamp-chip stamp-trap" data-grade="trap">Trap</span><span>Not native to Peninsular Malaysia: introduced, invasive or planted. It says nothing about the wild forest. <strong>Breaks.</strong></span></li>
+        </ul>
+      </section>
+      <section>
+        <h3>Clues on every card</h3>
+        <p><strong>Status</strong> tells you if it is native. <strong>Record</strong> shows how accurately its location was recorded. <strong>Position</strong> gives its distance from the road. <strong>Source</strong> shows whether anyone has published what it does here.</p>
+      </section>
+      <section>
+        <h3>The hearing</h3>
+        <p>Each claim lists what you must show, such as canopy or understory. Pick up to three cards that cover it. The developer attacks your weakest card first and keeps going until one holds. Cards that break leave your case file for good. You win the hearing if the cards still standing cover the whole checklist. Lose, and you can go back to the forest for better evidence.</p>
+      </section>
+      <section>
+        <h3>Credibility</h3>
+        <p>You start at 100%. Each card that breaks costs 15 points and each lost hearing costs 10. Your final credibility is printed on the brief. If it reaches 0%, the panel stops listening and the case is over.</p>
+      </section>
+      <button class="btn btn-primary" id="closeGuide" type="button">Back to the game</button>
+    </div>
+  </dialog>
+
   <dialog id="lightbox" class="lightbox" aria-label="Enlarged photo">
     <img id="lbImg" alt="">
     <div class="lb-bar">
@@ -92,6 +128,7 @@
           <div class="meter"><div id="hCred"></div></div>
           <span id="hCredText"></span>
         </div>
+        <button class="btn" id="hGuide" type="button">Field guide</button>
       </header>
 
       <div class="dev">
@@ -108,6 +145,8 @@
           <p class="dev-src" id="hClaimSrc"></p>
         </div>
       </div>
+
+      <div class="coach coach-inline" id="hCoach" hidden role="status"></div>
 
       <div class="h-needs">
         <span>To answer this claim, show</span>
@@ -141,7 +180,10 @@
       <h1>The Forest That Testifies</h1>
       <p class="title-lede">A road is being built through Shah Alam Community Forest. Walk it before the hearing, and collect the plants that prove what the road would destroy.</p>
       <p class="title-fine">Every marked plant is a real GBIF record, placed at the coordinates where someone recorded it.</p>
-      <button class="btn btn-primary btn-big" id="start">Start walking</button>
+      <div class="title-actions">
+        <button class="btn btn-primary btn-big" id="start">Start walking</button>
+        <button class="btn btn-big" id="titleGuide" type="button">How to play</button>
+      </div>
     </div>
   </div>
 

@@ -59,6 +59,7 @@ const streams = around.filter((w) => w.tags.waterway).map((w) => ({ name: w.tags
 
 const roles = (await exists('data/roles.json')) ? JSON.parse(await readFile('data/roles.json', 'utf8')) : [];
 const roleOf = new Map(roles.map((r) => [r.species, r]));
+const malay = (await exists('data/malay.json')) ? JSON.parse(await readFile('data/malay.json', 'utf8')) : {};
 
 // Native status in Peninsular Malaysia (TDWG region MLY, "Malaya") from Kew's World Checklist of Vascular Plants, served by GBIF.
 const WCVP = 'f382f0ce-323a-4091-bb9f-add557f3a9a2';
@@ -94,7 +95,7 @@ for (const rec of records) {
   const g = gradeRecord(rec, road, role);
   if (g.distanceM > WORLD_M) continue;
   plants.push({
-    gbifId: rec.key, speciesKey: rec.speciesKey, species: rec.species, family: rec.family, vernacular: rec.vernacularName || null,
+    gbifId: rec.key, speciesKey: rec.speciesKey, species: rec.species, malay: malay[rec.species] || null, family: rec.family, vernacular: rec.vernacularName || null,
     lon: rec.decimalLongitude, lat: rec.decimalLatitude, eventDate: rec.eventDate?.slice(0, 10) || null,
     basisOfRecord: rec.basisOfRecord, recordedBy: rec.recordedBy || null,
     insideForest: insideEdges([rec.decimalLongitude, rec.decimalLatitude], boundaryEdges),

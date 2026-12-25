@@ -124,6 +124,31 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 
 .fly { position: fixed; z-index: 10; border: var(--border); background: var(--label) center / cover; transform-origin: 0 0; pointer-events: none; }
 
+/* Tutorial notes and Field guide */
+.coach { max-width: 420px; padding: var(--s4); display: grid; gap: var(--s2); justify-items: start; background: var(--label); color: var(--ink); }
+.coach[hidden] { display: none; }
+.coach[data-at="top"] { top: var(--s4); left: 50%; transform: translateX(-50%); width: min(420px, calc(100vw - 32px)); }
+.coach[data-at="map"] { top: 252px; right: var(--s4); width: min(340px, calc(100vw - 32px)); }
+.coach[data-at="case"] { bottom: 124px; left: 50%; transform: translateX(-50%); width: min(420px, calc(100vw - 32px)); }
+.coach-inline { max-width: none; margin-bottom: var(--s4); border: var(--border); border-radius: var(--radius); box-shadow: var(--shadow); background: var(--paper); }
+.coach-title { font-weight: 700; }
+.coach-text { line-height: 1.45; }
+.coach-btn { padding: var(--s2) var(--s4); }
+.record dt { align-self: start; }
+.record.teach dt { background: var(--fern); padding: 0 var(--s1); border-radius: 4px; box-shadow: 2px 2px 0 var(--ink); }
+.hud-guide { top: var(--s4); right: calc(var(--s4) + 224px); padding: var(--s2) var(--s3); }
+.title-actions { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s6); }
+.title .title-actions .btn-big { margin-top: 0; }
+.guide { max-width: min(720px, calc(100vw - 32px)); }
+.guide-body { padding: var(--s6); display: grid; gap: var(--s4); justify-items: start; }
+.guide h2 { font: 700 var(--t31)/1.1 var(--ui); }
+.guide h3 { font: 700 var(--t20)/1.2 var(--ui); }
+.guide section { display: grid; gap: var(--s2); }
+.grades { display: grid; gap: var(--s3); padding: 0; list-style: none; }
+.grades li { display: grid; grid-template-columns: 130px 1fr; gap: var(--s3); align-items: start; }
+.stamp-chip { display: inline-flex; align-items: center; gap: var(--s1); padding: 2px var(--s2); border: 2px solid; border-radius: 6px; font: 700 var(--t13)/1.4 var(--ui); letter-spacing: .08em; text-transform: uppercase; }
+.stamp-chip svg { width: 14px; height: 14px; }
+
 /* Hearing */
 .hearing { position: fixed; inset: 0; z-index: 4; overflow: auto; background: radial-gradient(ellipse at 50% 30%, color-mix(in srgb, var(--ink) 45%, transparent), color-mix(in srgb, var(--ink) 85%, transparent)); backdrop-filter: blur(8px) saturate(1.1); -webkit-backdrop-filter: blur(8px) saturate(1.1); }
 .hearing[hidden] { display: none; }
@@ -222,6 +247,10 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
   .hud-place { padding: var(--s2) var(--s3); }
   .place-name { font-size: var(--t16); }
   .hud-map { display: none; }
+  .hud-guide { right: var(--s4); top: var(--s4); }
+  .hud-place { max-width: calc(100vw - 150px); }
+  .coach[data-at="map"] { top: 120px; }
+  .grades li { grid-template-columns: 1fr; }
   .hud-hint { top: 112px; max-width: calc(100vw - 32px); font-size: var(--t13); }
   .hud-case { flex-wrap: wrap; justify-content: center; width: calc(100vw - 32px); gap: var(--s2); }
   .slots li { width: 44px; height: 44px; }

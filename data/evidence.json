@@ -20843,6 +20843,10 @@
    "gbifId": 4954255760,
    "speciesKey": 3116842,
    "species": "Sphagneticola trilobata",
+   "malay": {
+    "name": "Wedelia",
+    "url": "https://www.mybis.gov.my/sp/39389"
+   },
    "family": "Asteraceae",
    "vernacular": null,
    "lon": 101.476572,
@@ -20881,6 +20885,10 @@
    "gbifId": 6519454625,
    "speciesKey": 7262575,
    "species": "Ficus grossularioides",
+   "malay": {
+    "name": "Ara Perak",
+    "url": "https://www.mybis.gov.my/sp/16496"
+   },
    "family": "Moraceae",
    "vernacular": null,
    "lon": 101.47656,
@@ -20919,6 +20927,10 @@
    "gbifId": 6273488670,
    "speciesKey": 3190712,
    "species": "Nepenthes mirabilis",
+   "malay": {
+    "name": "Periuk Kera",
+    "url": "https://www.mybis.gov.my/sp/27966"
+   },
    "family": "Nepenthaceae",
    "vernacular": null,
    "lon": 101.47656,
@@ -20957,6 +20969,10 @@
    "gbifId": 6578835845,
    "speciesKey": 2870238,
    "species": "Amydrium medium",
+   "malay": {
+    "name": "Sarkat Gajah",
+    "url": "https://www.mybis.gov.my/sp/23314"
+   },
    "family": "Araceae",
    "vernacular": null,
    "lon": 101.47656,
@@ -20998,6 +21014,10 @@
    "gbifId": 6579913798,
    "speciesKey": 3074130,
    "species": "Macaranga gigantea",
+   "malay": {
+    "name": "Mahang Gajah",
+    "url": "https://www.mybis.gov.my/spimg/677"
+   },
    "family": "Euphorbiaceae",
    "vernacular": null,
    "lon": 101.47656,
@@ -21050,6 +21070,10 @@
    "gbifId": 5216473145,
    "speciesKey": 3152036,
    "species": "Muntingia calabura",
+   "malay": {
+    "name": "Buah Ceri",
+    "url": "https://www.mybis.gov.my/art/193"
+   },
    "family": "Muntingiaceae",
    "vernacular": null,
    "lon": 101.47656,
@@ -21088,6 +21112,10 @@
    "gbifId": 5217321164,
    "speciesKey": 7309306,
    "species": "Vitex pinnata",
+   "malay": {
+    "name": "Leban Tanduk",
+    "url": "https://studentrepo.iium.edu.my/server/api/core/bitstreams/7ebd97f7-728b-4fc1-a349-0b284d2bbab2/content#page=108"
+   },
    "family": "Lamiaceae",
    "vernacular": null,
    "lon": 101.47656,
@@ -21136,6 +21164,10 @@
    "gbifId": 5229984008,
    "speciesKey": 2928531,
    "species": "Ipomoea cairica",
+   "malay": {
+    "name": "Bunga Seri Pagi",
+    "url": "https://www.mybis.gov.my/sp/2106"
+   },
    "family": "Convolvulaceae",
    "vernacular": null,
    "lon": 101.47656,
@@ -21168,6 +21200,10 @@
    "gbifId": 6441139741,
    "speciesKey": 5383897,
    "species": "Dillenia suffruticosa",
+   "malay": {
+    "name": "Simpoh Air",
+    "url": "https://www.mybis.gov.my/sp/33560"
+   },
    "family": "Dilleniaceae",
    "vernacular": null,
    "lon": 101.47656,
@@ -21208,6 +21244,10 @@
    "gbifId": 6442070027,
    "speciesKey": 3074130,
    "species": "Macaranga gigantea",
+   "malay": {
+    "name": "Mahang Gajah",
+    "url": "https://www.mybis.gov.my/spimg/677"
+   },
    "family": "Euphorbiaceae",
    "vernacular": null,
    "lon": 101.47656,
@@ -21257,6 +21297,7 @@
    "gbifId": 4987436059,
    "speciesKey": 5391861,
    "species": "Bidens alba",
+   "malay": null,
    "family": "Asteraceae",
    "vernacular": null,
    "lon": 101.47656,
@@ -21296,6 +21337,7 @@
    "gbifId": 4987840726,
    "speciesKey": 5391861,
    "species": "Bidens alba",
+   "malay": null,
    "family": "Asteraceae",
    "vernacular": null,
    "lon": 101.476528,
@@ -21335,6 +21377,10 @@
    "gbifId": 6441321574,
    "speciesKey": 3074130,
    "species": "Macaranga gigantea",
+   "malay": {
+    "name": "Mahang Gajah",
+    "url": "https://www.mybis.gov.my/spimg/677"
+   },
    "family": "Euphorbiaceae",
    "vernacular": null,
    "lon": 101.476663,
@@ -21384,6 +21430,7 @@
    "gbifId": 6320252919,
    "speciesKey": 2953091,
    "species": "Phanera semibifida",
+   "malay": null,
    "family": "Fabaceae",
    "vernacular": null,
    "lon": 101.48305,
@@ -21423,6 +21470,10 @@
    "gbifId": 6498631750,
    "speciesKey": 3074130,
    "species": "Macaranga gigantea",
+   "malay": {
+    "name": "Mahang Gajah",
+    "url": "https://www.mybis.gov.my/spimg/677"
+   },
    "family": "Euphorbiaceae",
    "vernacular": null,
    "lon": 101.48044,
@@ -21472,6 +21523,10 @@
    "gbifId": 5168180465,
    "speciesKey": 2757900,
    "species": "Globba pendula",
+   "malay": {
+    "name": "Meroyan Tinggal",
+    "url": "https://www.mybis.gov.my/sp/37727"
+   },
    "family": "Zingiberaceae",
    "vernacular": null,
    "lon": 101.478852,
@@ -21511,6 +21566,10 @@
    "gbifId": 3005148726,
    "speciesKey": 9404220,
    "species": "Miconia crenata",
+   "malay": {
+    "name": "Senduduk bulu",
+    "url": "https://fiat.umk.edu.my/download/download/ABSTRACT%20BOOK%204th%20UGS%202025%20_final%20version_pdf.pdf#page=118"
+   },
    "family": "Melastomataceae",
    "vernacular": null,
    "lon": 101.476469,
@@ -21549,6 +21608,7 @@
    "gbifId": 6147471224,
    "speciesKey": 3623176,
    "species": "Trichosanthes scabra",
+   "malay": null,
    "family": "Cucurbitaceae",
    "vernacular": null,
    "lon": 101.480608,
@@ -21587,6 +21647,10 @@
    "gbifId": 4980457800,
    "speciesKey": 3188511,
    "species": "Melastoma malabathricum",
+   "malay": {
+    "name": "Senduduk",
+    "url": "https://www.mybis.gov.my/sp/27643"
+   },
    "family": "Melastomataceae",
    "vernacular": null,
    "lon": 101.47664,
@@ -21625,6 +21689,10 @@
    "gbifId": 4028803886,
    "speciesKey": 3033999,
    "species": "Cassytha filiformis",
+   "malay": {
+    "name": "Camar Batu",
+    "url": "https://www.mybis.gov.my/sp/12989"
+   },
    "family": "Lauraceae",
    "vernacular": null,
    "lon": 101.483233,
@@ -21666,6 +21734,10 @@
    "gbifId": 3956296891,
    "speciesKey": 12262828,
    "species": "Nephrolepis biserrata",
+   "malay": {
+    "name": "Paku Larat",
+    "url": "https://asb.edu.my/wp-content/uploads/2024/03/5.-PANDUAN-BERGAMBAR-RUMPUT-RUMPAI-AM-compressed.pdf#page=1"
+   },
    "family": "Nephrolepidaceae",
    "vernacular": null,
    "lon": 101.476684,
@@ -21707,6 +21779,10 @@
    "gbifId": 6934460858,
    "speciesKey": 2732470,
    "species": "Eugeissona tristis",
+   "malay": {
+    "name": "Bertam",
+    "url": "https://www.mybis.gov.my/sp/39599"
+   },
    "family": "Arecaceae",
    "vernacular": null,
    "lon": 101.47713,
@@ -21745,6 +21821,10 @@
    "gbifId": 2648113389,
    "speciesKey": 3173254,
    "species": "Asystasia gangetica",
+   "malay": {
+    "name": "Rumput Israel",
+    "url": "https://umpir.ump.edu.my/id/eprint/12664/1/FKKSA%20-%20NUR%20FATIHAH%20HANAFI%20-%20CD%209576.pdf#page=14"
+   },
    "family": "Acanthaceae",
    "vernacular": null,
    "lon": 101.476983,
@@ -21786,6 +21866,10 @@
    "gbifId": 3956706431,
    "speciesKey": 12262828,
    "species": "Nephrolepis biserrata",
+   "malay": {
+    "name": "Paku Larat",
+    "url": "https://asb.edu.my/wp-content/uploads/2024/03/5.-PANDUAN-BERGAMBAR-RUMPUT-RUMPAI-AM-compressed.pdf#page=1"
+   },
    "family": "Nephrolepidaceae",
    "vernacular": null,
    "lon": 101.476474,
@@ -21827,6 +21911,10 @@
    "gbifId": 3112301899,
    "speciesKey": 9404220,
    "species": "Miconia crenata",
+   "malay": {
+    "name": "Senduduk bulu",
+    "url": "https://fiat.umk.edu.my/download/download/ABSTRACT%20BOOK%204th%20UGS%202025%20_final%20version_pdf.pdf#page=118"
+   },
    "family": "Melastomataceae",
    "vernacular": null,
    "lon": 101.476928,
@@ -21865,6 +21953,10 @@
    "gbifId": 3952077468,
    "speciesKey": 3152253,
    "species": "Urena lobata",
+   "malay": {
+    "name": "Pepulut",
+    "url": "https://www.mybis.gov.my/art/397"
+   },
    "family": "Malvaceae",
    "vernacular": null,
    "lon": 101.476946,
@@ -21907,6 +21999,10 @@
    "gbifId": 2283178202,
    "speciesKey": 9404220,
    "species": "Miconia crenata",
+   "malay": {
+    "name": "Senduduk bulu",
+    "url": "https://fiat.umk.edu.my/download/download/ABSTRACT%20BOOK%204th%20UGS%202025%20_final%20version_pdf.pdf#page=118"
+   },
    "family": "Melastomataceae",
    "vernacular": null,
    "lon": 101.480533,
@@ -21945,6 +22041,7 @@
    "gbifId": 4935877867,
    "speciesKey": 5304684,
    "species": "Dracaena maingayi",
+   "malay": null,
    "family": "Asparagaceae",
    "vernacular": null,
    "lon": 101.482676,
@@ -21977,6 +22074,10 @@
    "gbifId": 4945666359,
    "speciesKey": 2735117,
    "species": "Cocos nucifera",
+   "malay": {
+    "name": "Kelapa",
+    "url": "https://mdc.mima.gov.my/id/eprint/647/2/884.pdf#page=174"
+   },
    "family": "Arecaceae",
    "vernacular": null,
    "lon": 101.481424,
@@ -22015,6 +22116,7 @@
    "gbifId": 4116096338,
    "speciesKey": 5301026,
    "species": "Burmannia coelestis",
+   "malay": null,
    "family": "Burmanniaceae",
    "vernacular": null,
    "lon": 101.483449,
@@ -22051,6 +22153,7 @@
    "gbifId": 6519948480,
    "speciesKey": 5569655,
    "species": "Ficus kerkhovenii",
+   "malay": null,
    "family": "Moraceae",
    "vernacular": null,
    "lon": 101.482131,
@@ -22089,6 +22192,10 @@
    "gbifId": 3032091703,
    "speciesKey": 2956947,
    "species": "Senna alata",
+   "malay": {
+    "name": "Gelenggang",
+    "url": "https://www.mybis.gov.my/sp/8846"
+   },
    "family": "Fabaceae",
    "vernacular": null,
    "lon": 101.482319,
@@ -22127,6 +22234,7 @@
    "gbifId": 3416026553,
    "speciesKey": 7461147,
    "species": "Codonoboea quinquevulnera",
+   "malay": null,
    "family": "Gesneriaceae",
    "vernacular": null,
    "lon": 101.478363,
@@ -22175,6 +22283,7 @@
    "gbifId": 6352851863,
    "speciesKey": 3153679,
    "species": "Magnolia villosa",
+   "malay": null,
    "family": "Magnoliaceae",
    "vernacular": null,
    "lon": 101.480433,
@@ -22227,6 +22336,10 @@
    "gbifId": 3956351795,
    "speciesKey": 2979091,
    "species": "Acacia mangium",
+   "malay": {
+    "name": "Akasia",
+    "url": "https://www.mybis.gov.my/art/886"
+   },
    "family": "Fabaceae",
    "vernacular": null,
    "lon": 101.484207,
@@ -22268,6 +22381,10 @@
    "gbifId": 4126925795,
    "speciesKey": 5414375,
    "species": "Ardisia elliptica",
+   "malay": {
+    "name": "Mata Pelanduk",
+    "url": "https://www.mybis.gov.my/sp/12092"
+   },
    "family": "Primulaceae",
    "vernacular": null,
    "lon": 101.473844,
@@ -22306,6 +22423,10 @@
    "gbifId": 5133545126,
    "speciesKey": 5577338,
    "species": "Pometia pinnata",
+   "malay": {
+    "name": "Kasai",
+    "url": "https://www.mybis.gov.my/art/233"
+   },
    "family": "Sapindaceae",
    "vernacular": null,
    "lon": 101.489297,
@@ -22346,6 +22467,7 @@
    "gbifId": 3415510301,
    "speciesKey": 2953091,
    "species": "Phanera semibifida",
+   "malay": null,
    "family": "Fabaceae",
    "vernacular": null,
    "lon": 101.47667,
@@ -22385,6 +22507,10 @@
    "gbifId": 6320250777,
    "speciesKey": 2732470,
    "species": "Eugeissona tristis",
+   "malay": {
+    "name": "Bertam",
+    "url": "https://www.mybis.gov.my/sp/39599"
+   },
    "family": "Arecaceae",
    "vernacular": null,
    "lon": 101.476705,
@@ -22423,6 +22549,10 @@
    "gbifId": 4982294942,
    "speciesKey": 7391915,
    "species": "Calophyllum pulcherrimum",
+   "malay": {
+    "name": "Bintangor Gasing",
+    "url": "https://www.mybis.gov.my/sp/32987"
+   },
    "family": "Calophyllaceae",
    "vernacular": null,
    "lon": 101.479598,
@@ -22470,6 +22600,10 @@
    "gbifId": 3112338893,
    "speciesKey": 2979091,
    "species": "Acacia mangium",
+   "malay": {
+    "name": "Akasia",
+    "url": "https://www.mybis.gov.my/art/886"
+   },
    "family": "Fabaceae",
    "vernacular": null,
    "lon": 101.473738,
@@ -22508,6 +22642,10 @@
    "gbifId": 5936181163,
    "speciesKey": 3082081,
    "species": "Baccaurea parviflora",
+   "malay": {
+    "name": "Asam Tambun",
+    "url": "https://www.mybis.gov.my/sp/31429"
+   },
    "family": "Phyllanthaceae",
    "vernacular": null,
    "lon": 101.480985,
@@ -22546,6 +22684,10 @@
    "gbifId": 6519664778,
    "speciesKey": 3702049,
    "species": "Nepenthes gracilis",
+   "malay": {
+    "name": "Periuk Kera",
+    "url": "https://www.mybis.gov.my/sp/15206"
+   },
    "family": "Nepenthaceae",
    "vernacular": null,
    "lon": 101.486337,
@@ -22585,6 +22727,10 @@
    "gbifId": 6933929367,
    "speciesKey": 2732470,
    "species": "Eugeissona tristis",
+   "malay": {
+    "name": "Bertam",
+    "url": "https://www.mybis.gov.my/sp/39599"
+   },
    "family": "Arecaceae",
    "vernacular": null,
    "lon": 101.472694,
@@ -22623,6 +22769,10 @@
    "gbifId": 3952112685,
    "speciesKey": 3188511,
    "species": "Melastoma malabathricum",
+   "malay": {
+    "name": "Senduduk",
+    "url": "https://www.mybis.gov.my/sp/27643"
+   },
    "family": "Melastomataceae",
    "vernacular": null,
    "lon": 101.474577,
@@ -22664,6 +22814,10 @@
    "gbifId": 6320996663,
    "speciesKey": 2732470,
    "species": "Eugeissona tristis",
+   "malay": {
+    "name": "Bertam",
+    "url": "https://www.mybis.gov.my/sp/39599"
+   },
    "family": "Arecaceae",
    "vernacular": null,
    "lon": 101.477023,
@@ -22702,6 +22856,10 @@
    "gbifId": 3951935733,
    "speciesKey": 12262828,
    "species": "Nephrolepis biserrata",
+   "malay": {
+    "name": "Paku Larat",
+    "url": "https://asb.edu.my/wp-content/uploads/2024/03/5.-PANDUAN-BERGAMBAR-RUMPUT-RUMPAI-AM-compressed.pdf#page=1"
+   },
    "family": "Nephrolepidaceae",
    "vernacular": null,
    "lon": 101.472468,
@@ -22743,6 +22901,10 @@
    "gbifId": 3953170638,
    "speciesKey": 12262828,
    "species": "Nephrolepis biserrata",
+   "malay": {
+    "name": "Paku Larat",
+    "url": "https://asb.edu.my/wp-content/uploads/2024/03/5.-PANDUAN-BERGAMBAR-RUMPUT-RUMPAI-AM-compressed.pdf#page=1"
+   },
    "family": "Nephrolepidaceae",
    "vernacular": null,
    "lon": 101.472468,
@@ -22784,6 +22946,10 @@
    "gbifId": 3954976181,
    "speciesKey": 12262828,
    "species": "Nephrolepis biserrata",
+   "malay": {
+    "name": "Paku Larat",
+    "url": "https://asb.edu.my/wp-content/uploads/2024/03/5.-PANDUAN-BERGAMBAR-RUMPUT-RUMPAI-AM-compressed.pdf#page=1"
+   },
    "family": "Nephrolepidaceae",
    "vernacular": null,
    "lon": 101.472468,
@@ -22825,6 +22991,10 @@
    "gbifId": 1990504241,
    "speciesKey": 3033999,
    "species": "Cassytha filiformis",
+   "malay": {
+    "name": "Camar Batu",
+    "url": "https://www.mybis.gov.my/sp/12989"
+   },
    "family": "Lauraceae",
    "vernacular": null,
    "lon": 101.487196,
@@ -22863,6 +23033,10 @@
    "gbifId": 2422823626,
    "speciesKey": 3074130,
    "species": "Macaranga gigantea",
+   "malay": {
+    "name": "Mahang Gajah",
+    "url": "https://www.mybis.gov.my/spimg/677"
+   },
    "family": "Euphorbiaceae",
    "vernacular": null,
    "lon": 101.487196,
@@ -22912,6 +23086,7 @@
    "gbifId": 4116472332,
    "speciesKey": 5301026,
    "species": "Burmannia coelestis",
+   "malay": null,
    "family": "Burmanniaceae",
    "vernacular": null,
    "lon": 101.487196,
@@ -22948,6 +23123,10 @@
    "gbifId": 3951915417,
    "speciesKey": 8190743,
    "species": "Murraya paniculata",
+   "malay": {
+    "name": "Kemuning",
+    "url": "https://www.mybis.gov.my/art/214"
+   },
    "family": "Rutaceae",
    "vernacular": null,
    "lon": 101.473975,
@@ -22987,6 +23166,10 @@
    "gbifId": 3384195854,
    "speciesKey": 9404220,
    "species": "Miconia crenata",
+   "malay": {
+    "name": "Senduduk bulu",
+    "url": "https://fiat.umk.edu.my/download/download/ABSTRACT%20BOOK%204th%20UGS%202025%20_final%20version_pdf.pdf#page=118"
+   },
    "family": "Melastomataceae",
    "vernacular": null,
    "lon": 101.471718,
@@ -23025,6 +23208,10 @@
    "gbifId": 2294409409,
    "speciesKey": 5275373,
    "species": "Dicranopteris linearis",
+   "malay": {
+    "name": "Resam",
+    "url": "https://www.mybis.gov.my/sp/21273"
+   },
    "family": "Gleicheniaceae",
    "vernacular": null,
    "lon": 101.483435,
@@ -23064,6 +23251,10 @@
    "gbifId": 2235532278,
    "speciesKey": 5275373,
    "species": "Dicranopteris linearis",
+   "malay": {
+    "name": "Resam",
+    "url": "https://www.mybis.gov.my/sp/21273"
+   },
    "family": "Gleicheniaceae",
    "vernacular": null,
    "lon": 101.483455,
@@ -23103,6 +23294,10 @@
    "gbifId": 2236209755,
    "speciesKey": 9404220,
    "species": "Miconia crenata",
+   "malay": {
+    "name": "Senduduk bulu",
+    "url": "https://fiat.umk.edu.my/download/download/ABSTRACT%20BOOK%204th%20UGS%202025%20_final%20version_pdf.pdf#page=118"
+   },
    "family": "Melastomataceae",
    "vernacular": null,
    "lon": 101.483394,
@@ -23141,6 +23336,10 @@
    "gbifId": 5007006328,
    "speciesKey": 2868332,
    "species": "Epipremnum giganteum",
+   "malay": {
+    "name": "Akar Resdung",
+    "url": "https://www.mybis.gov.my/sp/13531"
+   },
    "family": "Araceae",
    "vernacular": null,
    "lon": 101.472305,
@@ -23179,6 +23378,10 @@
    "gbifId": 3097180338,
    "speciesKey": 9404220,
    "species": "Miconia crenata",
+   "malay": {
+    "name": "Senduduk bulu",
+    "url": "https://fiat.umk.edu.my/download/download/ABSTRACT%20BOOK%204th%20UGS%202025%20_final%20version_pdf.pdf#page=118"
+   },
    "family": "Melastomataceae",
    "vernacular": null,
    "lon": 101.484047,
@@ -23217,6 +23420,10 @@
    "gbifId": 5007154516,
    "speciesKey": 3188511,
    "species": "Melastoma malabathricum",
+   "malay": {
+    "name": "Senduduk",
+    "url": "https://www.mybis.gov.my/sp/27643"
+   },
    "family": "Melastomataceae",
    "vernacular": null,
    "lon": 101.478645,
@@ -23255,6 +23462,7 @@
    "gbifId": 6519800330,
    "speciesKey": 8261915,
    "species": "Strobilanthes reptans",
+   "malay": null,
    "family": "Acanthaceae",
    "vernacular": null,
    "lon": 101.476974,
@@ -23293,6 +23501,10 @@
    "gbifId": 6518726596,
    "speciesKey": 3702049,
    "species": "Nepenthes gracilis",
+   "malay": {
+    "name": "Periuk Kera",
+    "url": "https://www.mybis.gov.my/sp/15206"
+   },
    "family": "Nepenthaceae",
    "vernacular": null,
    "lon": 101.48587,
@@ -23332,6 +23544,10 @@
    "gbifId": 6479204670,
    "speciesKey": 2981001,
    "species": "Acacia auriculiformis",
+   "malay": {
+    "name": "Akasia Kuning",
+    "url": "https://irep.iium.edu.my/114463/"
+   },
    "family": "Fabaceae",
    "vernacular": null,
    "lon": 101.493677,
@@ -23372,6 +23588,10 @@
    "gbifId": 6452367580,
    "speciesKey": 3190712,
    "species": "Nepenthes mirabilis",
+   "malay": {
+    "name": "Periuk Kera",
+    "url": "https://www.mybis.gov.my/sp/27966"
+   },
    "family": "Nepenthaceae",
    "vernacular": null,
    "lon": 101.476961,
@@ -23410,6 +23630,10 @@
    "gbifId": 4046614452,
    "speciesKey": 4079429,
    "species": "Blechnopsis orientalis",
+   "malay": {
+    "name": "Paku Ikan",
+    "url": "https://www.mybis.gov.my/sp/66387"
+   },
    "family": "Blechnaceae",
    "vernacular": null,
    "lon": 101.47673,

@@ -1,6 +1,7 @@
 // Walk scene: move through the forest, find marked plants, examine them, build a case file.
 import { buildWorld, palette, TileCache, minimapBase, CORRIDOR_HALF } from './world.js';
 import { openCard, renderCaseFile } from './card.js';
+import { coach, coached } from './coach.js';
 
 const SPEED = 115; // metres per second: a game pace, under 9 s to cross a kilometre
 const RUN = 1.6;
@@ -62,7 +63,13 @@ export function startWalk(evidence, { onHearing }) {
     openCard(p, {
       inCase: inCase(p),
       full: cards.length >= CASE_MAX,
-      onAdd: () => { cards.push(p); syncCase(); },
+      onAdd: () => {
+        cards.push(p);
+        syncCase();
+        const box = $('coach');
+        box.dataset.at = 'case';
+        setTimeout(() => coach('case', box, { title: 'Build your case', step: '4 of 4', text: 'Your case file holds 6 cards. Collect at least 3, then press Go to the hearing. Open the Field guide any time to check the rules.' }), 500);
+      },
       onRemove: () => { cards.splice(cards.indexOf(p), 1); syncCase(); },
       onClose: () => { cardOpen = false; canvas.focus(); },
     });
@@ -79,7 +86,7 @@ export function startWalk(evidence, { onHearing }) {
 
   addEventListener('keydown', (e) => {
     const k = e.key.toLowerCase();
-    if (!playing || paused || cardOpen) return;
+    if (!playing || paused || cardOpen || document.querySelector('dialog[open]')) return;
     if (KEYS[k] || k === 'shift') {
       keys.add(k);
       player.target = player.pending = null;
@@ -297,8 +304,18 @@ export function startWalk(evidence, { onHearing }) {
     cards,
     pause() { paused = true; keys.clear(); player.target = player.pending = null; },
     resume() { paused = false; syncCase(); canvas.focus(); },
-    play() {
+    async play() {
       playing = true;
+      if (coached('move')) return;
+      $('hint').classList.add('gone');
+      const box = $('coach');
+      box.dataset.at = 'top';
+      await coach('goal', box, { title: 'Your goal', step: '1 of 4', button: 'Next', text: 'A road is being built through this forest, and the developer says nothing here is worth saving. Collect real plant records as evidence, then use them to beat his three claims at the hearing.' });
+      box.dataset.at = 'map';
+      await coach('move', box, { title: 'Find the plants', step: '2 of 4', text: coarse
+        ? 'Tap anywhere to walk. Every light marker is a real plant record, placed where someone recorded it. Tap one to examine it.'
+        : 'Walk with WASD or the arrow keys, and hold Shift to run. Every light marker, here and on the minimap, is a real plant record. Walk up to one and press E.' });
+      canvas.focus();
       canvas.focus();
     },
   };

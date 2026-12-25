@@ -1,4 +1,5 @@
 // Evidence card (native <dialog>) and the case file tray. All record text goes in via textContent.
+import { coach, coached } from './coach.js';
 const $ = (id) => document.getElementById(id);
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const EASE = 'cubic-bezier(.2,.8,.2,1)';
@@ -106,7 +107,7 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   setRibbon(stamp, plant);
 
   $('cardName').textContent = plant.species;
-  $('cardFamily').textContent = [plant.vernacular, plant.family].filter(Boolean).join(', ');
+  $('cardFamily').replaceChildren(...(plant.malay ? [link(plant.malay.name, plant.malay.url), ' in Malay, '] : []), [plant.vernacular, plant.family].filter(Boolean).join(', '));
   $('cardReason').textContent = plant.revealed
     ? plant.reason[0].toUpperCase() + plant.reason.slice(1) + '.'
     : 'Graded at the hearing. Judge it by its status, location accuracy and source before you keep it.';
@@ -156,7 +157,13 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   $('cardLeave').onclick = () => dialog.close();
 
   dialog.showModal();
-  dialog.scrollTop = 0; // autofocus on the button must not scroll the photo away on phones
+  dialog.scrollTop = 0;
+  if (!coached('clues')) {
+    const record = dialog.querySelector('.record');
+    record.classList.add('teach');
+    coach('clues', $('cardCoach'), { title: 'Read the clues', step: '3 of 4', text: "Its grade stays hidden until the hearing, but the facts below decide it. It will break if its Status says it is not native, if its Record is accurate only to worse than 100 m, or if its Source is missing. A native plant with a source, recorded close to the road, will hold." })
+      .then(() => { record.classList.remove('teach'); $('cardAdd').focus(); });
+  } // autofocus on the button must not scroll the photo away on phones
   if (!reduced()) {
     dialog.animate([{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'none' }], { duration: 220, easing: EASE });
     stamp.animate([{ transform: 'rotate(-45deg) translateX(-110%)' }, { transform: 'rotate(-45deg) translateX(6%)', offset: 0.8 }, { transform: 'rotate(-45deg)' }],

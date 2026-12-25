@@ -1,5 +1,6 @@
 // Hearing scene: the developer makes a claim, the player presents up to three cards, the rules decide.
 import { resolveHearing } from './rules.js';
+import { coach } from './coach.js';
 import { setRibbon, shownGrade, icon, mainPhoto } from './card.js';
 
 const $ = (id) => document.getElementById(id);
@@ -151,6 +152,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     if (!reduced()) root.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 400, easing: EASE });
     root.scrollTop = 0;
     $('hPresent').focus({ preventScroll: true });
+    coach('hearing', $('hCoach'), { title: 'How the hearing works', text: 'Pick up to 3 cards that cover everything in the checklist. When you present, each card shows its real grade. The developer attacks your weakest card first and keeps going until one holds. Every Trap or Inferred card breaks, leaves your case file and costs 15 credibility. Losing a hearing costs 10. At 0% the panel stops listening.' });
   }
 
   async function present() {
@@ -217,7 +219,12 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
       b.onclick = fn;
       actions.push(b);
     };
-    if (result.won && last) btn('Write the brief', true, () => { root.hidden = true; onFinish({ results, credibility }); });
+    if (credibility <= 0) {
+      $('hVStamp').textContent = 'The panel stops listening';
+      $('hVText').textContent = 'Too much of your evidence broke under questioning. The case is over. Read the clues more carefully and try again.';
+      say('I think we are done here.');
+      btn('Start again', true, () => location.reload());
+    } else if (result.won && last) btn('Write the brief', true, () => { root.hidden = true; onFinish({ results, credibility }); });
     else if (result.won) btn('Next hearing', true, () => open(index + 1));
     else {
       btn('Back to the forest', true, () => { root.hidden = true; onExit(); });
