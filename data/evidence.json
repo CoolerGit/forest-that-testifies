@@ -1,0 +1,2392 @@
+{
+ "snapshotDate": "2026-12-25",
+ "forest": {
+  "name": "Shah Alam Community Forest",
+  "osmRelation": 18165254,
+  "tags": {
+   "boundary": "disputed",
+   "claimed_by": "Shah Alam Community Forest Society",
+   "controlled_by": "Selangor State Government; PKNS",
+   "description": "The legality of degazettement of Bukit Cherakah Forest Reserve for development purposes is being challenged in court.",
+   "disputed_by": "Shah Alam Community Forest Society",
+   "name": "Shah Alam Community Forest",
+   "short_name": "SACF",
+   "source": "Shah Alam Community Forest Society",
+   "type": "boundary",
+   "website": "https://shahalamforest.org/"
+  },
+  "edges": [
+   [
+    [
+     101.4761259,
+     3.1342406
+    ],
+    [
+     101.4760607,
+     3.1344265
+    ]
+   ],
+   [
+    [
+     101.4760607,
+     3.1344265
+    ],
+    [
+     101.476192,
+     3.1397763
+    ]
+   ],
+   [
+    [
+     101.476487,
+     3.1397774
+    ],
+    [
+     101.476192,
+     3.1397763
+    ]
+   ],
+   [
+    [
+     101.4832215,
+     3.1398025
+    ],
+    [
+     101.476487,
+     3.1397774
+    ]
+   ],
+   [
+    [
+     101.4843178,
+     3.1398066
+    ],
+    [
+     101.4832215,
+     3.1398025
+    ]
+   ],
+   [
+    [
+     101.4834461,
+     3.1268144
+    ],
+    [
+     101.4843379,
+     3.128179
+    ]
+   ],
+   [
+    [
+     101.4843379,
+     3.128179
+    ],
+    [
+     101.4843178,
+     3.1398066
+    ]
+   ],
+   [
+    [
+     101.4849682,
+     3.122007
+    ],
+    [
+     101.4839584,
+     3.1235149
+    ]
+   ],
+   [
+    [
+     101.4839584,
+     3.1235149
+    ],
+    [
+     101.4834917,
+     3.1252343
+    ]
+   ],
+   [
+    [
+     101.4834917,
+     3.1252343
+    ],
+    [
+     101.4834461,
+     3.1268144
+    ]
+   ],
+   [
+    [
+     101.4844914,
+     3.1219692
+    ],
+    [
+     101.4849682,
+     3.122007
+    ]
+   ],
+   [
+    [
+     101.4771174,
+     3.121561
+    ],
+    [
+     101.4786764,
+     3.1215072
+    ]
+   ],
+   [
+    [
+     101.4786764,
+     3.1215072
+    ],
+    [
+     101.4844914,
+     3.1219692
+    ]
+   ],
+   [
+    [
+     101.4771174,
+     3.121561
+    ],
+    [
+     101.4765611,
+     3.1215801
+    ]
+   ],
+   [
+    [
+     101.4765611,
+     3.1215801
+    ],
+    [
+     101.4766002,
+     3.1285059
+    ]
+   ],
+   [
+    [
+     101.4766002,
+     3.1285059
+    ],
+    [
+     101.4765028,
+     3.130471
+    ]
+   ],
+   [
+    [
+     101.4765028,
+     3.130471
+    ],
+    [
+     101.4762987,
+     3.1334001
+    ]
+   ],
+   [
+    [
+     101.4762987,
+     3.1334001
+    ],
+    [
+     101.4762162,
+     3.1338017
+    ]
+   ],
+   [
+    [
+     101.4762162,
+     3.1338017
+    ],
+    [
+     101.4761259,
+     3.1342406
+    ]
+   ]
+  ]
+ },
+ "corridor": {
+  "osmWay": 1352630127,
+  "tags": {
+   "highway": "construction"
+  },
+  "line": [
+   [
+    101.4861723,
+    3.1259021
+   ],
+   [
+    101.4833507,
+    3.1254674
+   ],
+   [
+    101.4828647,
+    3.1250432
+   ],
+   [
+    101.4823177,
+    3.1241039
+   ],
+   [
+    101.4816912,
+    3.1233041
+   ],
+   [
+    101.4813165,
+    3.1229315
+   ],
+   [
+    101.4808728,
+    3.1226874
+   ],
+   [
+    101.4805379,
+    3.1225384
+   ],
+   [
+    101.4802,
+    3.1225106
+   ],
+   [
+    101.4798181,
+    3.122549
+   ],
+   [
+    101.4794262,
+    3.122549
+   ],
+   [
+    101.4784663,
+    3.1224614
+   ],
+   [
+    101.4775768,
+    3.1220936
+   ],
+   [
+    101.4766464,
+    3.1214183
+   ]
+  ],
+  "source": "OpenStreetMap way 1352630127"
+ },
+ "claims": [
+  {
+   "id": "scrub",
+   "text": "This isn't forest reserve. It's scrub, and a road through scrub harms nothing.",
+   "needs": [
+    "canopy",
+    "understory"
+   ],
+   "paraphrase": "Paraphrase of the Selangor exco's position that the works are outside permanent forest reserve.",
+   "sources": [
+    "https://malaysia.news.yahoo.com/shah-alam-community-forest-not-013400633.html"
+   ]
+  },
+  {
+   "id": "nothing-rare",
+   "text": "Name one thing here worth stopping a road for. It's the same weeds as any roadside.",
+   "needs": [
+    "rare"
+   ],
+   "paraphrase": "Paraphrase of the council's defence that the project's land status is legally valid.",
+   "sources": [
+    "https://www.thestar.com.my/metro/metro-news/2026/03/03/shah-alam-forest-link-road-70-complete"
+   ]
+  },
+  {
+   "id": "no-one-outside",
+   "text": "Whatever happens inside this forest stays inside it. The neighbours won't notice.",
+   "needs": [
+    "soil",
+    "water"
+   ],
+   "paraphrase": "Counter to Peka's November 2026 statement linking Shah Alam flash floods to forest clearing.",
+   "sources": [
+    "https://newswav.com/article/deforestation-worsening-shah-alam-s-flood-risk-says-peka-A2611_h51q8q"
+   ]
+  }
+ ],
+ "plants": [
+  {
+   "gbifId": 4954255760,
+   "species": "Sphagneticola trilobata",
+   "family": "Asteraceae",
+   "vernacular": null,
+   "lon": 101.476572,
+   "lat": 3.121476,
+   "eventDate": "2024-06-29",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "aliciatww",
+   "insideForest": false,
+   "role": "Creeping daisy groundcover that smothers neighbours and is among the world's worst alien species.",
+   "status": "invasive",
+   "tags": [
+    "invasive",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Sphagneticola trilobata",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3350",
+    "quote": "Regarded as invasive in tropics due to fast growth and difficulty of eradication."
+   },
+   "distanceM": 10,
+   "uncertaintyM": 3,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400448066/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "aliciatww",
+    "local": "/photos/4954255760.jpg"
+   },
+   "grade": "trap",
+   "reason": "invasive species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 6519454625,
+   "species": "Ficus grossularioides",
+   "family": "Moraceae",
+   "vernacular": null,
+   "lon": 101.47656,
+   "lat": 3.121468,
+   "eventDate": "2026-03-31",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "lunarjade",
+   "insideForest": false,
+   "role": "Fig whose fruit feeds birds such as bulbuls; fig wasps pollinate it and it hosts butterfly caterpillars.",
+   "status": "native",
+   "tags": [
+    "food-for-wildlife",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Ficus grossularioides",
+    "url": "https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/9/2909",
+    "quote": "pollinated by fig-wasps"
+   },
+   "distanceM": 11,
+   "uncertaintyM": 208,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631334608/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "creator": "lunarjade",
+    "local": "/photos/6519454625.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 208 m"
+  },
+  {
+   "gbifId": 6273488670,
+   "species": "Nepenthes mirabilis",
+   "family": "Nepenthaceae",
+   "vernacular": null,
+   "lon": 101.47656,
+   "lat": 3.121468,
+   "eventDate": "2026-05-09",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "suhaila rosli",
+   "insideForest": false,
+   "role": "Carnivorous pitcher plant of open, exposed ground that traps insects in its pitchers.",
+   "status": "native",
+   "tags": [
+    "edge"
+   ],
+   "roleSource": {
+    "title": "Plant Signaling & Behavior (PMC), Interspecific variation in prey capture behavior by co-occurring Nepenthes pitcher plants",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4091343",
+    "quote": "N. gracilis and N. mirabilis are abundant in open, exposed areas."
+   },
+   "distanceM": 11,
+   "uncertaintyM": 209,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656667317/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "suhaila rosli",
+    "local": "/photos/6273488670.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 209 m"
+  },
+  {
+   "gbifId": 6578835845,
+   "species": "Amydrium medium",
+   "family": "Araceae",
+   "vernacular": null,
+   "lon": 101.47656,
+   "lat": 3.121468,
+   "eventDate": "2026-10-02",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Tan Yan Hong",
+   "insideForest": false,
+   "role": "Slender rainforest climber that climbs tree trunks; animals disperse its seeds.",
+   "status": "native",
+   "tags": [
+    "climber",
+    "rare"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Amydrium medium",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/4/5463",
+    "quote": "Its flowers are insect-pollinated."
+   },
+   "distanceM": 11,
+   "uncertaintyM": 206,
+   "photo": null,
+   "grade": "inferred",
+   "reason": "location only good to 206 m"
+  },
+  {
+   "gbifId": 6579913798,
+   "species": "Macaranga gigantea",
+   "family": "Euphorbiaceae",
+   "vernacular": null,
+   "lon": 101.47656,
+   "lat": 3.121468,
+   "eventDate": "2026-10-02",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Tan Yan Hong",
+   "insideForest": false,
+   "role": "Fast-growing pioneer tree that colonises gaps and cleared forest ground.",
+   "status": "native",
+   "tags": [
+    "pioneer",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "Wikipedia, Macaranga gigantea",
+    "url": "https://en.wikipedia.org/wiki/Macaranga_gigantea",
+    "quote": "pioneer tree species in the spurge family Euphorbiaceae"
+   },
+   "distanceM": 11,
+   "uncertaintyM": 206,
+   "photo": null,
+   "grade": "inferred",
+   "reason": "location only good to 206 m"
+  },
+  {
+   "gbifId": 5216473145,
+   "species": "Muntingia calabura",
+   "family": "Muntingiaceae",
+   "vernacular": null,
+   "lon": 101.47656,
+   "lat": 3.121468,
+   "eventDate": "2025-07-04",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Darimi Kalam",
+   "insideForest": false,
+   "role": "Tropical American tree whose fruit attracts bats and whose flowers attract bees.",
+   "status": "introduced",
+   "tags": [
+    "food-for-wildlife",
+    "pollinators"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Muntingia calabura",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3036",
+    "quote": "Bats are also attracted to the fruits."
+   },
+   "distanceM": 11,
+   "uncertaintyM": 209,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532638499/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Darimi Kalam",
+    "local": "/photos/5216473145.jpg"
+   },
+   "grade": "trap",
+   "reason": "introduced species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 5217321164,
+   "species": "Vitex pinnata",
+   "family": "Lamiaceae",
+   "vernacular": null,
+   "lon": 101.47656,
+   "lat": 3.121468,
+   "eventDate": "2025-07-04",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Darimi Kalam",
+   "insideForest": false,
+   "role": "Tree whose fragrant flowers attract bees and whose fruits are eaten by birds.",
+   "status": "native",
+   "tags": [
+    "canopy",
+    "pollinators",
+    "food-for-wildlife"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Vitex pinnata",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/6/5628",
+    "quote": "The fruits are eaten by birds."
+   },
+   "distanceM": 11,
+   "uncertaintyM": 209,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532648005/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Darimi Kalam",
+    "local": "/photos/5217321164.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 209 m"
+  },
+  {
+   "gbifId": 5229984008,
+   "species": "Ipomoea cairica",
+   "family": "Convolvulaceae",
+   "vernacular": null,
+   "lon": 101.47656,
+   "lat": 3.121468,
+   "eventDate": "2025-07-04",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Darimi Kalam",
+   "insideForest": false,
+   "role": "Fast-growing creeping climber that roots at its nodes and is flagged as invasive.",
+   "status": "invasive",
+   "tags": [
+    "climber",
+    "invasive"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Ipomoea cairica",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1428",
+    "quote": "Invasive / Potentially Invasive"
+   },
+   "distanceM": 11,
+   "uncertaintyM": 209,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532637775/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Darimi Kalam",
+    "local": "/photos/5229984008.jpg"
+   },
+   "grade": "trap",
+   "reason": "invasive species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 6441139741,
+   "species": "Dillenia suffruticosa",
+   "family": "Dilleniaceae",
+   "vernacular": null,
+   "lon": 101.47656,
+   "lat": 3.121468,
+   "eventDate": "2024-10-12",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "chinotto_chena",
+   "insideForest": false,
+   "role": "Pioneer shrub that shades the ground for other plants; carpenter bees pollinate it and birds use it.",
+   "status": "native",
+   "tags": [
+    "pioneer",
+    "pollinators",
+    "food-for-wildlife"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Dillenia suffruticosa",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847",
+    "quote": "As a pioneer species, it provides shade for other less hardy plants to establish themselves."
+   },
+   "distanceM": 11,
+   "uncertaintyM": 208,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440891688/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "chinotto_chena",
+    "local": "/photos/6441139741.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 208 m"
+  },
+  {
+   "gbifId": 6442070027,
+   "species": "Macaranga gigantea",
+   "family": "Euphorbiaceae",
+   "vernacular": null,
+   "lon": 101.47656,
+   "lat": 3.121468,
+   "eventDate": "2024-10-12",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "chinotto_chena",
+   "insideForest": false,
+   "role": "Fast-growing pioneer tree that colonises gaps and cleared forest ground.",
+   "status": "native",
+   "tags": [
+    "pioneer",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "Wikipedia, Macaranga gigantea",
+    "url": "https://en.wikipedia.org/wiki/Macaranga_gigantea",
+    "quote": "pioneer tree species in the spurge family Euphorbiaceae"
+   },
+   "distanceM": 11,
+   "uncertaintyM": 208,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440891795/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "chinotto_chena",
+    "local": "/photos/6442070027.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 208 m"
+  },
+  {
+   "gbifId": 4987436059,
+   "species": "Bidens alba",
+   "family": "Asteraceae",
+   "vernacular": null,
+   "lon": 101.47656,
+   "lat": 3.121511,
+   "eventDate": "2024-06-29",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "elynntan97",
+   "insideForest": false,
+   "role": "Weedy herb of open ground; bees and butterflies visit it and barbed fruits cling to fur.",
+   "status": "introduced",
+   "tags": [
+    "pollinators",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Bidens alba",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/3/6/3616",
+    "quote": "Non-native (Horticultural / Cultivated Only)"
+   },
+   "distanceM": 14,
+   "uncertaintyM": 4,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400448078/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "elynntan97",
+    "local": "/photos/4987436059.jpg"
+   },
+   "grade": "trap",
+   "reason": "introduced species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 4987840726,
+   "species": "Bidens alba",
+   "family": "Asteraceae",
+   "vernacular": null,
+   "lon": 101.476528,
+   "lat": 3.121514,
+   "eventDate": "2024-06-29",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "elynntan97",
+   "insideForest": false,
+   "role": "Weedy herb of open ground; bees and butterflies visit it and barbed fruits cling to fur.",
+   "status": "introduced",
+   "tags": [
+    "pollinators",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Bidens alba",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/3/6/3616",
+    "quote": "Non-native (Horticultural / Cultivated Only)"
+   },
+   "distanceM": 17,
+   "uncertaintyM": 7,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400448257/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "elynntan97",
+    "local": "/photos/4987840726.jpg"
+   },
+   "grade": "trap",
+   "reason": "introduced species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 6441321574,
+   "species": "Macaranga gigantea",
+   "family": "Euphorbiaceae",
+   "vernacular": null,
+   "lon": 101.476663,
+   "lat": 3.121735,
+   "eventDate": "2025-07-04",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Darimi Kalam",
+   "insideForest": true,
+   "role": "Fast-growing pioneer tree that colonises gaps and cleared forest ground.",
+   "status": "native",
+   "tags": [
+    "pioneer",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "Wikipedia, Macaranga gigantea",
+    "url": "https://en.wikipedia.org/wiki/Macaranga_gigantea",
+    "quote": "pioneer tree species in the spurge family Euphorbiaceae"
+   },
+   "distanceM": 27,
+   "uncertaintyM": 58,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532636939/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Darimi Kalam",
+    "local": "/photos/6441321574.jpg"
+   },
+   "grade": "observed",
+   "reason": "photographed 27 m from the road, role sourced"
+  },
+  {
+   "gbifId": 6320252919,
+   "species": "Phanera semibifida",
+   "family": "Fabaceae",
+   "vernacular": null,
+   "lon": 101.48305,
+   "lat": 3.12477,
+   "eventDate": "2022-02-19",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Masatoshi Sone",
+   "insideForest": true,
+   "role": "Woody climber of forest edges and open areas; animals pollinate its flowers.",
+   "status": "native",
+   "tags": [
+    "climber",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Phanera semibifida var. semibifida",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1326",
+    "quote": "along open areas in forests, and forest edges up to 2000 m altitude"
+   },
+   "distanceM": 33,
+   "uncertaintyM": null,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180489296/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Masatoshi Sone",
+    "local": "/photos/6320252919.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 6498631750,
+   "species": "Macaranga gigantea",
+   "family": "Euphorbiaceae",
+   "vernacular": null,
+   "lon": 101.48044,
+   "lat": 3.122853,
+   "eventDate": "2024-06-29",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "kels21",
+   "insideForest": true,
+   "role": "Fast-growing pioneer tree that colonises gaps and cleared forest ground.",
+   "status": "native",
+   "tags": [
+    "pioneer",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "Wikipedia, Macaranga gigantea",
+    "url": "https://en.wikipedia.org/wiki/Macaranga_gigantea",
+    "quote": "pioneer tree species in the spurge family Euphorbiaceae"
+   },
+   "distanceM": 36,
+   "uncertaintyM": 33,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400480332/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "kels21",
+    "local": "/photos/6498631750.jpg"
+   },
+   "grade": "observed",
+   "reason": "photographed 36 m from the road, role sourced"
+  },
+  {
+   "gbifId": 5168180465,
+   "species": "Globba pendula",
+   "family": "Zingiberaceae",
+   "vernacular": null,
+   "lon": 101.478852,
+   "lat": 3.12288,
+   "eventDate": "2025-05-14",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Adam hood",
+   "insideForest": true,
+   "role": "Commonest wild Globba of Malaya; a forest herb that also propagates by bulbils.",
+   "status": "native",
+   "tags": [
+    "understory"
+   ],
+   "roleSource": {
+    "title": "Notes from the Royal Botanic Garden Edinburgh, Lim S.N., Cytogenetics and taxonomy of the genus Globba (Zingiberaceae) in Malaya I: Taxonomy",
+    "url": "https://journals.rbge.org.uk/notes/article/download/2890/2710/12878",
+    "quote": "G. pendula is the commonest Globba in Malaya"
+   },
+   "distanceM": 42,
+   "uncertaintyM": 340,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504798458/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Adam hood",
+    "local": "/photos/5168180465.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 340 m"
+  },
+  {
+   "gbifId": 3005148726,
+   "species": "Miconia crenata",
+   "family": "Melastomataceae",
+   "vernacular": null,
+   "lon": 101.476469,
+   "lat": 3.121005,
+   "eventDate": "2020-12-12",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "scyong57",
+   "insideForest": false,
+   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "status": "invasive",
+   "tags": [
+    "invasive",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
+    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+   },
+   "distanceM": 50,
+   "uncertaintyM": 445,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107131665/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "scyong57",
+    "local": "/photos/3005148726.jpg"
+   },
+   "grade": "trap",
+   "reason": "invasive species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 6147471224,
+   "species": "Trichosanthes scabra",
+   "family": "Cucurbitaceae",
+   "vernacular": null,
+   "lon": 101.480608,
+   "lat": 3.123184,
+   "eventDate": "2024-06-29",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "kaiqianlim",
+   "insideForest": true,
+   "role": null,
+   "status": "native",
+   "tags": [],
+   "roleSource": {
+    "title": "Wikipedia, Trichosanthes scabra (status only; no ecological role found)",
+    "url": "https://en.wikipedia.org/wiki/Trichosanthes_scabra",
+    "quote": null
+   },
+   "distanceM": 62,
+   "uncertaintyM": 435,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400582678/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "kaiqianlim",
+    "local": "/photos/6147471224.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 435 m"
+  },
+  {
+   "gbifId": 4980457800,
+   "species": "Melastoma malabathricum",
+   "family": "Melastomataceae",
+   "vernacular": null,
+   "lon": 101.47664,
+   "lat": 3.122138,
+   "eventDate": "2024-06-29",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "kels21",
+   "insideForest": true,
+   "role": "Pioneer shrub of open ground whose fruit is eaten by birds, squirrels and monkeys.",
+   "status": "native",
+   "tags": [
+    "pioneer",
+    "edge",
+    "food-for-wildlife",
+    "pollinators"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Melastoma malabathricum",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221",
+    "quote": "It is a pioneer species frequently found in wastelands and secondary forests."
+   },
+   "distanceM": 65,
+   "uncertaintyM": 4,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400911154/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "kels21",
+    "local": "/photos/4980457800.jpg"
+   },
+   "grade": "observed",
+   "reason": "photographed 65 m from the road, role sourced"
+  },
+  {
+   "gbifId": 4028803886,
+   "species": "Cassytha filiformis",
+   "family": "Lauraceae",
+   "vernacular": null,
+   "lon": 101.483233,
+   "lat": 3.124403,
+   "eventDate": "2022-09-17",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Tan Yan Hong",
+   "insideForest": true,
+   "role": "Parasitic twining climber that draws water and nutrients from hosts; birds spread its fruit.",
+   "status": "native",
+   "tags": [
+    "climber",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Cassytha filiformis",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1363",
+    "quote": "Its fruits are dispersed by birds."
+   },
+   "distanceM": 71,
+   "uncertaintyM": null,
+   "photo": null,
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 3956296891,
+   "species": "Nephrolepis biserrata",
+   "family": "Nephrolepidaceae",
+   "vernacular": null,
+   "lon": 101.476684,
+   "lat": 3.122236,
+   "eventDate": "2019-04-01",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": null,
+   "insideForest": true,
+   "role": "Terrestrial sword fern of semi-shade that spreads by wind-borne spores.",
+   "status": "native",
+   "tags": [
+    "understory"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Nephrolepis biserrata",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1554",
+    "quote": "Native to Singapore (Least Concern (LC))"
+   },
+   "distanceM": 71,
+   "uncertaintyM": 14,
+   "photo": null,
+   "grade": "cited",
+   "reason": "role sourced, no usable photo"
+  },
+  {
+   "gbifId": 6934460858,
+   "species": "Eugeissona tristis",
+   "family": "Arecaceae",
+   "vernacular": null,
+   "lon": 101.47713,
+   "lat": 3.122775,
+   "eventDate": "2024-07-27",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "zylim",
+   "insideForest": true,
+   "role": "Understorey palm that thickens after logging and can block timber tree regeneration.",
+   "status": "native",
+   "tags": [
+    "understory",
+    "soil"
+   ],
+   "roleSource": {
+    "title": "PROSEA via Pl@ntUse, Eugeissona triste",
+    "url": "https://plantuse.plantnet.org/en/Eugeissona_triste_(PROSEA)",
+    "quote": "prevents regeneration of commercially important timber trees"
+   },
+   "distanceM": 90,
+   "uncertaintyM": 9,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412009307/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "zylim",
+    "local": "/photos/6934460858.jpg"
+   },
+   "grade": "observed",
+   "reason": "photographed 90 m from the road, role sourced"
+  },
+  {
+   "gbifId": 2648113389,
+   "species": "Asystasia gangetica",
+   "family": "Acanthaceae",
+   "vernacular": null,
+   "lon": 101.476983,
+   "lat": 3.122703,
+   "eventDate": "2019-04-02",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": null,
+   "insideForest": true,
+   "role": "Creeping groundcover that attracts bees and butterflies and can spread aggressively.",
+   "status": "native",
+   "tags": [
+    "pollinators",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Asystasia gangetica",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1703",
+    "quote": "In Australia, this species is considered invasive and a serious threat to native ecosystems."
+   },
+   "distanceM": 93,
+   "uncertaintyM": null,
+   "photo": null,
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 3956706431,
+   "species": "Nephrolepis biserrata",
+   "family": "Nephrolepidaceae",
+   "vernacular": null,
+   "lon": 101.476474,
+   "lat": 3.122387,
+   "eventDate": "2019-04-01",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": null,
+   "insideForest": false,
+   "role": "Terrestrial sword fern of semi-shade that spreads by wind-borne spores.",
+   "status": "native",
+   "tags": [
+    "understory"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Nephrolepis biserrata",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1554",
+    "quote": "Native to Singapore (Least Concern (LC))"
+   },
+   "distanceM": 98,
+   "uncertaintyM": 19,
+   "photo": null,
+   "grade": "cited",
+   "reason": "role sourced, no usable photo"
+  },
+  {
+   "gbifId": 3112301899,
+   "species": "Miconia crenata",
+   "family": "Melastomataceae",
+   "vernacular": null,
+   "lon": 101.476928,
+   "lat": 3.122725,
+   "eventDate": "2021-05-01",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "mickeylow",
+   "insideForest": true,
+   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "status": "invasive",
+   "tags": [
+    "invasive",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
+    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+   },
+   "distanceM": 99,
+   "uncertaintyM": 8,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124421061/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "mickeylow",
+    "local": "/photos/3112301899.jpg"
+   },
+   "grade": "trap",
+   "reason": "invasive species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 3952077468,
+   "species": "Urena lobata",
+   "family": "Malvaceae",
+   "vernacular": null,
+   "lon": 101.476946,
+   "lat": 3.122748,
+   "eventDate": "2019-04-07",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": null,
+   "insideForest": true,
+   "role": "Coastal subshrub that tolerates salt spray and attracts butterflies with its nectar.",
+   "status": "unknown",
+   "tags": [
+    "edge",
+    "pollinators"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Urena lobata",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5748",
+    "quote": "This species can tolerate salt spray and moderately saline soils."
+   },
+   "distanceM": 100,
+   "uncertaintyM": 22,
+   "photo": null,
+   "grade": "inferred",
+   "reason": "no published source for its role here"
+  },
+  {
+   "gbifId": 2283178202,
+   "species": "Miconia crenata",
+   "family": "Melastomataceae",
+   "vernacular": null,
+   "lon": 101.480533,
+   "lat": 3.121557,
+   "eventDate": "2019-07-06",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "lindeming",
+   "insideForest": false,
+   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "status": "invasive",
+   "tags": [
+    "invasive",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
+    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+   },
+   "distanceM": 108,
+   "uncertaintyM": 1,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44050058/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "lindeming",
+    "local": "/photos/2283178202.jpg"
+   },
+   "grade": "trap",
+   "reason": "invasive species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 4935877867,
+   "species": "Dracaena maingayi",
+   "family": "Asparagaceae",
+   "vernacular": null,
+   "lon": 101.482676,
+   "lat": 3.122974,
+   "eventDate": "2024-08-29",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Akmal Idham",
+   "insideForest": true,
+   "role": "Evergreen tree of coastal and swamp forests, Endangered in Singapore.",
+   "status": "native",
+   "tags": [
+    "wetland",
+    "rare"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Dracaena maingayi",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2861",
+    "quote": "It grows in coastal forests and swamp forests."
+   },
+   "distanceM": 109,
+   "uncertaintyM": 179,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424782321/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Akmal Idham",
+    "local": "/photos/4935877867.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 179 m"
+  },
+  {
+   "gbifId": 4945666359,
+   "species": "Cocos nucifera",
+   "family": "Arecaceae",
+   "vernacular": null,
+   "lon": 101.481424,
+   "lat": 3.121724,
+   "eventDate": "2024-07-27",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "zylim",
+   "insideForest": false,
+   "role": "Coastal palm planted along shores and roads; its leaves host caterpillars.",
+   "status": "cultivated",
+   "tags": [
+    "planted"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Cocos nucifera",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/6/5618",
+    "quote": "Originally Western Pacific, today Pantropical"
+   },
+   "distanceM": 123,
+   "uncertaintyM": 9,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412015404/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "zylim",
+    "local": "/photos/4945666359.jpg"
+   },
+   "grade": "trap",
+   "reason": "cultivated species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 4116096338,
+   "species": "Burmannia coelestis",
+   "family": "Burmanniaceae",
+   "vernacular": null,
+   "lon": 101.483449,
+   "lat": 3.12366,
+   "eventDate": "2018-12-20",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "tansh91",
+   "insideForest": true,
+   "role": "Slender herb of sandy places and wet grasslands, now rare in Singapore.",
+   "status": "native",
+   "tags": [
+    "rare",
+    "wetland"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Burmannia coelestis",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1739",
+    "quote": "It grows in sandy places and wet grasslands up to 300 m altitude."
+   },
+   "distanceM": 133,
+   "uncertaintyM": 278,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29342307/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "tansh91",
+    "local": "/photos/4116096338.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 278 m"
+  },
+  {
+   "gbifId": 6519948480,
+   "species": "Ficus kerkhovenii",
+   "family": "Moraceae",
+   "vernacular": null,
+   "lon": 101.482131,
+   "lat": 3.121902,
+   "eventDate": "2024-07-27",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "zylim",
+   "insideForest": true,
+   "role": "Large strangling fig; fig wasps pollinate it and birds and mammals eat the figs.",
+   "status": "native",
+   "tags": [
+    "canopy",
+    "food-for-wildlife",
+    "rare"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Ficus kerkhovenii",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/4/1/4185",
+    "quote": "The ripe syconia (figs) are eaten by frugivorous birds and mammals."
+   },
+   "distanceM": 145,
+   "uncertaintyM": 8,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412018062/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "zylim",
+    "local": "/photos/6519948480.jpg"
+   },
+   "grade": "observed",
+   "reason": "photographed 145 m from the road, role sourced"
+  },
+  {
+   "gbifId": 3032091703,
+   "species": "Senna alata",
+   "family": "Fabaceae",
+   "vernacular": null,
+   "lon": 101.482319,
+   "lat": 3.12667,
+   "eventDate": "2021-01-13",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Hazim",
+   "insideForest": true,
+   "role": "Shrub of wet wasteland and flood plains; ants guard it and feed on its nectaries.",
+   "status": "introduced",
+   "tags": [
+    "edge",
+    "pollinators"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Senna alata",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2450",
+    "quote": "Often occurs on wet soil in wastelands and flood plains."
+   },
+   "distanceM": 176,
+   "uncertaintyM": 768,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110012962/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Hazim",
+    "local": "/photos/3032091703.jpg"
+   },
+   "grade": "trap",
+   "reason": "introduced species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 3416026553,
+   "species": "Codonoboea quinquevulnera",
+   "family": "Gesneriaceae",
+   "vernacular": null,
+   "lon": 101.478363,
+   "lat": 3.1248,
+   "eventDate": "2021-11-08",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Akmal Idham",
+   "insideForest": true,
+   "role": "Shade-loving herb of primary lowland forest, endemic to Peninsular Malaysia and not common.",
+   "status": "native",
+   "tags": [
+    "understory",
+    "rare",
+    "indicator"
+   ],
+   "roleSource": {
+    "title": "PhytoKeys (PMC), Codonoboea (Gesneriaceae) in Terengganu, Peninsular Malaysia, including three new species",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6733809",
+    "quote": "Not common, with a scattered distribution in deep shade in primary lowland forest to 200 m altitude."
+   },
+   "distanceM": 259,
+   "uncertaintyM": 16,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167897361/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Akmal Idham",
+    "local": "/photos/3416026553.jpg"
+   },
+   "grade": "cited",
+   "reason": "role sourced, but 259 m from the road"
+  },
+  {
+   "gbifId": 6352851863,
+   "species": "Magnolia villosa",
+   "family": "Magnoliaceae",
+   "vernacular": null,
+   "lon": 101.480433,
+   "lat": 3.126106,
+   "eventDate": "2019-03-16",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "tansh91",
+   "insideForest": true,
+   "role": "Rare primary-forest tree with insect-pollinated flowers, Critically Endangered in Singapore.",
+   "status": "native",
+   "tags": [
+    "canopy",
+    "rare"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Magnolia villosa",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/7/4/7467",
+    "quote": "insect-pollinated"
+   },
+   "distanceM": 293,
+   "uncertaintyM": 560,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33244129/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "tansh91",
+    "local": "/photos/6352851863.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 560 m"
+  },
+  {
+   "gbifId": 3956351795,
+   "species": "Acacia mangium",
+   "family": "Fabaceae",
+   "vernacular": null,
+   "lon": 101.484207,
+   "lat": 3.121763,
+   "eventDate": "2019-04-06",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": null,
+   "insideForest": false,
+   "role": "Planted wattle from Australasia that attracts birds; bees pollinate it and animals spread its seeds.",
+   "status": "introduced",
+   "tags": [
+    "planted",
+    "food-for-wildlife",
+    "pollinators"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Acacia mangium",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2695",
+    "quote": "Bird-Attracting Plant"
+   },
+   "distanceM": 325,
+   "uncertaintyM": null,
+   "photo": null,
+   "grade": "trap",
+   "reason": "introduced species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 4126925795,
+   "species": "Ardisia elliptica",
+   "family": "Primulaceae",
+   "vernacular": null,
+   "lon": 101.473844,
+   "lat": 3.122425,
+   "eventDate": "2023-05-28",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Akmal Idham",
+   "insideForest": false,
+   "role": "Estuary shrub whose leaves feed caterpillars and whose fruits are dispersed by birds.",
+   "status": "native",
+   "tags": [
+    "food-for-wildlife",
+    "pollinators",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Ardisia elliptica",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2727",
+    "quote": "The fruits are dispersed by birds."
+   },
+   "distanceM": 331,
+   "uncertaintyM": null,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283983450/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Akmal Idham",
+    "local": "/photos/4126925795.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 5133545126,
+   "species": "Pometia pinnata",
+   "family": "Sapindaceae",
+   "vernacular": null,
+   "lon": 101.489297,
+   "lat": 3.126325,
+   "eventDate": "2025-02-01",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "jidan",
+   "insideForest": false,
+   "role": "Rainforest tree whose fruits are eaten and dispersed by small mammals, bats and birds.",
+   "status": "native",
+   "tags": [
+    "canopy",
+    "food-for-wildlife"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Pometia pinnata",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3084",
+    "quote": "Its fruits and seeds are probably eaten and dispersed by small mammals, bats and birds."
+   },
+   "distanceM": 350,
+   "uncertaintyM": null,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467293639/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "jidan",
+    "local": "/photos/5133545126.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 3415510301,
+   "species": "Phanera semibifida",
+   "family": "Fabaceae",
+   "vernacular": null,
+   "lon": 101.47667,
+   "lat": 3.125417,
+   "eventDate": "2021-11-08",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Akmal Idham",
+   "insideForest": true,
+   "role": "Woody climber of forest edges and open areas; animals pollinate its flowers.",
+   "status": "native",
+   "tags": [
+    "climber",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Phanera semibifida var. semibifida",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1326",
+    "quote": "along open areas in forests, and forest edges up to 2000 m altitude"
+   },
+   "distanceM": 378,
+   "uncertaintyM": 6,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167897236/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Akmal Idham",
+    "local": "/photos/3415510301.jpg"
+   },
+   "grade": "cited",
+   "reason": "role sourced, but 378 m from the road"
+  },
+  {
+   "gbifId": 6320250777,
+   "species": "Eugeissona tristis",
+   "family": "Arecaceae",
+   "vernacular": null,
+   "lon": 101.476705,
+   "lat": 3.125617,
+   "eventDate": "2022-02-19",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Masatoshi Sone",
+   "insideForest": true,
+   "role": "Understorey palm that thickens after logging and can block timber tree regeneration.",
+   "status": "native",
+   "tags": [
+    "understory",
+    "soil"
+   ],
+   "roleSource": {
+    "title": "PROSEA via Pl@ntUse, Eugeissona triste",
+    "url": "https://plantuse.plantnet.org/en/Eugeissona_triste_(PROSEA)",
+    "quote": "prevents regeneration of commercially important timber trees"
+   },
+   "distanceM": 397,
+   "uncertaintyM": null,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180482168/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Masatoshi Sone",
+    "local": "/photos/6320250777.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 4982294942,
+   "species": "Calophyllum pulcherrimum",
+   "family": "Calophyllaceae",
+   "vernacular": null,
+   "lon": 101.479598,
+   "lat": 3.126743,
+   "eventDate": "2024-08-29",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Akmal Idham",
+   "insideForest": true,
+   "role": "Large forest tree with insect-pollinated flowers and fruits probably eaten by birds and frugivores.",
+   "status": "native",
+   "tags": [
+    "canopy",
+    "food-for-wildlife"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Calophyllum pulcherrimum",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2775",
+    "quote": "probably eaten by birds and other forest frugivores"
+   },
+   "distanceM": 408,
+   "uncertaintyM": null,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424777074/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Akmal Idham",
+    "local": "/photos/4982294942.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 3112338893,
+   "species": "Acacia mangium",
+   "family": "Fabaceae",
+   "vernacular": null,
+   "lon": 101.473738,
+   "lat": 3.11897,
+   "eventDate": "2021-05-01",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "mickeylow",
+   "insideForest": false,
+   "role": "Planted wattle from Australasia that attracts birds; bees pollinate it and animals spread its seeds.",
+   "status": "introduced",
+   "tags": [
+    "planted",
+    "food-for-wildlife",
+    "pollinators"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Acacia mangium",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2695",
+    "quote": "Bird-Attracting Plant"
+   },
+   "distanceM": 422,
+   "uncertaintyM": 1414,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124419244/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "mickeylow",
+    "local": "/photos/3112338893.jpg"
+   },
+   "grade": "trap",
+   "reason": "introduced species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 5936181163,
+   "species": "Baccaurea parviflora",
+   "family": "Phyllanthaceae",
+   "vernacular": null,
+   "lon": 101.480985,
+   "lat": 3.128482,
+   "eventDate": "2025-12-19",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Matt Saunders",
+   "insideForest": true,
+   "role": "Lowland forest tree with insect-pollinated flowers; birds and mammals eat its fruit.",
+   "status": "native",
+   "tags": [
+    "understory",
+    "food-for-wildlife"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Baccaurea parviflora",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2740",
+    "quote": "The fruits are eaten by birds and mammals."
+   },
+   "distanceM": 425,
+   "uncertaintyM": null,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600970379/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Matt Saunders",
+    "local": "/photos/5936181163.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 6519664778,
+   "species": "Nepenthes gracilis",
+   "family": "Nepenthaceae",
+   "vernacular": null,
+   "lon": 101.486337,
+   "lat": 3.129958,
+   "eventDate": "2026-09-03",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Chloe K.",
+   "insideForest": false,
+   "role": "Climbing pitcher plant whose modified leaves trap small crawling insects such as ants.",
+   "status": "native",
+   "tags": [
+    "climber"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Nepenthes gracilis",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1458",
+    "quote": "The pitchers are modified leaves which trap small, crawling insects"
+   },
+   "distanceM": 449,
+   "uncertaintyM": 4,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/728955144/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "creator": "Chloe K.",
+    "local": "/photos/6519664778.jpg"
+   },
+   "grade": "cited",
+   "reason": "role sourced, but 449 m from the road"
+  },
+  {
+   "gbifId": 6933929367,
+   "species": "Eugeissona tristis",
+   "family": "Arecaceae",
+   "vernacular": null,
+   "lon": 101.472694,
+   "lat": 3.122962,
+   "eventDate": "2021-10-03",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "黑乎乎君",
+   "insideForest": false,
+   "role": "Understorey palm that thickens after logging and can block timber tree regeneration.",
+   "status": "native",
+   "tags": [
+    "understory",
+    "soil"
+   ],
+   "roleSource": {
+    "title": "PROSEA via Pl@ntUse, Eugeissona triste",
+    "url": "https://plantuse.plantnet.org/en/Eugeissona_triste_(PROSEA)",
+    "quote": "prevents regeneration of commercially important timber trees"
+   },
+   "distanceM": 471,
+   "uncertaintyM": null,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161438220/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "黑乎乎君",
+    "local": "/photos/6933929367.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 3952112685,
+   "species": "Melastoma malabathricum",
+   "family": "Melastomataceae",
+   "vernacular": null,
+   "lon": 101.474577,
+   "lat": 3.125439,
+   "eventDate": "2019-04-01",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": null,
+   "insideForest": false,
+   "role": "Pioneer shrub of open ground whose fruit is eaten by birds, squirrels and monkeys.",
+   "status": "native",
+   "tags": [
+    "pioneer",
+    "edge",
+    "food-for-wildlife",
+    "pollinators"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Melastoma malabathricum",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221",
+    "quote": "It is a pioneer species frequently found in wastelands and secondary forests."
+   },
+   "distanceM": 495,
+   "uncertaintyM": 18,
+   "photo": null,
+   "grade": "cited",
+   "reason": "role sourced, no usable photo"
+  },
+  {
+   "gbifId": 6320996663,
+   "species": "Eugeissona tristis",
+   "family": "Arecaceae",
+   "vernacular": null,
+   "lon": 101.477023,
+   "lat": 3.1269,
+   "eventDate": "2022-02-19",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Masatoshi Sone",
+   "insideForest": true,
+   "role": "Understorey palm that thickens after logging and can block timber tree regeneration.",
+   "status": "native",
+   "tags": [
+    "understory",
+    "soil"
+   ],
+   "roleSource": {
+    "title": "PROSEA via Pl@ntUse, Eugeissona triste",
+    "url": "https://plantuse.plantnet.org/en/Eugeissona_triste_(PROSEA)",
+    "quote": "prevents regeneration of commercially important timber trees"
+   },
+   "distanceM": 516,
+   "uncertaintyM": null,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180597335/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Masatoshi Sone",
+    "local": "/photos/6320996663.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 3951935733,
+   "species": "Nephrolepis biserrata",
+   "family": "Nephrolepidaceae",
+   "vernacular": null,
+   "lon": 101.472468,
+   "lat": 3.123525,
+   "eventDate": "2019-04-05",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": null,
+   "insideForest": false,
+   "role": "Terrestrial sword fern of semi-shade that spreads by wind-borne spores.",
+   "status": "native",
+   "tags": [
+    "understory"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Nephrolepis biserrata",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1554",
+    "quote": "Native to Singapore (Least Concern (LC))"
+   },
+   "distanceM": 520,
+   "uncertaintyM": null,
+   "photo": null,
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 3953170638,
+   "species": "Nephrolepis biserrata",
+   "family": "Nephrolepidaceae",
+   "vernacular": null,
+   "lon": 101.472468,
+   "lat": 3.123525,
+   "eventDate": "2019-04-05",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": null,
+   "insideForest": false,
+   "role": "Terrestrial sword fern of semi-shade that spreads by wind-borne spores.",
+   "status": "native",
+   "tags": [
+    "understory"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Nephrolepis biserrata",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1554",
+    "quote": "Native to Singapore (Least Concern (LC))"
+   },
+   "distanceM": 520,
+   "uncertaintyM": null,
+   "photo": null,
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 3954976181,
+   "species": "Nephrolepis biserrata",
+   "family": "Nephrolepidaceae",
+   "vernacular": null,
+   "lon": 101.472468,
+   "lat": 3.123525,
+   "eventDate": "2019-04-05",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": null,
+   "insideForest": false,
+   "role": "Terrestrial sword fern of semi-shade that spreads by wind-borne spores.",
+   "status": "native",
+   "tags": [
+    "understory"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Nephrolepis biserrata",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1554",
+    "quote": "Native to Singapore (Least Concern (LC))"
+   },
+   "distanceM": 520,
+   "uncertaintyM": null,
+   "photo": null,
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 1990504241,
+   "species": "Cassytha filiformis",
+   "family": "Lauraceae",
+   "vernacular": null,
+   "lon": 101.487196,
+   "lat": 3.11969,
+   "eventDate": "2019-01-13",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "tansh91",
+   "insideForest": false,
+   "role": "Parasitic twining climber that draws water and nutrients from hosts; birds spread its fruit.",
+   "status": "native",
+   "tags": [
+    "climber",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Cassytha filiformis",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1363",
+    "quote": "Its fruits are dispersed by birds."
+   },
+   "distanceM": 696,
+   "uncertaintyM": 814,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30267491/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "tansh91",
+    "local": "/photos/1990504241.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 814 m"
+  },
+  {
+   "gbifId": 2422823626,
+   "species": "Macaranga gigantea",
+   "family": "Euphorbiaceae",
+   "vernacular": null,
+   "lon": 101.487196,
+   "lat": 3.11969,
+   "eventDate": "2019-01-13",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "tansh91",
+   "insideForest": false,
+   "role": "Fast-growing pioneer tree that colonises gaps and cleared forest ground.",
+   "status": "native",
+   "tags": [
+    "pioneer",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "Wikipedia, Macaranga gigantea",
+    "url": "https://en.wikipedia.org/wiki/Macaranga_gigantea",
+    "quote": "pioneer tree species in the spurge family Euphorbiaceae"
+   },
+   "distanceM": 696,
+   "uncertaintyM": 814,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30267494/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "tansh91",
+    "local": "/photos/2422823626.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 814 m"
+  },
+  {
+   "gbifId": 4116472332,
+   "species": "Burmannia coelestis",
+   "family": "Burmanniaceae",
+   "vernacular": null,
+   "lon": 101.487196,
+   "lat": 3.11969,
+   "eventDate": "2019-01-13",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "tansh91",
+   "insideForest": false,
+   "role": "Slender herb of sandy places and wet grasslands, now rare in Singapore.",
+   "status": "native",
+   "tags": [
+    "rare",
+    "wetland"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Burmannia coelestis",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1739",
+    "quote": "It grows in sandy places and wet grasslands up to 300 m altitude."
+   },
+   "distanceM": 696,
+   "uncertaintyM": 814,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30267492/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "tansh91",
+    "local": "/photos/4116472332.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 814 m"
+  },
+  {
+   "gbifId": 3951915417,
+   "species": "Murraya paniculata",
+   "family": "Rutaceae",
+   "vernacular": null,
+   "lon": 101.473975,
+   "lat": 3.115681,
+   "eventDate": "2019-01-05",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": null,
+   "insideForest": false,
+   "role": "Hedge shrub planted for fragrant flowers; listed as a bird-attracting plant.",
+   "status": "cultivated",
+   "tags": [
+    "planted",
+    "food-for-wildlife"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Murraya paniculata",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2239",
+    "quote": "Bird-Attracting Plant"
+   },
+   "distanceM": 700,
+   "uncertaintyM": null,
+   "photo": null,
+   "grade": "trap",
+   "reason": "cultivated species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 3384195854,
+   "species": "Miconia crenata",
+   "family": "Melastomataceae",
+   "vernacular": null,
+   "lon": 101.471718,
+   "lat": 3.125525,
+   "eventDate": "2021-09-14",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "hudzrul",
+   "insideForest": false,
+   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "status": "invasive",
+   "tags": [
+    "invasive",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
+    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+   },
+   "distanceM": 712,
+   "uncertaintyM": 800,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/157252042/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "hudzrul",
+    "local": "/photos/3384195854.jpg"
+   },
+   "grade": "trap",
+   "reason": "invasive species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 2294409409,
+   "species": "Dicranopteris linearis",
+   "family": "Gleicheniaceae",
+   "vernacular": null,
+   "lon": 101.483435,
+   "lat": 3.132029,
+   "eventDate": "2019-04-02",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "hajarxami",
+   "insideForest": true,
+   "role": "Sprawling fern of secondary forest, used as groundcover and for slope stabilisation.",
+   "status": "native",
+   "tags": [
+    "soil",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Dicranopteris linearis var. linearis",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1547",
+    "quote": "Large fern, sprawling up to 3 metres, has characteristic forking stems growing along the ground."
+   },
+   "distanceM": 716,
+   "uncertaintyM": 31428,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33941306/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "hajarxami",
+    "local": "/photos/2294409409.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location only good to 31428 m"
+  },
+  {
+   "gbifId": 2235532278,
+   "species": "Dicranopteris linearis",
+   "family": "Gleicheniaceae",
+   "vernacular": null,
+   "lon": 101.483455,
+   "lat": 3.132163,
+   "eventDate": "2019-04-02",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "hajarxami",
+   "insideForest": true,
+   "role": "Sprawling fern of secondary forest, used as groundcover and for slope stabilisation.",
+   "status": "native",
+   "tags": [
+    "soil",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Dicranopteris linearis var. linearis",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1547",
+    "quote": "Large fern, sprawling up to 3 metres, has characteristic forking stems growing along the ground."
+   },
+   "distanceM": 730,
+   "uncertaintyM": 5,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33941380/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "hajarxami",
+    "local": "/photos/2235532278.jpg"
+   },
+   "grade": "cited",
+   "reason": "role sourced, but 730 m from the road"
+  },
+  {
+   "gbifId": 2236209755,
+   "species": "Miconia crenata",
+   "family": "Melastomataceae",
+   "vernacular": null,
+   "lon": 101.483394,
+   "lat": 3.132175,
+   "eventDate": "2019-04-02",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "hajarxami",
+   "insideForest": true,
+   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "status": "invasive",
+   "tags": [
+    "invasive",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
+    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+   },
+   "distanceM": 732,
+   "uncertaintyM": 5,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33941365/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "hajarxami",
+    "local": "/photos/2236209755.jpg"
+   },
+   "grade": "trap",
+   "reason": "invasive species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 5007006328,
+   "species": "Epipremnum giganteum",
+   "family": "Araceae",
+   "vernacular": null,
+   "lon": 101.472305,
+   "lat": 3.126647,
+   "eventDate": "2021-10-03",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "黑乎乎君",
+   "insideForest": false,
+   "role": "Epiphytic climber on limestone and forest trees; birds probably eat its fruit.",
+   "status": "native",
+   "tags": [
+    "climber",
+    "food-for-wildlife"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Epipremnum giganteum",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5887",
+    "quote": "Its fruits are probably eaten by birds."
+   },
+   "distanceM": 753,
+   "uncertaintyM": null,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161437984/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "黑乎乎君",
+    "local": "/photos/5007006328.jpg"
+   },
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
+  },
+  {
+   "gbifId": 3097180338,
+   "species": "Miconia crenata",
+   "family": "Melastomataceae",
+   "vernacular": null,
+   "lon": 101.484047,
+   "lat": 3.132799,
+   "eventDate": "2019-04-02",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "hajarxami",
+   "insideForest": true,
+   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "status": "invasive",
+   "tags": [
+    "invasive",
+    "edge"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
+    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+   },
+   "distanceM": 790,
+   "uncertaintyM": 5,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33944449/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "hajarxami",
+    "local": "/photos/3097180338.jpg"
+   },
+   "grade": "trap",
+   "reason": "invasive species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 5007154516,
+   "species": "Melastoma malabathricum",
+   "family": "Melastomataceae",
+   "vernacular": null,
+   "lon": 101.478645,
+   "lat": 3.131056,
+   "eventDate": "2024-08-21",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "aliciatww",
+   "insideForest": true,
+   "role": "Pioneer shrub of open ground whose fruit is eaten by birds, squirrels and monkeys.",
+   "status": "native",
+   "tags": [
+    "pioneer",
+    "edge",
+    "food-for-wildlife",
+    "pollinators"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Melastoma malabathricum",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221",
+    "quote": "It is a pioneer species frequently found in wastelands and secondary forests."
+   },
+   "distanceM": 810,
+   "uncertaintyM": 3,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422799784/original.jpeg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "aliciatww",
+    "local": "/photos/5007154516.jpg"
+   },
+   "grade": "cited",
+   "reason": "role sourced, but 810 m from the road"
+  },
+  {
+   "gbifId": 6519800330,
+   "species": "Strobilanthes reptans",
+   "family": "Acanthaceae",
+   "vernacular": null,
+   "lon": 101.476974,
+   "lat": 3.113693,
+   "eventDate": "2026-08-29",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Christopher Caine",
+   "insideForest": false,
+   "role": null,
+   "status": "unknown",
+   "tags": [],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Strobilanthes reptans",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/0/2088",
+    "quote": null
+   },
+   "distanceM": 855,
+   "uncertaintyM": null,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724950284/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Christopher Caine",
+    "local": "/photos/6519800330.jpg"
+   },
+   "grade": "inferred",
+   "reason": "no published source for its role here"
+  },
+  {
+   "gbifId": 6518726596,
+   "species": "Nepenthes gracilis",
+   "family": "Nepenthaceae",
+   "vernacular": null,
+   "lon": 101.48587,
+   "lat": 3.13367,
+   "eventDate": "2026-09-03",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Chloe K.",
+   "insideForest": false,
+   "role": "Climbing pitcher plant whose modified leaves trap small crawling insects such as ants.",
+   "status": "native",
+   "tags": [
+    "climber"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Nepenthes gracilis",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1458",
+    "quote": "The pitchers are modified leaves which trap small, crawling insects"
+   },
+   "distanceM": 860,
+   "uncertaintyM": 9,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727841613/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "creator": "Chloe K.",
+    "local": "/photos/6518726596.jpg"
+   },
+   "grade": "cited",
+   "reason": "role sourced, but 860 m from the road"
+  },
+  {
+   "gbifId": 6479204670,
+   "species": "Acacia auriculiformis",
+   "family": "Fabaceae",
+   "vernacular": null,
+   "lon": 101.493677,
+   "lat": 3.122733,
+   "eventDate": "2022-10-10",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "arislooi",
+   "insideForest": false,
+   "role": "Planted wattle from Australasia whose nitrogen-fixing bacteria help restore poor wasteland soils.",
+   "status": "introduced",
+   "tags": [
+    "planted",
+    "soil",
+    "food-for-wildlife"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Acacia auriculiformis",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2693",
+    "quote": "Grown on wastelands as it contains nitrogen-fixing bacteria which can rejuvenate soils poor in nutrients."
+   },
+   "distanceM": 905,
+   "uncertaintyM": 4,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241678225/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "arislooi",
+    "local": "/photos/6479204670.jpg"
+   },
+   "grade": "trap",
+   "reason": "introduced species, so it says nothing about the native forest"
+  },
+  {
+   "gbifId": 6452367580,
+   "species": "Nepenthes mirabilis",
+   "family": "Nepenthaceae",
+   "vernacular": null,
+   "lon": 101.476961,
+   "lat": 3.131407,
+   "eventDate": "2026-07-11",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Jia-En Ho",
+   "insideForest": true,
+   "role": "Carnivorous pitcher plant of open, exposed ground that traps insects in its pitchers.",
+   "status": "native",
+   "tags": [
+    "edge"
+   ],
+   "roleSource": {
+    "title": "Plant Signaling & Behavior (PMC), Interspecific variation in prey capture behavior by co-occurring Nepenthes pitcher plants",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4091343",
+    "quote": "N. gracilis and N. mirabilis are abundant in open, exposed areas."
+   },
+   "distanceM": 962,
+   "uncertaintyM": 9,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697653630/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Jia-En Ho",
+    "local": "/photos/6452367580.jpg"
+   },
+   "grade": "cited",
+   "reason": "role sourced, but 962 m from the road"
+  },
+  {
+   "gbifId": 4046614452,
+   "species": "Blechnopsis orientalis",
+   "family": "Blechnaceae",
+   "vernacular": null,
+   "lon": 101.47673,
+   "lat": 3.131303,
+   "eventDate": "2021-11-08",
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "recordedBy": "Akmal Idham",
+   "insideForest": true,
+   "role": "Sun-loving fern of creek banks, seepage areas, swamps and open forest margins.",
+   "status": "native",
+   "tags": [
+    "edge",
+    "water"
+   ],
+   "roleSource": {
+    "title": "NParks Flora & Fauna Web, Blechnopsis orientalis",
+    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/5/5542",
+    "quote": "a range of habitats"
+   },
+   "distanceM": 972,
+   "uncertaintyM": 6,
+   "photo": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167897258/original.jpg",
+    "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "creator": "Akmal Idham",
+    "local": "/photos/4046614452.jpg"
+   },
+   "grade": "cited",
+   "reason": "role sourced, but 972 m from the road"
+  }
+ ]
+}

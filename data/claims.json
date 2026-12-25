@@ -1,0 +1,23 @@
+[
+  {
+    "id": "scrub",
+    "text": "This isn't forest reserve. It's scrub, and a road through scrub harms nothing.",
+    "needs": ["canopy", "understory"],
+    "paraphrase": "Paraphrase of the Selangor exco's position that the works are outside permanent forest reserve.",
+    "sources": ["https://malaysia.news.yahoo.com/shah-alam-community-forest-not-013400633.html"]
+  },
+  {
+    "id": "nothing-rare",
+    "text": "Name one thing here worth stopping a road for. It's the same weeds as any roadside.",
+    "needs": ["rare"],
+    "paraphrase": "Paraphrase of the council's defence that the project's land status is legally valid.",
+    "sources": ["https://www.thestar.com.my/metro/metro-news/2026/03/03/shah-alam-forest-link-road-70-complete"]
+  },
+  {
+    "id": "no-one-outside",
+    "text": "Whatever happens inside this forest stays inside it. The neighbours won't notice.",
+    "needs": ["soil", "water"],
+    "paraphrase": "Counter to Peka's November 2026 statement linking Shah Alam flash floods to forest clearing.",
+    "sources": ["https://newswav.com/article/deforestation-worsening-shah-alam-s-flood-risk-says-peka-A2611_h51q8q"]
+  }
+]

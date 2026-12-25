@@ -1,0 +1,90 @@
+// Builds data/evidence.json (the saved snapshot the game falls back to) and downloads usable photos.
+// Usage: node scripts/build-evidence.mjs   (re-run any time; OSM is cached in data/raw/)
+import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
+import { gradeRecord } from '../src/rules.js';
+import { insideEdges } from '../src/geo.js';
+
+const SACF_RELATION = 18165254;
+const ROAD_WAY = 1352630127;
+const WORLD_M = 1000; // plants farther than this from the road are left out of the game world
+const UA = { 'User-Agent': 'forest-that-testifies/0.1 (CrackleHacks 2026)' };
+const exists = (p) => access(p).then(() => true, () => false);
+
+async function overpass(query, cache) {
+  if (await exists(cache)) return JSON.parse(await readFile(cache, 'utf8'));
+  const res = await fetch('https://overpass-api.de/api/interpreter', {
+    method: 'POST', headers: UA, body: new URLSearchParams({ data: query }),
+  });
+  if (!res.ok) throw new Error(`Overpass ${res.status}`);
+  const json = await res.json();
+  await writeFile(cache, JSON.stringify(json));
+  return json;
+}
+
+async function gbif(bounds) {
+  const out = [];
+  for (let offset = 0; ; offset += 300) {
+    const q = new URLSearchParams({
+      kingdom_key: 6, has_coordinate: true, has_geospatial_issue: false, limit: 300, offset,
+      decimal_latitude: `${bounds.minlat - 0.01},${bounds.maxlat + 0.01}`,
+      decimal_longitude: `${bounds.minlon - 0.01},${bounds.maxlon + 0.01}`,
+    });
+    const res = await fetch(`https://api.gbif.org/v1/occurrence/search?${q}`, { headers: UA });
+    if (!res.ok) throw new Error(`GBIF ${res.status}`);
+    const page = await res.json();
+    out.push(...page.results);
+    if (page.endOfRecords || offset > 3000) return out;
+  }
+}
+
+await mkdir('data/raw', { recursive: true });
+const rel = (await overpass(`[out:json];rel(${SACF_RELATION});out geom;`, 'data/raw/sacf_rel.json')).elements[0];
+const roadEl = (await overpass(`[out:json];way(${ROAD_WAY});out tags geom;`, 'data/raw/road.json')).elements[0];
+const road = roadEl.geometry.map((p) => [p.lon, p.lat]);
+const boundaryEdges = rel.members
+  .filter((m) => m.type === 'way' && m.role === 'outer')
+  .flatMap((m) => m.geometry.slice(1).map((p, i) => [[m.geometry[i].lon, m.geometry[i].lat], [p.lon, p.lat]]));
+
+const roles = (await exists('data/roles.json')) ? JSON.parse(await readFile('data/roles.json', 'utf8')) : [];
+const roleOf = new Map(roles.map((r) => [r.species, r]));
+
+const records = await gbif(rel.bounds);
+const plants = [];
+for (const rec of records) {
+  if (!rec.species) continue;
+  const role = roleOf.get(rec.species);
+  const g = gradeRecord(rec, road, role);
+  if (g.distanceM > WORLD_M) continue;
+  plants.push({
+    gbifId: rec.key, species: rec.species, family: rec.family, vernacular: rec.vernacularName || null,
+    lon: rec.decimalLongitude, lat: rec.decimalLatitude, eventDate: rec.eventDate?.slice(0, 10) || null,
+    basisOfRecord: rec.basisOfRecord, recordedBy: rec.recordedBy || null,
+    insideForest: insideEdges([rec.decimalLongitude, rec.decimalLatitude], boundaryEdges),
+    role: role?.role || null, status: role?.status || 'unknown', tags: role?.tags || [],
+    roleSource: role?.sourceUrl ? { title: role.source, url: role.sourceUrl, quote: role.quote } : null,
+    ...g,
+  });
+}
+
+// Download each usable photo once so the game works offline.
+for (const p of plants) {
+  if (!p.photo) continue;
+  const file = `public/photos/${p.gbifId}.jpg`;
+  if (!(await exists(file))) {
+    const res = await fetch(p.photo.url.replace('/original.', '/medium.'), { headers: UA });
+    if (res.ok) await writeFile(file, Buffer.from(await res.arrayBuffer()));
+    else { p.photo = null; continue; }
+  }
+  p.photo.local = `/photos/${p.gbifId}.jpg`;
+}
+
+const evidence = {
+  snapshotDate: new Date().toISOString().slice(0, 10),
+  forest: { name: rel.tags.name, osmRelation: SACF_RELATION, tags: rel.tags, edges: boundaryEdges },
+  corridor: { osmWay: ROAD_WAY, tags: roadEl.tags, line: road, source: `OpenStreetMap way ${ROAD_WAY}` },
+  claims: JSON.parse(await readFile('data/claims.json', 'utf8')),
+  plants: plants.sort((a, b) => a.distanceM - b.distanceM),
+};
+await writeFile('data/evidence.json', JSON.stringify(evidence, null, 1));
+const count = (g) => plants.filter((p) => p.grade === g).length;
+console.log(`${plants.length} plants within ${WORLD_M} m: observed ${count('observed')}, cited ${count('cited')}, inferred ${count('inferred')}, trap ${count('trap')}; photos ${plants.filter((p) => p.photo).length}`);
