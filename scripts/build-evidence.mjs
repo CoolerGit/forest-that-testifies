@@ -45,6 +45,18 @@ const boundaryEdges = rel.members
   .filter((m) => m.type === 'way' && m.role === 'outer')
   .flatMap((m) => m.geometry.slice(1).map((p, i) => [[m.geometry[i].lon, m.geometry[i].lat], [p.lon, p.lat]]));
 
+// Trails and water around the forest, so the walkable map follows real geography.
+const b = rel.bounds, pad = 0.006;
+const bbox = `${b.minlat - pad},${b.minlon - pad},${b.maxlat + pad},${b.maxlon + pad}`;
+const around = (await overpass(
+  `[out:json];(way[highway~"^(path|footway|track)$"](${bbox});way[natural=water](${bbox});way[waterway](${bbox}););out tags geom;`,
+  'data/raw/around.json',
+)).elements;
+const line = (w) => w.geometry.map((p) => [p.lon, p.lat]);
+const trails = around.filter((w) => w.tags.highway).map((w) => ({ name: w.tags.name || null, line: line(w) }));
+const water = around.filter((w) => w.tags.natural === 'water').map((w) => ({ name: w.tags.name || null, ring: line(w) }));
+const streams = around.filter((w) => w.tags.waterway).map((w) => ({ name: w.tags.name || null, line: line(w) }));
+
 const roles = (await exists('data/roles.json')) ? JSON.parse(await readFile('data/roles.json', 'utf8')) : [];
 const roleOf = new Map(roles.map((r) => [r.species, r]));
 
@@ -82,6 +94,7 @@ const evidence = {
   snapshotDate: new Date().toISOString().slice(0, 10),
   forest: { name: rel.tags.name, osmRelation: SACF_RELATION, tags: rel.tags, edges: boundaryEdges },
   corridor: { osmWay: ROAD_WAY, tags: roadEl.tags, line: road, source: `OpenStreetMap way ${ROAD_WAY}` },
+  trails, water, streams,
   claims: JSON.parse(await readFile('data/claims.json', 'utf8')),
   plants: plants.sort((a, b) => a.distanceM - b.distanceM),
 };

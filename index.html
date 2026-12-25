@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Forest That Testifies</title>
+  <meta name="description" content="Walk Shah Alam Community Forest, collect evidence from real plant records, and defend it at the hearing on the road being built through it.">
+  <link rel="preload" href="/fonts/chillax-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/gambetta-400i.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+  <canvas id="world" tabindex="-1" aria-label="Top-down map of Shah Alam Community Forest. Marked plants are real plant records at their recorded positions."></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="hud hud-place panel">
+    <p class="place-name">Shah Alam Community Forest</p>
+    <p class="place-road"><span class="road-swatch" aria-hidden="true"></span><span id="roadDist">Road</span></p>
+    <p class="place-where" id="where"></p>
+  </header>
+
+  <div class="hud hud-map panel">
+    <canvas id="minimap" aria-label="Minimap: the yellow line is the road, light squares are plants you have not examined yet"></canvas>
+  </div>
+
+  <p class="hud hud-hint panel" id="hint"></p>
+
+  <section class="hud hud-case panel" aria-label="Case file">
+    <p class="case-count" id="caseCount"></p>
+    <ol class="slots" id="slots"></ol>
+    <button class="btn btn-primary" id="toHearing" disabled></button>
+  </section>
+
+  <p class="snapshot" id="snapshot"></p>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <dialog id="card" class="card" aria-labelledby="cardName">
+    <div class="card-grid">
+      <figure class="card-photo">
+        <img id="cardImg" alt="" width="480" height="600">
+        <div id="cardNoPhoto" class="no-photo" hidden>No photo with an open licence exists for this record.</div>
+        <figcaption id="cardCredit"></figcaption>
+        <p id="cardStamp" class="stamp"></p>
+      </figure>
+      <div class="card-body">
+        <h2 id="cardName" class="binomial"></h2>
+        <p id="cardFamily" class="family"></p>
+        <p id="cardReason" class="reason"></p>
+        <p id="cardRole" class="role"></p>
+        <p class="tags-label">What this card can prove</p>
+        <ul id="cardTags" class="tags"></ul>
+        <dl class="record">
+          <dt>Record</dt><dd id="cardRecord"></dd>
+          <dt>Position</dt><dd id="cardWhere"></dd>
+          <dt>Source</dt><dd id="cardSource"></dd>
+        </dl>
+        <div class="card-actions">
+          <button id="cardAdd" class="btn btn-primary" autofocus></button>
+          <button id="cardLeave" class="btn">Leave it</button>
+        </div>
+        <p id="cardFull" class="card-note" hidden>Your case file is full. Open a card in it and remove it to make room.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="title" id="title">
+    <div class="title-card panel">
+      <h1>The Forest That Testifies</h1>
+      <p class="title-lede">A road is being built through Shah Alam Community Forest. Walk it before the hearing, and collect the plants that prove what the road would destroy.</p>
+      <p class="title-fine">Every marked plant is a real GBIF record, placed at the coordinates where someone recorded it.</p>
+      <button class="btn btn-primary btn-big" id="start">Start walking</button>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

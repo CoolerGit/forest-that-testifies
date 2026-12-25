@@ -3,7 +3,13 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "build:data": "node scripts/build-evidence.mjs",
     "test": "node --test scripts/*.test.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
   }
 }
