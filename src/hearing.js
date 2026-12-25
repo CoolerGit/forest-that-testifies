@@ -2,6 +2,7 @@
 import { resolveHearing } from './rules.js';
 import { coach } from './coach.js';
 import { fieldNotes } from './graph.js';
+import { mountStage } from './pixelstage.js';
 import { setRibbon, shownGrade, icon, mainPhoto } from './card.js';
 
 const $ = (id) => document.getElementById(id);
@@ -74,6 +75,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
 
   // Ace Attorney style: the line types out; click the text box to finish it at once.
   const court = $('court');
+  mountStage($('stageCanvas'), court);
   let typing = null;
   function say(text, pose = 'idle') {
     court.dataset.pose = pose;

@@ -174,33 +174,8 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 
 /* Courtroom stage. Wood and skin are mixed from tokens; the developer keeps survey yellow. */
 .court { --wood: color-mix(in srgb, var(--laterite) 55%, var(--ink)); --skin: color-mix(in srgb, var(--laterite) 30%, var(--paper)); position: relative; }
+.court-stage.pixel { aspect-ratio: 208 / 58; image-rendering: pixelated; image-rendering: crisp-edges; }
 .court-stage { display: block; width: 100%; height: auto; border: var(--border); border-radius: var(--radius); box-shadow: var(--shadow); background: var(--canopy); }
-.court-stage * { stroke-linejoin: round; stroke-linecap: round; }
-.c-wall { fill: var(--canopy); }
-.c-slats path { stroke: color-mix(in srgb, var(--canopy) 70%, var(--ink)); stroke-width: 6; }
-.c-bench, .c-bench-top, .d-podium-top { fill: var(--wood); stroke: var(--ink); stroke-width: 4; }
-.c-bench-line, .d-podium-line { stroke: color-mix(in srgb, var(--wood) 60%, var(--ink)); stroke-width: 4; }
-.c-wainscot { fill: color-mix(in srgb, var(--wood) 55%, var(--canopy)); }
-.c-rail { stroke: var(--ink); stroke-width: 5; }
-.c-insets rect { fill: none; stroke: color-mix(in srgb, var(--wood) 45%, var(--ink)); stroke-width: 3; }
-.c-chairs path { fill: color-mix(in srgb, var(--laterite) 70%, var(--ink)); stroke: var(--ink); stroke-width: 4; }
-.c-tufts circle { fill: color-mix(in srgb, var(--laterite) 40%, var(--ink)); }
-.c-gavel rect { fill: var(--wood); stroke: var(--ink); stroke-width: 3; }
-.c-gavel path { stroke: var(--ink); stroke-width: 4; }
-.d-shade { fill: color-mix(in srgb, var(--label) 70%, var(--rule)); }
-.d-pocket { fill: none; stroke: var(--ink); stroke-width: 3; }
-.d-pen { stroke: var(--laterite); stroke-width: 4; }
-.d-collar { fill: var(--paper); stroke: var(--ink); stroke-width: 3; }
-.d-neck-shade, .d-face-shade { fill: color-mix(in srgb, var(--skin) 78%, var(--laterite)); }
-.d-brim-shade { fill: color-mix(in srgb, var(--skin) 70%, var(--laterite)); }
-.d-face { stroke-width: 5; }
-.d-glint { fill: var(--paper); }
-.d-hat-shine { fill: none; stroke: var(--paper); stroke-width: 5; opacity: .7; }
-.d-cuff { fill: var(--paper); stroke: var(--ink); stroke-width: 3; }
-.d-mic { fill: none; stroke: var(--ink); stroke-width: 5; }
-.d-mic-head { fill: var(--ink); }
-.d-podium { fill: color-mix(in srgb, var(--wood) 80%, var(--ink)); stroke: var(--ink); stroke-width: 4; }
-.c-plate { fill: var(--label); stroke: var(--ink); stroke-width: 3; }
 .stage-wrap { position: relative; }
 /* Interjection: one shout fills the stage, then clears before the line types out. */
 .interject { position: absolute; inset: 0; display: none; place-items: center; pointer-events: none; border-radius: var(--radius); background: color-mix(in srgb, var(--ink) 45%, transparent); }
@@ -209,37 +184,8 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 .court.burst .interject span { animation: shout 750ms var(--ease); }
 @keyframes flash { 0% { opacity: 0; } 12% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes shout { 0% { transform: rotate(-4deg) scale(.3); } 18% { transform: rotate(-4deg) scale(1.12); } 30%, 100% { transform: rotate(-4deg) scale(1); } }
-.dev-plate { fill: var(--survey); }
-.c-plate-text { fill: var(--ink); font: 700 17px var(--ui); }
-.c-floor { fill: color-mix(in srgb, var(--canopy) 60%, var(--ink)); }
-.d-shirt { fill: var(--label); stroke: var(--ink); stroke-width: 4; }
-.d-vest { fill: var(--survey); stroke: var(--ink); stroke-width: 4; }
-.d-stripe { stroke: var(--paper); stroke-width: 8; }
-.d-tie { fill: var(--laterite); stroke: var(--ink); stroke-width: 3; }
-.d-skin { fill: var(--skin); stroke: var(--ink); stroke-width: 4; }
-.d-hair { fill: var(--ink); }
-.d-eye { fill: var(--ink); }
-.d-brow { stroke: var(--ink); stroke-width: 5; fill: none; }
-.d-line, .d-nose { stroke: var(--ink); stroke-width: 4; fill: none; }
-.d-mouth { fill: var(--ink); }
-.d-sweat { fill: var(--label); stroke: var(--ink); stroke-width: 3; }
-.d-hat { fill: var(--survey); stroke: var(--ink); stroke-width: 4; }
-.d-ridge { stroke: var(--ink); stroke-width: 4; }
-.d-sleeve { fill: var(--label); stroke: var(--ink); stroke-width: 4; }
-.d-head, .d-whole { transform-box: fill-box; transform-origin: 50% 100%; transition: transform 200ms var(--ease); }
-.d-arm-point, .d-face-smug, .d-face-hit { display: none; }
-.court[data-pose="point"] .d-arm-point { display: inline; }
-.court[data-pose="point"] .d-arm-rest { display: none; }
-.court[data-pose="point"] .d-whole { transform: translateX(-10px) rotate(-2deg); }
-.court[data-pose="smug"] .d-face-smug, .court[data-pose="point"] .d-face-smug, .court[data-pose="hit"] .d-face-hit { display: inline; }
-.court[data-pose="smug"] .d-face-calm, .court[data-pose="point"] .d-face-calm, .court[data-pose="hit"] .d-face-calm { display: none; }
-.court[data-pose="smug"] .d-head { transform: rotate(4deg); }
-.court[data-pose="hit"] .d-whole { transform: translateX(18px) rotate(4deg); }
-.court[data-pose="hit"] .d-head { transform: rotate(-8deg); }
 .court.shake .court-stage { animation: shake 320ms linear; }
 @keyframes shake { 25% { transform: translate(-8px, 2px); } 50% { transform: translate(7px, -2px); } 75% { transform: translate(-4px, 1px); } }
-.d-whole { animation: breathe 3.2s ease-in-out infinite; }
-@keyframes breathe { 50% { translate: 0 -3px; } }
 .textbox { position: relative; margin: var(--s4) 0 0; padding: var(--s4) var(--s6) var(--s4); min-height: 88px; background: var(--ink); color: var(--paper); border: 2px solid var(--label); border-radius: var(--radius); box-shadow: var(--shadow); cursor: pointer; }
 .textbox-name { position: absolute; top: -18px; left: var(--s4); padding: 2px var(--s3); background: var(--survey); color: var(--ink); border: var(--border); border-radius: 6px; font-weight: 700; font-size: var(--t13); }
 .textbox-line { font: 600 var(--t20)/1.4 var(--ui); }

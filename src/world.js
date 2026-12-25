@@ -95,7 +95,7 @@ export function palette() {
   const mix = (a, b, t, al = 1) => `rgba(${T[a].map((c, i) => Math.round(c + (T[b][i] - c) * t)).join(',')},${al})`;
   const tok = (n, al = 1) => mix(n, n, 0, al);
   return {
-    mix, tok,
+    T, mix, tok,
     ground: mix('canopy', 'ink', 0.45),
     speckle: mix('canopy', 'fern', 0.4, 0.35),
     water: mix('ink', 'canopy', 0.45),
