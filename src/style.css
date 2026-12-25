@@ -44,7 +44,7 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 .place-where { font-size: var(--t13); color: var(--label); }
 
 .hud-map { top: var(--s4); right: var(--s4); padding: var(--s1); line-height: 0; }
-#minimap { width: 168px; height: 168px; border-radius: 6px; }
+#minimap { width: 208px; height: 208px; border-radius: 6px; }
 
 .hud-hint { left: 50%; top: var(--s4); transform: translateX(-50%); padding: var(--s2) var(--s4); font-weight: 600; max-width: min(560px, calc(100vw - 420px)); text-align: center; transition: opacity 600ms var(--ease) 1.2s; }
 .hud-hint.gone { opacity: 0; pointer-events: none; }
@@ -78,13 +78,24 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 .card::backdrop { background: color-mix(in srgb, var(--ink) 60%, transparent); }
 .card-grid { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: var(--s6); padding: var(--s6); }
 .card-photo { position: relative; }
-.card-photo img, .no-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: var(--border); border-radius: 6px; background: var(--canopy); }
+.card-photo img, .no-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: var(--canopy); }
 .no-photo { display: grid; place-items: center; padding: var(--s6); text-align: center; color: var(--label); font-weight: 600; }
 .no-photo[hidden] { display: none; }
 .card-photo figcaption { margin-top: var(--s2); font-size: var(--t13); }
 .card a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 2px; }
-.stamp { position: absolute; top: var(--s3); left: var(--s3); display: inline-flex; align-items: center; gap: var(--s2); padding: var(--s1) var(--s3); border: 3px solid; border-radius: 6px; font: 700 var(--t20)/1.2 var(--ui); letter-spacing: .08em; text-transform: uppercase; transform: rotate(-8deg); box-shadow: 3px 3px 0 var(--ink); }
-.stamp svg { width: 20px; height: 20px; }
+.photo-frame { position: relative; overflow: hidden; border: var(--border); border-radius: var(--radius); }
+/* Grade ribbon across the photo's top-left corner, clipped by the frame. */
+.stamp { position: absolute; top: 50px; left: -55px; width: 240px; display: flex; justify-content: center; align-items: center; gap: var(--s2); padding: 5px 0; border: 3px solid; border-left: 0; border-right: 0; font: 700 var(--t16)/1.2 var(--ui); letter-spacing: .1em; text-transform: uppercase; transform: rotate(-45deg); box-shadow: 0 3px 0 var(--ink); }
+.stamp svg { width: 18px; height: 18px; }
+.zoom { position: absolute; right: var(--s3); bottom: var(--s3); display: grid; place-items: center; width: 40px; height: 40px; border: var(--border); border-radius: var(--radius); background: var(--label); color: var(--ink); box-shadow: 2px 2px 0 var(--ink); cursor: zoom-in; transition: transform 160ms var(--ease); }
+.zoom:hover { transform: translate(-1px, -1px); }
+.zoom[hidden] { display: none; }
+#cardImg { cursor: zoom-in; }
+.lightbox { margin: auto; padding: 0; max-width: 94vw; max-height: 94dvh; background: var(--ink); border: var(--border); border-radius: var(--radius); box-shadow: 8px 8px 0 var(--ink); color: var(--paper); overflow: hidden; }
+.lightbox::backdrop { background: color-mix(in srgb, var(--ink) 85%, transparent); }
+.lightbox img { display: block; height: calc(94dvh - 64px); width: auto; max-width: 94vw; margin: 0 auto; object-fit: contain; cursor: zoom-out; }
+.lb-bar { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); padding: var(--s3) var(--s4); background: var(--canopy); font-size: var(--t13); }
+.lb-bar a { color: inherit; }
 .binomial { font: italic 400 var(--t39)/1.05 var(--label-font); }
 .family { margin-top: var(--s1); font-weight: 600; }
 .reason { margin-top: var(--s4); padding: var(--s2) var(--s3); border-left: 4px solid var(--ink); background: var(--paper); font-weight: 600; }

@@ -2,11 +2,11 @@
 import { buildWorld, palette, TileCache, minimapBase, CORRIDOR_HALF } from './world.js';
 import { openCard, renderCaseFile } from './card.js';
 
-const SPEED = 70; // metres per second: a game pace, roughly 15 s to cross a kilometre
-const RUN = 1.7;
+const SPEED = 115; // metres per second: a game pace, under 9 s to cross a kilometre
+const RUN = 1.6;
 const NEAR = 12; // metres at which a plant can be examined
 const CASE_MAX = 6;
-const MINI = 168;
+const MINI = 208;
 const SPRITE = 1.7; // player and plant markers drawn larger than life so they read at a glance
 const KEYS = { w: [0, -1], arrowup: [0, -1], s: [0, 1], arrowdown: [0, 1], a: [-1, 0], arrowleft: [-1, 0], d: [1, 0], arrowright: [1, 0] };
 const $ = (id) => document.getElementById(id);
@@ -231,10 +231,11 @@ export function startWalk(evidence, { onHearing }) {
     for (const p of world.plants) {
       const [x, y] = mbase.to(p.x, p.y);
       mctx.fillStyle = inCase(p) ? pal.tok('fern') : examined.has(p.gbifId) ? pal.tok('rule') : pal.tok('label');
-      mctx.fillRect(x - 1.5, y - 1.5, 3, 3);
+      mctx.fillRect(x - 3, y - 3, 6, 6);
+      mctx.lineWidth = 1; mctx.strokeStyle = pal.tok('ink'); mctx.strokeRect(x - 3, y - 3, 6, 6);
     }
     const [x, y] = mbase.to(player.x, player.y);
-    mctx.beginPath(); mctx.arc(x, y, 4, 0, 7);
+    mctx.beginPath(); mctx.arc(x, y, 5, 0, 7);
     mctx.fillStyle = pal.tok('paper'); mctx.fill(); mctx.lineWidth = 2; mctx.strokeStyle = pal.tok('ink'); mctx.stroke();
   }
 

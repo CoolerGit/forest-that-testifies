@@ -35,6 +35,8 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   img.hidden = !plant.photo;
   $('cardNoPhoto').hidden = !!plant.photo;
   if (plant.photo) { img.src = plant.photo.local || plant.photo.url; img.alt = `Photo of ${plant.species}`; }
+  $('cardZoom').hidden = !plant.photo;
+  $('cardZoom').onclick = img.onclick = () => enlarge(plant);
   $('cardCredit').replaceChildren(...(plant.photo ? ['Photo: ', plant.photo.creator, ', ', link(licenceName(plant.photo.licence), plant.photo.licence)] : []));
 
   const stamp = $('cardStamp');
@@ -79,10 +81,26 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   dialog.scrollTop = 0; // autofocus on the button must not scroll the photo away on phones
   if (!reduced()) {
     dialog.animate([{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'none' }], { duration: 220, easing: EASE });
-    stamp.animate([{ opacity: 0, transform: 'scale(1.9) rotate(-16deg)' }, { opacity: 1, transform: 'scale(1) rotate(-8deg)' }],
-      { duration: 240, delay: 180, easing: EASE, fill: 'backwards' });
+    stamp.animate([{ transform: 'rotate(-45deg) translateX(-110%)' }, { transform: 'rotate(-45deg) translateX(6%)', offset: 0.8 }, { transform: 'rotate(-45deg)' }],
+      { duration: 320, delay: 180, easing: EASE, fill: 'backwards' });
   }
 }
+
+// Full-size photo: show the saved copy at once, swap in the original when it arrives (offline keeps the copy).
+const lightbox = $('lightbox');
+function enlarge(plant) {
+  const lb = $('lbImg');
+  lb.src = plant.photo.local || plant.photo.url;
+  lb.alt = `Photo of ${plant.species}, enlarged`;
+  const hi = new Image();
+  hi.onload = () => { if (lightbox.open) lb.src = hi.src; };
+  hi.src = plant.photo.url;
+  $('lbCredit').replaceChildren(plant.species, ' photographed by ', plant.photo.creator, ', ', link(licenceName(plant.photo.licence), plant.photo.licence));
+  lightbox.showModal();
+  if (!reduced()) lb.animate([{ opacity: 0, transform: 'scale(.92)' }, { opacity: 1, transform: 'none' }], { duration: 200, easing: EASE });
+}
+$('lbClose').onclick = () => lightbox.close();
+lightbox.addEventListener('click', (e) => { if (e.target === lightbox || e.target.id === 'lbImg') lightbox.close(); });
 
 dialog.addEventListener('close', () => {
   const cb = current?.onClose;

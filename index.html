@@ -36,10 +36,13 @@
   <dialog id="card" class="card" aria-labelledby="cardName">
     <div class="card-grid">
       <figure class="card-photo">
-        <img id="cardImg" alt="" width="480" height="600">
-        <div id="cardNoPhoto" class="no-photo" hidden>No photo with an open licence exists for this record.</div>
+        <div class="photo-frame">
+          <img id="cardImg" alt="" width="480" height="600">
+          <div id="cardNoPhoto" class="no-photo" hidden>No photo with an open licence exists for this record.</div>
+          <p id="cardStamp" class="stamp"></p>
+          <button id="cardZoom" class="zoom" aria-label="Enlarge photo"><svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9 7M2 14l5-5"/></svg></button>
+        </div>
         <figcaption id="cardCredit"></figcaption>
-        <p id="cardStamp" class="stamp"></p>
       </figure>
       <div class="card-body">
         <h2 id="cardName" class="binomial"></h2>
@@ -59,6 +62,14 @@
         </div>
         <p id="cardFull" class="card-note" hidden>Your case file is full. Open a card in it and remove it to make room.</p>
       </div>
+    </div>
+  </dialog>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Enlarged photo">
+    <img id="lbImg" alt="">
+    <div class="lb-bar">
+      <p id="lbCredit"></p>
+      <button id="lbClose" class="btn" autofocus>Close</button>
     </div>
   </dialog>
 
