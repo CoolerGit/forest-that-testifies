@@ -71,11 +71,29 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
   let index = 0, credibility = 100, picked = [], busy = false;
   const results = claims.map(() => null);
 
-  function say(text, who = 'dev') {
+  // Ace Attorney style: the line types out; click the text box to finish it at once.
+  const court = $('court');
+  let typing = null;
+  function say(text, pose = 'idle') {
+    court.dataset.pose = pose;
     const line = $('hLine');
-    line.textContent = text;
-    line.closest('.dev').dataset.who = who;
-    if (!reduced()) line.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 200, easing: EASE });
+    if (typing) typing.finish();
+    if (reduced()) { line.textContent = text; return Promise.resolve(); }
+    return new Promise((resolve) => {
+      let i = 0;
+      const tick = setInterval(() => { line.textContent = text.slice(0, ++i); if (i >= text.length) done(); }, 22);
+      const done = () => { clearInterval(tick); line.textContent = text; typing = null; resolve(); };
+      typing = { finish: done };
+    });
+  }
+  $('textbox').onclick = () => typing?.finish();
+  function burst(text) {
+    if (reduced()) return;
+    $('burstText').textContent = text;
+    court.classList.remove('burst', 'shake');
+    void court.offsetWidth;
+    court.classList.add('burst', 'shake');
+    setTimeout(() => court.classList.remove('burst'), 900);
   }
 
   function setCred(delta = 0) {
@@ -143,6 +161,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     }));
     $('hVerdict').hidden = true;
     $('hChoose').hidden = false;
+    $('hTable').hidden = true; // the table appears when evidence is presented
     say(claim.text);
     setCred();
     renderTable();
@@ -160,12 +179,15 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     busy = true;
     renderHand();
     $('hChoose').hidden = true;
+    renderTable();
+    $('hTable').hidden = false;
+    if (!reduced()) $('hTable').animate([{ opacity: 0, transform: 'translateY(30px)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: EASE });
     const claim = claims[index];
     const table = $('hTable');
     const els = () => [...table.querySelectorAll('.ecard')];
 
-    say("Let's see your evidence.");
-    await wait(500);
+    await say("Let's see your evidence.");
+    await wait(300);
 
     // Each card's grade is stamped as it lands.
     for (const el of els()) {
@@ -182,8 +204,9 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     await wait(300);
     for (const { card, broke } of result.attacks) {
       const el = table.querySelector(`[data-gbif="${card.gbifId}"]`);
-      say(attackLine(card));
-      await wait(700);
+      if (broke) burst(card.grade === 'trap' ? 'Not native!' : 'Says who?');
+      await say(attackLine(card), broke ? 'point' : 'hit');
+      await wait(250);
       if (!reduced()) el.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-10px) rotate(-2deg)' }, { transform: 'translateX(10px) rotate(2deg)' }, { transform: 'none' }], { duration: 300 });
       await wait(320);
       if (broke) {
@@ -212,7 +235,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     $('hVText').textContent = result.won
       ? `The panel sides with the forest. Your evidence covered ${list(claim.needs.map(words))}.`
       : `The panel sides with the developer. Nothing left standing showed ${list(result.missing.map(words))}. Find it in the forest and come back.`;
-    say(result.won ? (last ? 'This is not over.' : "Fine. You won't be so lucky with the next one.") : 'As I said.');
+    say(result.won ? (last ? 'This is not over.' : "Fine. You won't be so lucky with the next one.") : 'As I said.', result.won ? 'hit' : 'smug');
     const actions = [];
     const btn = (text, primary, fn) => {
       const b = Object.assign(document.createElement('button'), { className: `btn${primary ? ' btn-primary' : ''}`, textContent: text });
@@ -222,7 +245,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     if (credibility <= 0) {
       $('hVStamp').textContent = 'The panel stops listening';
       $('hVText').textContent = 'Too much of your evidence broke under questioning. The case is over. Read the clues more carefully and try again.';
-      say('I think we are done here.');
+      say('I think we are done here.', 'smug');
       btn('Start again', true, () => location.reload());
     } else if (result.won && last) btn('Write the brief', true, () => { root.hidden = true; onFinish({ results, credibility }); });
     else if (result.won) btn('Next hearing', true, () => open(index + 1));

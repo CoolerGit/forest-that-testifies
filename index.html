@@ -131,19 +131,65 @@
         <button class="btn" id="hGuide" type="button">Field guide</button>
       </header>
 
-      <div class="dev">
-        <svg class="dev-avatar" viewBox="0 0 64 64" aria-hidden="true">
-          <circle class="av-face" cx="32" cy="38" r="16"/>
-          <path class="av-hat" d="M15 31a17 15 0 0 1 34 0z"/>
-          <rect class="av-hat" x="10" y="28" width="44" height="6" rx="3"/>
-          <circle class="av-ink" cx="26" cy="39" r="2"/><circle class="av-ink" cx="38" cy="39" r="2"/>
-          <path class="av-mouth" d="M26 46h12"/>
+      <div class="court" id="court" data-pose="idle">
+        <svg class="court-stage" viewBox="0 30 1200 330" role="img" aria-label="The hearing room. The developer stands at his podium; the hearing panel sits behind the bench.">
+          <rect class="c-wall" width="1200" height="440"/>
+          <g class="c-slats"><path d="M80 0v380M200 0v380M320 0v380M440 0v380M560 0v380M680 0v380M800 0v380M920 0v380M1040 0v380M1160 0v380"/></g>
+          <g class="c-exhibit">
+            <rect class="c-frame" x="964" y="36" width="196" height="150" rx="6"/>
+            <rect class="c-map" x="976" y="48" width="172" height="126"/>
+            <circle class="c-tree" cx="1004" cy="78" r="16"/><circle class="c-tree" cx="1030" cy="70" r="14"/><circle class="c-tree" cx="1060" cy="88" r="17"/><circle class="c-tree" cx="1100" cy="72" r="15"/><circle class="c-tree" cx="1126" cy="98" r="14"/><circle class="c-tree" cx="1010" cy="140" r="15"/><circle class="c-tree" cx="1046" cy="150" r="13"/><circle class="c-tree" cx="1122" cy="150" r="16"/>
+            <path class="c-road" d="M976 132c40-6 70-18 100-38s52-34 72-36"/>
+            <text class="c-label" x="1062" y="206" text-anchor="middle">Exhibit: the forest</text>
+          </g>
+          <g class="c-panel">
+            <circle cx="170" cy="118" r="24"/><path d="M128 190c0-34 18-48 42-48s42 14 42 48z"/>
+            <circle cx="300" cy="110" r="26"/><path d="M254 190c0-38 20-52 46-52s46 14 46 52z"/>
+            <circle cx="430" cy="118" r="24"/><path d="M388 190c0-34 18-48 42-48s42 14 42 48z"/>
+          </g>
+          <rect class="c-bench" x="90" y="168" width="420" height="74" rx="4"/>
+          <rect class="c-plate" x="230" y="190" width="140" height="30" rx="3"/>
+          <text class="c-plate-text" x="300" y="211" text-anchor="middle">Hearing panel</text>
+          <rect class="c-floor" y="380" width="1200" height="60"/>
+
+          <g class="dev-body">
+            <g class="d-whole">
+              <path class="d-shirt" d="M694 300c4-52 40-84 126-84s122 32 126 84z"/>
+              <path class="d-vest" d="M712 300c6-44 30-70 74-76l34 76zm216 0c-6-44-30-70-74-76l-34 76z"/>
+              <path class="d-stripe" d="M716 268h66M858 268h66"/>
+              <path class="d-tie" d="M812 222h16l6 16-8 50h-12l-8-50z"/>
+              <rect class="d-skin" x="804" y="188" width="32" height="34" rx="6"/>
+              <g class="d-head">
+                <ellipse class="d-skin" cx="772" cy="150" rx="9" ry="13"/><ellipse class="d-skin" cx="868" cy="150" rx="9" ry="13"/>
+                <ellipse class="d-skin" cx="820" cy="146" rx="48" ry="54"/>
+                <path class="d-hair" d="M776 128c4-14 12-20 22-22l-2 14c-8 2-14 6-20 8z"/>
+                <g class="d-face-calm"><path class="d-brow" d="M792 128l18 3M830 131l18-3"/><ellipse class="d-eye" cx="802" cy="144" rx="4.5" ry="5.5"/><ellipse class="d-eye" cx="838" cy="144" rx="4.5" ry="5.5"/><path class="d-line" d="M806 174c9 4 19 4 28-1"/></g>
+                <g class="d-face-smug"><path class="d-brow" d="M792 124l18 7M830 131l18-7"/><path class="d-line" d="M794 146c5-4 11-4 16 0M830 146c5-4 11-4 16 0"/><path class="d-line" d="M804 172c10 8 24 6 32-4"/></g>
+                <g class="d-face-hit"><path class="d-brow" d="M792 134l18-6M830 128l18 6"/><path class="d-line" d="M797 139l10 10M807 139l-10 10M833 139l10 10M843 139l-10 10"/><ellipse class="d-mouth" cx="820" cy="176" rx="9" ry="7"/><path class="d-sweat" d="M872 112c6 10 8 16 4 21s-12 3-12-4 4-11 8-17z"/></g>
+                <path class="d-nose" d="M820 150l-5 13h8"/>
+                <path class="d-hat" d="M764 118c0-38 24-60 56-60s56 22 56 60z"/>
+                <path class="d-ridge" d="M820 60v58"/>
+                <rect class="d-hat" x="750" y="112" width="140" height="14" rx="7"/>
+              </g>
+              <g class="d-arm-rest"><path class="d-sleeve" d="M712 262c-14 10-20 22-20 34h34c2-10 6-20 10-28z"/><ellipse class="d-skin" cx="710" cy="298" rx="16" ry="10"/><path class="d-sleeve" d="M928 262c14 10 20 22 20 34h-34c-2-10-6-20-10-28z"/><ellipse class="d-skin" cx="930" cy="298" rx="16" ry="10"/></g>
+              <g class="d-arm-point"><path class="d-sleeve" d="M724 238c-50-6-96-20-138-38l-10 26c44 20 92 34 142 38z"/><path class="d-skin" d="M584 198c-14-6-30-8-56-10-6 0-6 8 0 9l30 3-10 8c-4 4 0 12 6 10l22-6c8-2 14-4 20-8z"/><path class="d-sleeve" d="M928 262c14 10 20 22 20 34h-34c-2-10-6-20-10-28z"/><ellipse class="d-skin" cx="930" cy="298" rx="16" ry="10"/></g>
+            </g>
+            <rect class="d-podium-top" x="640" y="288" width="360" height="22" rx="4"/>
+            <path class="d-podium" d="M656 310h328l-14 130H670z"/>
+            <rect class="c-plate dev-plate" x="760" y="340" width="120" height="30" rx="3"/>
+            <text class="c-plate-text" x="820" y="361" text-anchor="middle">Developer</text>
+          </g>
+
+          <g class="c-burst" id="burst">
+            <path d="M420 120l40-42 6 50 54-30-22 48 58 4-50 28 44 34-58-6 10 54-40-38-26 50-12-54-48 28 20-50-54-12 52-26-40-36 56 8z"/>
+            <text id="burstText" x="440" y="180" text-anchor="middle">Says who?</text>
+          </g>
         </svg>
-        <div class="dev-say">
-          <p class="dev-name">The developer</p>
-          <p class="dev-line" id="hLine" aria-live="polite"></p>
-          <p class="dev-src" id="hClaimSrc"></p>
+        <div class="textbox" id="textbox">
+          <p class="textbox-name">The developer</p>
+          <p class="textbox-line" id="hLine" aria-live="polite"></p>
         </div>
+        <p class="dev-src" id="hClaimSrc"></p>
       </div>
 
       <div class="coach coach-inline" id="hCoach" hidden role="status"></div>
