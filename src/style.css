@@ -174,7 +174,7 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 
 /* Courtroom stage. Wood and skin are mixed from tokens; the developer keeps survey yellow. */
 .court { --wood: color-mix(in srgb, var(--laterite) 55%, var(--ink)); --skin: color-mix(in srgb, var(--laterite) 30%, var(--paper)); position: relative; }
-.court-stage.pixel { aspect-ratio: 208 / 58; image-rendering: pixelated; image-rendering: crisp-edges; }
+.court-stage.pixel { aspect-ratio: 208 / 64; image-rendering: pixelated; image-rendering: crisp-edges; }
 .court-stage { display: block; width: 100%; height: auto; border: var(--border); border-radius: var(--radius); box-shadow: var(--shadow); background: var(--canopy); }
 .stage-wrap { position: relative; }
 /* Interjection: one shout fills the stage, then clears before the line types out. */

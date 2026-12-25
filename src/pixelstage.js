@@ -1,9 +1,10 @@
-// Pixel-art hearing room, drawn on a 208 x 58 grid and scaled up with hard edges.
+// Pixel-art hearing room, drawn on a 208 x 64 grid and scaled up with hard edges.
 // Every shape fills whole pixels; outlines and three-tone shading are computed per part,
 // so the room, the bench and the developer share one pixel language. Colours mix design tokens only.
 import { palette } from './world.js';
 
-const W = 208, H = 58;
+const W = 208, H = 64;
+const OY = 6; // headroom above the authored 58-row scene so the hat never touches the frame
 
 export function mountStage(canvas, court) {
   const { T } = palette();
@@ -29,6 +30,7 @@ export function mountStage(canvas, court) {
   let part, col;
 
   const set = (x, y, p, rgb) => {
+    y += OY;
     if (x < 0 || y < 0 || x >= W || y >= H) return;
     part[y * W + x] = p;
     col.set(rgb, (y * W + x) * 3);
@@ -59,7 +61,7 @@ export function mountStage(canvas, court) {
   };
   const dot = (pts, rgb) => pts.forEach(([x, y]) => set(Math.round(x), Math.round(y), -1, rgb));
   const recolour = (x0, y0, x1, y1, rgb, only) => {
-    for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) if (only.includes(part[y * W + x])) col.set(rgb, (y * W + x) * 3);
+    for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) if (only.includes(part[(y + OY) * W + x])) col.set(rgb, ((y + OY) * W + x) * 3);
   };
 
   // One-pixel ink outlines: around every part's silhouette, and between touching parts.
@@ -75,7 +77,7 @@ export function mountStage(canvas, court) {
   }
 
   function room() {
-    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) set(x, y, 0, y >= 46 ? C.wains : x % 16 === 0 ? C.slat : C.wall);
+    for (let y = -OY; y < H - OY; y++) for (let x = 0; x < W; x++) set(x, y, 0, y >= 46 ? C.wains : x % 16 === 0 ? C.slat : C.wall);
     for (let x = 0; x < W; x++) set(x, 45, 0, ink);
     for (const x0 of [4, 36, 68, 100, 186]) for (let x = x0; x <= x0 + 26 && x < W; x++) { set(x, 49, 0, C.inset); set(x, 55, 0, C.inset); }
     for (const x0 of [4, 36, 68, 100, 186]) for (let y = 49; y <= 55; y++) { set(x0, y, 0, C.inset); if (x0 + 26 < W) set(x0 + 26, y, 0, C.inset); }
