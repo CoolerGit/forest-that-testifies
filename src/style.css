@@ -112,8 +112,13 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 .fly { position: fixed; z-index: 10; border: var(--border); background: var(--label) center / cover; transform-origin: 0 0; pointer-events: none; }
 
 /* Title card */
-.title { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; padding: var(--s4); background: color-mix(in srgb, var(--ink) 35%, transparent); transition: opacity 400ms var(--ease); }
-.title.gone { opacity: 0; pointer-events: none; }
+.title { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; padding: var(--s4); background: radial-gradient(ellipse at center, color-mix(in srgb, var(--ink) 20%, transparent) 30%, color-mix(in srgb, var(--ink) 70%, transparent)); backdrop-filter: blur(7px) saturate(1.15); -webkit-backdrop-filter: blur(7px) saturate(1.15); transition: opacity 700ms var(--ease), backdrop-filter 700ms var(--ease); }
+/* Cinematic intro: the world blurs behind the title and the HUD waits off stage until play starts. */
+.intro .hud, .intro .snapshot { opacity: 0; pointer-events: none; }
+.hud, .snapshot { transition: opacity 500ms var(--ease) 300ms; }
+.hud-hint { transition: opacity 600ms var(--ease) 300ms; }
+.hud-hint.gone { transition-delay: 1.2s; }
+.title.gone { opacity: 0; pointer-events: none; backdrop-filter: blur(0); -webkit-backdrop-filter: blur(0); }
 .title-card { max-width: 560px; padding: var(--s8); }
 .title h1 { font: 700 var(--t49)/1.05 var(--ui); color: var(--paper); }
 .title-lede { margin-top: var(--s4); font-size: var(--t20); }

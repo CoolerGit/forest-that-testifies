@@ -60,6 +60,32 @@ const streams = around.filter((w) => w.tags.waterway).map((w) => ({ name: w.tags
 const roles = (await exists('data/roles.json')) ? JSON.parse(await readFile('data/roles.json', 'utf8')) : [];
 const roleOf = new Map(roles.map((r) => [r.species, r]));
 
+// Native status in Peninsular Malaysia (TDWG region MLY, "Malaya") from Kew's World Checklist of Vascular Plants, served by GBIF.
+const WCVP = 'f382f0ce-323a-4091-bb9f-add557f3a9a2';
+const wcvpCache = (await exists('data/raw/wcvp.json')) ? JSON.parse(await readFile('data/raw/wcvp.json', 'utf8')) : {};
+async function malayaStatus(species) {
+  if (!wcvpCache[species]) {
+    const found = await (await fetch(`https://api.gbif.org/v1/species?datasetKey=${WCVP}&name=${encodeURIComponent(species)}`, { headers: UA })).json();
+    const taxon = found.results.find((r) => r.taxonomicStatus === 'ACCEPTED') || found.results[0];
+    if (!taxon) wcvpCache[species] = { status: 'unknown' };
+    else {
+      const key = taxon.taxonomicStatus === 'ACCEPTED' ? taxon.key : taxon.acceptedKey || taxon.key;
+      const dist = (await (await fetch(`https://api.gbif.org/v1/species/${key}/distributions?limit=300`, { headers: UA })).json()).results;
+      const mly = dist.find((d) => d.locationId === 'TDWG:MLY');
+      wcvpCache[species] = { key, status: !mly || mly.establishmentMeans === 'INTRODUCED' ? 'introduced' : 'native' };
+    }
+  }
+  return wcvpCache[species];
+}
+
+for (const r of roles) {
+  const w = await malayaStatus(r.species);
+  // A native plant that people also grow still counts as wild here; only introduced crops count as cultivated.
+  r.status = r.malaysiaInvasive ? 'invasive' : r.cultivated && w.status === 'introduced' ? 'cultivated' : w.status;
+  r.statusSource = w.key ? { title: "Kew World Checklist of Vascular Plants, distribution in Malaya", url: `https://www.gbif.org/species/${w.key}` } : null;
+}
+await writeFile('data/raw/wcvp.json', JSON.stringify(wcvpCache));
+
 const records = await gbif(rel.bounds);
 const plants = [];
 for (const rec of records) {
@@ -72,8 +98,9 @@ for (const rec of records) {
     lon: rec.decimalLongitude, lat: rec.decimalLatitude, eventDate: rec.eventDate?.slice(0, 10) || null,
     basisOfRecord: rec.basisOfRecord, recordedBy: rec.recordedBy || null,
     insideForest: insideEdges([rec.decimalLongitude, rec.decimalLatitude], boundaryEdges),
-    role: role?.role || null, status: role?.status || 'unknown', tags: role?.tags || [],
+    role: role?.role || null, status: role?.status || 'unknown', statusSource: role?.statusSource || null, tags: role?.tags || [],
     roleSource: role?.sourceUrl ? { title: role.source, url: role.sourceUrl, quote: role.quote } : null,
+    extraSources: role?.extra || [],
     ...g,
   });
 }

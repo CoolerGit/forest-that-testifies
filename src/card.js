@@ -57,11 +57,26 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   $('cardRecord').replaceChildren(link(`GBIF ${plant.gbifId}`, `https://www.gbif.org/occurrence/${plant.gbifId}`),
     `, ${words(plant.basisOfRecord)}${plant.recordedBy ? ` by ${plant.recordedBy}` : ''}, ${date(plant.eventDate)}, ${acc}`);
   $('cardWhere').textContent = `${Math.round(plant.distanceM)} m from the road, ${plant.insideForest ? 'inside' : 'outside'} the forest boundary`;
+  const STATUS = {
+    native: 'Native to Peninsular Malaysia',
+    introduced: 'Not native to Peninsular Malaysia',
+    invasive: 'Invasive in Malaysia',
+    cultivated: 'Cultivated in Malaysia, not part of the wild forest',
+    unknown: 'Status in Peninsular Malaysia not known',
+  };
+  const st = STATUS[plant.status] || STATUS.unknown;
+  // Kew backs native or introduced only; invasive and cultivated come from the role source below.
+  $('cardStatus').replaceChildren(...(plant.statusSource && ['native', 'introduced'].includes(plant.status) ? [st, ' (', link('Kew World Checklist', plant.statusSource.url), ')'] : [st]));
   const src = $('cardSource');
   if (plant.roleSource) {
     const q = document.createElement('q');
     q.textContent = plant.roleSource.quote;
     src.replaceChildren(link(plant.roleSource.title, plant.roleSource.url), document.createElement('br'), q);
+    for (const x of plant.extraSources || []) {
+      const eq = document.createElement('q');
+      eq.textContent = x.quote;
+      src.append(document.createElement('br'), `For ${x.tags.join(', ')}: `, link(x.title, x.url), document.createElement('br'), eq);
+    }
   } else src.textContent = 'No published source for its role here.';
 
   const add = $('cardAdd');

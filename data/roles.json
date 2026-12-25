@@ -1,57 +1,910 @@
 [
-{"species":"Macaranga gigantea","status":"native","role":"Fast-growing pioneer tree that colonises gaps and cleared forest ground.","tags":["pioneer","edge"],"source":"Wikipedia, Macaranga gigantea","sourceUrl":"https://en.wikipedia.org/wiki/Macaranga_gigantea","quote":"pioneer tree species in the spurge family Euphorbiaceae","sourced":true},
-{"species":"Miconia crenata","status":"invasive","role":"Invasive shrub from tropical America that displaces native plants and forms monocultures.","tags":["invasive","edge"],"source":"NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832","quote":"Outside of its native range, it is an invasive species that displaces native species and forms monocultures.","sourced":true},
-{"species":"Nepenthes mirabilis","status":"native","role":"Carnivorous pitcher plant of open, exposed ground that traps insects in its pitchers.","tags":["edge"],"source":"Plant Signaling & Behavior (PMC), Interspecific variation in prey capture behavior by co-occurring Nepenthes pitcher plants","sourceUrl":"https://pmc.ncbi.nlm.nih.gov/articles/PMC4091343","quote":"N. gracilis and N. mirabilis are abundant in open, exposed areas.","sourced":true},
-{"species":"Nephrolepis biserrata","status":"native","role":"Terrestrial sword fern of semi-shade that spreads by wind-borne spores.","tags":["understory"],"source":"NParks Flora & Fauna Web, Nephrolepis biserrata","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1554","quote":"Native to Singapore (Least Concern (LC))","sourced":true},
-{"species":"Acacia mangium","status":"introduced","role":"Planted wattle from Australasia that attracts birds; bees pollinate it and animals spread its seeds.","tags":["planted","food-for-wildlife","pollinators"],"source":"NParks Flora & Fauna Web, Acacia mangium","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2695","quote":"Bird-Attracting Plant","sourced":true,"note":"Native range per page: Australia (NE Queensland), Indonesia (Irian Jaya), Western Papua New Guinea, Moluccan Islands."},
-{"species":"Melastoma malabathricum","status":"native","role":"Pioneer shrub of open ground whose fruit is eaten by birds, squirrels and monkeys.","tags":["pioneer","edge","food-for-wildlife","pollinators"],"source":"NParks Flora & Fauna Web, Melastoma malabathricum","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221","quote":"It is a pioneer species frequently found in wastelands and secondary forests.","sourced":true},
-{"species":"Eugeissona tristis","status":"native","role":"Understorey palm that thickens after logging and can block timber tree regeneration.","tags":["understory","soil"],"source":"PROSEA via Pl@ntUse, Eugeissona triste","sourceUrl":"https://plantuse.plantnet.org/en/Eugeissona_triste_(PROSEA)","quote":"prevents regeneration of commercially important timber trees","sourced":true,"note":"Endemic to Peninsular Malaysia and peninsular Thailand per the page."},
-{"species":"Ficus grossularioides","status":"native","role":"Fig whose fruit feeds birds such as bulbuls; fig wasps pollinate it and it hosts butterfly caterpillars.","tags":["food-for-wildlife","edge"],"source":"NParks Flora & Fauna Web, Ficus grossularioides","sourceUrl":"https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/9/2909","quote":"pollinated by fig-wasps","sourced":true},
-{"species":"Nepenthes gracilis","status":"native","role":"Climbing pitcher plant whose modified leaves trap small crawling insects such as ants.","tags":["climber"],"source":"NParks Flora & Fauna Web, Nepenthes gracilis","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1458","quote":"The pitchers are modified leaves which trap small, crawling insects","sourced":true},
-{"species":"Dicranopteris linearis","status":"native","role":"Sprawling fern of secondary forest, used as groundcover and for slope stabilisation.","tags":["soil","edge"],"source":"NParks Flora & Fauna Web, Dicranopteris linearis var. linearis","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1547","quote":"Large fern, sprawling up to 3 metres, has characteristic forking stems growing along the ground.","sourced":true},
-{"species":"Dillenia suffruticosa","status":"native","role":"Pioneer shrub that shades the ground for other plants; carpenter bees pollinate it and birds use it.","tags":["pioneer","pollinators","food-for-wildlife"],"source":"NParks Flora & Fauna Web, Dillenia suffruticosa","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847","quote":"As a pioneer species, it provides shade for other less hardy plants to establish themselves.","sourced":true},
-{"species":"Ipomoea cairica","status":"invasive","role":"Fast-growing creeping climber that roots at its nodes and is flagged as invasive.","tags":["climber","invasive"],"source":"NParks Flora & Fauna Web, Ipomoea cairica","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1428","quote":"Invasive / Potentially Invasive","sourced":true,"note":"Page gives native distribution as pantropical; invasive flag is under usage hazards."},
-{"species":"Muntingia calabura","status":"introduced","role":"Tropical American tree whose fruit attracts bats and whose flowers attract bees.","tags":["food-for-wildlife","pollinators"],"source":"NParks Flora & Fauna Web, Muntingia calabura","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3036","quote":"Bats are also attracted to the fruits.","sourced":true},
-{"species":"Bidens alba","status":"introduced","role":"Weedy herb of open ground; bees and butterflies visit it and barbed fruits cling to fur.","tags":["pollinators","edge"],"source":"NParks Flora & Fauna Web, Bidens alba","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/3/6/3616","quote":"Non-native (Horticultural / Cultivated Only)","sourced":true},
-{"species":"Trichosanthes scabra","status":"native","role":null,"tags":[],"source":"Wikipedia, Trichosanthes scabra (status only; no ecological role found)","sourceUrl":"https://en.wikipedia.org/wiki/Trichosanthes_scabra","quote":null,"sourced":false,"note":"Page lists Malaysia in native range but gives no ecology. No NParks or POWO page could be opened."},
-{"species":"Phanera semibifida","status":"native","role":"Woody climber of forest edges and open areas; animals pollinate its flowers.","tags":["climber","edge"],"source":"NParks Flora & Fauna Web, Phanera semibifida var. semibifida","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1326","quote":"along open areas in forests, and forest edges up to 2000 m altitude","sourced":true},
-{"species":"Cassytha filiformis","status":"native","role":"Parasitic twining climber that draws water and nutrients from hosts; birds spread its fruit.","tags":["climber","edge"],"source":"NParks Flora & Fauna Web, Cassytha filiformis","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1363","quote":"Its fruits are dispersed by birds.","sourced":true},
-{"species":"Blechnopsis orientalis","status":"native","role":"Sun-loving fern of creek banks, seepage areas, swamps and open forest margins.","tags":["edge","water"],"source":"NParks Flora & Fauna Web, Blechnopsis orientalis","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/5/5/5542","quote":"a range of habitats","sourced":true},
-{"species":"Burmannia coelestis","status":"native","role":"Slender herb of sandy places and wet grasslands, now rare in Singapore.","tags":["rare","wetland"],"source":"NParks Flora & Fauna Web, Burmannia coelestis","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1739","quote":"It grows in sandy places and wet grasslands up to 300 m altitude.","sourced":true},
-{"species":"Gnetum gnemon","status":"native","role":"Insect-pollinated tree whose seeds are probably dispersed by birds.","tags":["food-for-wildlife","rare"],"source":"NParks Flora & Fauna Web, Gnetum gnemon","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2942","quote":"It is insect-pollinated, and its seeds are probably dispersed by birds.","sourced":true},
-{"species":"Strobilanthes reptans","status":"unknown","role":null,"tags":[],"source":"NParks Flora & Fauna Web, Strobilanthes reptans","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/0/2088","quote":null,"sourced":false,"note":"Page gives native distribution as Southern Taiwan and no ecological role or Malaysian status."},
-{"species":"Amydrium medium","status":"native","role":"Slender rainforest climber that climbs tree trunks; animals disperse its seeds.","tags":["climber","rare"],"source":"NParks Flora & Fauna Web, Amydrium medium","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/5/4/5463","quote":"Its flowers are insect-pollinated.","sourced":true},
-{"species":"Pometia pinnata","status":"native","role":"Rainforest tree whose fruits are eaten and dispersed by small mammals, bats and birds.","tags":["canopy","food-for-wildlife"],"source":"NParks Flora & Fauna Web, Pometia pinnata","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3084","quote":"Its fruits and seeds are probably eaten and dispersed by small mammals, bats and birds.","sourced":true},
-{"species":"Globba pendula","status":"native","role":"Commonest wild Globba of Malaya; a forest herb that also propagates by bulbils.","tags":["understory"],"source":"Notes from the Royal Botanic Garden Edinburgh, Lim S.N., Cytogenetics and taxonomy of the genus Globba (Zingiberaceae) in Malaya I: Taxonomy","sourceUrl":"https://journals.rbge.org.uk/notes/article/download/2890/2710/12878","quote":"G. pendula is the commonest Globba in Malaya","sourced":true},
-{"species":"Vitex pinnata","status":"native","role":"Tree whose fragrant flowers attract bees and whose fruits are eaten by birds.","tags":["canopy","pollinators","food-for-wildlife"],"source":"NParks Flora & Fauna Web, Vitex pinnata","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/5/6/5628","quote":"The fruits are eaten by birds.","sourced":true},
-{"species":"Baccaurea parviflora","status":"native","role":"Lowland forest tree with insect-pollinated flowers; birds and mammals eat its fruit.","tags":["understory","food-for-wildlife"],"source":"NParks Flora & Fauna Web, Baccaurea parviflora","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2740","quote":"The fruits are eaten by birds and mammals.","sourced":true},
-{"species":"Castanopsis megacarpa","status":"native","role":"Large lowland forest tree with insect-pollinated flowers and nuts in spiny cupules.","tags":["canopy","rare"],"source":"NParks Flora & Fauna Web, Castanopsis megacarpa","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/3/7/3794","quote":"It has insect-pollinated flowers.","sourced":true},
-{"species":"Polygala paniculata","status":"introduced","role":"Weedy herb of disturbed land, road edges and forest margins that spreads rapidly.","tags":["edge"],"source":"IUCN Global Invasive Species Database, Polygala paniculata","sourceUrl":"https://www.iucngisd.org/gisd/species.php?sc=1304","quote":"A native of tropical America","sourced":true,"note":"GISD records it as invasive on Pacific islands; no Malaysia-specific page opened."},
-{"species":"Sphagneticola trilobata","status":"invasive","role":"Creeping daisy groundcover that smothers neighbours and is among the world's worst alien species.","tags":["invasive","edge"],"source":"NParks Flora & Fauna Web, Sphagneticola trilobata","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3350","quote":"Regarded as invasive in tropics due to fast growth and difficulty of eradication.","sourced":true},
-{"species":"Cocos nucifera","status":"cultivated","role":"Coastal palm planted along shores and roads; its leaves host caterpillars.","tags":["planted"],"source":"NParks Flora & Fauna Web, Cocos nucifera","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/5/6/5618","quote":"Originally Western Pacific, today Pantropical","sourced":true,"note":"Page does not state cultivated status outright; inferred from landscape and food uses."},
-{"species":"Ficus kerkhovenii","status":"native","role":"Large strangling fig; fig wasps pollinate it and birds and mammals eat the figs.","tags":["canopy","food-for-wildlife","rare"],"source":"NParks Flora & Fauna Web, Ficus kerkhovenii","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/4/1/4185","quote":"The ripe syconia (figs) are eaten by frugivorous birds and mammals.","sourced":true},
-{"species":"Dracaena maingayi","status":"native","role":"Evergreen tree of coastal and swamp forests, Endangered in Singapore.","tags":["wetland","rare"],"source":"NParks Flora & Fauna Web, Dracaena maingayi","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2861","quote":"It grows in coastal forests and swamp forests.","sourced":true},
-{"species":"Calophyllum pulcherrimum","status":"native","role":"Large forest tree with insect-pollinated flowers and fruits probably eaten by birds and frugivores.","tags":["canopy","food-for-wildlife"],"source":"NParks Flora & Fauna Web, Calophyllum pulcherrimum","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2775","quote":"probably eaten by birds and other forest frugivores","sourced":true},
-{"species":"Ardisia elliptica","status":"native","role":"Estuary shrub whose leaves feed caterpillars and whose fruits are dispersed by birds.","tags":["food-for-wildlife","pollinators","edge"],"source":"NParks Flora & Fauna Web, Ardisia elliptica","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2727","quote":"The fruits are dispersed by birds.","sourced":true,"note":"Native range per page: India, Southeast Asia, New Guinea. The page does not discuss invasiveness elsewhere."},
-{"species":"Acacia auriculiformis","status":"introduced","role":"Planted wattle from Australasia whose nitrogen-fixing bacteria help restore poor wasteland soils.","tags":["planted","soil","food-for-wildlife"],"source":"NParks Flora & Fauna Web, Acacia auriculiformis","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2693","quote":"Grown on wastelands as it contains nitrogen-fixing bacteria which can rejuvenate soils poor in nutrients.","sourced":true,"note":"Native distribution per page: Indonesia, New Guinea, Northern Australia."},
-{"species":"Nepenthes rafflesiana","status":"native","role":"Carnivorous climber that traps insects; its pitchers also host mosquito larvae and a crab spider.","tags":["climber","rare"],"source":"NParks Flora & Fauna Web, Nepenthes rafflesiana","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1459","quote":"Species' diet typically insectivorous.","sourced":true},
-{"species":"Senna alata","status":"introduced","role":"Shrub of wet wasteland and flood plains; ants guard it and feed on its nectaries.","tags":["edge","pollinators"],"source":"NParks Flora & Fauna Web, Senna alata","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2450","quote":"Often occurs on wet soil in wastelands and flood plains.","sourced":true,"note":"Native range per page: Venezuela, Brazil, Colombia."},
-{"species":"Lemna minor","status":"introduced","role":"Floating duckweed that can spread across still water and shade out submerged plants.","tags":["water","wetland"],"source":"NParks Flora & Fauna Web, Lemna minor","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/5/6/5686","quote":"may spread rapidly over the water surface and block off light to submersed plant, killing them off","sourced":true,"note":"Page lists it as non-native and Invasive / Potentially Invasive in Singapore, with a cosmopolitan native range."},
-{"species":"Terminalia molinetii","status":"cultivated","role":"Spiny Caribbean ornamental grown in containers and bonsai; no forest role documented.","tags":["planted"],"source":"NParks Flora & Fauna Web, Terminalia molinetii","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1734","quote":"suitable as specimen plants in containers","sourced":true},
-{"species":"Syzygium myrtifolium","status":"native","role":"Tree with insect-pollinated flowers and bird-eaten fruits in lowland forest, coasts and riverbanks.","tags":["food-for-wildlife","pollinators"],"source":"NParks Flora & Fauna Web, Syzygium myrtifolium","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3156","quote":"Hardy plant, tolerates poor soils and salt spray.","sourced":true},
-{"species":"Axonopus compressus","status":"introduced","role":"Creeping carpet grass from South America that forms a dense mat and holds soil.","tags":["soil","edge"],"source":"NParks Flora & Fauna Web, Axonopus compressus","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1711","quote":"A good ground cover to prevent soil erosion","sourced":true},
-{"species":"Lygodium longifolium","status":"unknown","role":null,"tags":[],"source":null,"sourceUrl":null,"quote":null,"sourced":false,"note":"No page for this species could be opened."},
-{"species":"Phaleria macrocarpa","status":"cultivated","role":"Ornamental tree from eastern Indonesia and New Guinea grown in gardens; fruit is toxic unprocessed.","tags":["planted"],"source":"NParks Flora & Fauna Web, Phaleria macrocarpa","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/5/0/5083","quote":"This tree is valued as an ornamental plant.","sourced":true},
-{"species":"Ficus fistulosa","status":"native","role":"Trunk-fruiting fig whose figs feed fruit bats and tree-living mammals such as squirrels.","tags":["food-for-wildlife","understory"],"source":"NParks Flora & Fauna Web, Ficus fistulosa","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/4/1/4181","quote":"Its figs provide food for fruit-eating bats and tree-living mammals such as squirrels.","sourced":true},
-{"species":"Annona muricata","status":"cultivated","role":"Fruit tree from tropical America grown for food; leaves host caterpillars and insects pollinate it.","tags":["planted"],"source":"NParks Flora & Fauna Web, Annona muricata","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3258","quote":"sweet and sour tasting white pulp","sourced":true},
-{"species":"Epipremnum giganteum","status":"native","role":"Epiphytic climber on limestone and forest trees; birds probably eat its fruit.","tags":["climber","food-for-wildlife"],"source":"NParks Flora & Fauna Web, Epipremnum giganteum","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5887","quote":"Its fruits are probably eaten by birds.","sourced":true},
-{"species":"Codonoboea quinquevulnera","status":"native","role":"Shade-loving herb of primary lowland forest, endemic to Peninsular Malaysia and not common.","tags":["understory","rare","indicator"],"source":"PhytoKeys (PMC), Codonoboea (Gesneriaceae) in Terengganu, Peninsular Malaysia, including three new species","sourceUrl":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6733809","quote":"Not common, with a scattered distribution in deep shade in primary lowland forest to 200 m altitude.","sourced":true},
-{"species":"Terminalia catappa","status":"native","role":"Coastal tree whose fruit attracts bats that help disperse its seeds.","tags":["food-for-wildlife","edge"],"source":"NParks Flora & Fauna Web, Terminalia catappa","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181","quote":"The fruits are attractive to bats which also help with seed dispersal.","sourced":true},
-{"species":"Cyrtosperma merkusii","status":"native","role":"Swamp aroid with insect-pollinated flowers that hosts brown tussock moth caterpillars.","tags":["wetland"],"source":"NParks Flora & Fauna Web, Cyrtosperma merkusii","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/5/9/5909","quote":"Caterpillar Host Plant","sourced":true},
-{"species":"Lantana camara","status":"invasive","role":"Introduced shrub whose berries birds spread and whose chemicals suppress neighbouring plants.","tags":["invasive","food-for-wildlife","pollinators"],"source":"NParks Flora & Fauna Web, Lantana camara","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/1/2178","quote":"Invasive / Potentially Invasive","sourced":true,"note":"Page notes it is a common weed in Malaysia's plantations."},
-{"species":"Clitoria ternatea","status":"introduced","role":"Climber whose roots fix nitrogen and whose flowers are pollinated by insects.","tags":["climber","soil","pollinators"],"source":"NParks Flora & Fauna Web, Clitoria ternatea","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1372","quote":"Its flowers are pollinated by insects.","sourced":true,"note":"Page lists it as non-native, naturalised in Singapore, native distribution pantropical."},
-{"species":"Murraya paniculata","status":"cultivated","role":"Hedge shrub planted for fragrant flowers; listed as a bird-attracting plant.","tags":["planted","food-for-wildlife"],"source":"NParks Flora & Fauna Web, Murraya paniculata","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2239","quote":"Bird-Attracting Plant","sourced":true,"note":"Page gives native distribution as Southern & Southeast Asia, Northern Australia and New Caledonia; cultivated status inferred from hedge use."},
-{"species":"Magnolia villosa","status":"native","role":"Rare primary-forest tree with insect-pollinated flowers, Critically Endangered in Singapore.","tags":["canopy","rare"],"source":"NParks Flora & Fauna Web, Magnolia villosa","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/7/4/7467","quote":"insect-pollinated","sourced":true},
-{"species":"Asystasia gangetica","status":"native","role":"Creeping groundcover that attracts bees and butterflies and can spread aggressively.","tags":["pollinators","edge"],"source":"NParks Flora & Fauna Web, Asystasia gangetica","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1703","quote":"In Australia, this species is considered invasive and a serious threat to native ecosystems.","sourced":true,"note":"Page lists native distribution as India, Malaysia. Subspecies micrantha (page 1705) is recorded as non-native in Singapore, so Malaysian status may depend on subspecies."},
-{"species":"Urena lobata","status":"unknown","role":"Coastal subshrub that tolerates salt spray and attracts butterflies with its nectar.","tags":["edge","pollinators"],"source":"NParks Flora & Fauna Web, Urena lobata","sourceUrl":"https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5748","quote":"This species can tolerate salt spray and moderately saline soils.","sourced":true,"note":"Page flags Invasive / Potentially Invasive with pantropical native distribution; no clear native or introduced statement for Malaysia."}
+ {
+  "species": "Macaranga gigantea",
+  "role": "A fast-growing pioneer of Malaysian roadsides and disturbed lowland forest gaps.",
+  "tags": [
+   "pioneer",
+   "edge",
+   "canopy"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Universiti Malaysia Sarawak, The Establishment of Surface Sterilisation for Macaranga gigantea",
+  "sourceUrl": "https://ir.unimas.my/id/eprint/36424/1/KU%20NUR%20AZWA%20%2824%20pgs%29.pdf#page=15",
+  "quote": "Macaranga gigantea is a fast-growing pioneer species that is easily recognized along the roadside of Malaysia. Naturally, this giant Mahang would grow in lowland tropical forest, particularly in gaps that are affected by the timber harvesting, forest fires, and shifting cultivation (Lawrence, 2005).",
+  "sourced": true,
+  "note": null,
+  "extra": [
+   {
+    "tags": [
+     "canopy"
+    ],
+    "title": "pubs.h.kyoto-u.ac.jp",
+    "url": "https://pubs.h.kyoto-u.ac.jp/plants/plants/macaranga-gigantea-rchb-f-zoll-mull-arg/",
+    "quote": "Observation: Tree to 30 m tall, common in secondary forest, and at riversides and edges of primary forest."
+   }
+  ]
+ },
+ {
+  "species": "Miconia crenata",
+  "role": "An invasive alien shrub capable of colonising even undisturbed tropical rainforest.",
+  "tags": [
+   "invasive"
+  ],
+  "malaysiaInvasive": true,
+  "cultivated": false,
+  "source": "Universiti Malaysia Sabah, The invasion of alien species Miconia crenata in Malaysian forests",
+  "sourceUrl": "https://eprints.ums.edu.my/id/eprint/36768/1/ABSTRACT.pdf",
+  "quote": "Miconia crenata is one of the few IAPS that can colonize undisturbed tropical rainforests.",
+  "sourced": true,
+  "note": "Evidence is from Sabah rather than Peninsular Malaysia.",
+  "extra": []
+ },
+ {
+  "species": "Nepenthes mirabilis",
+  "role": "A common pitcher plant of lowland swamps in Peninsular Malaysia.",
+  "tags": [
+   "wetland"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "Journal of Sustainable Natural Resources, Nepenthes of Peninsular Malaysia",
+  "sourceUrl": "https://publisher.uthm.edu.my/ojs/index.php/jsunr/article/download/13879/5856/103975#page=15",
+  "quote": "Nepenthes mirabilis is a common swamp pitcher plant and has a very extensive distribution that covers most of the Southeast Asian countries and adjacent regions (Table 1).",
+  "sourced": true,
+  "note": "The same source reports cultivation by hobbyists.",
+  "extra": []
+ },
+ {
+  "species": "Nephrolepis biserrata",
+  "role": "A ground fern abundant in open, disturbed lowlands and occasionally inside forest.",
+  "tags": [
+   "understory"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "ASEAN Centre for Biodiversity, Field Guide to the Plants of the Deer Cave Trail",
+  "sourceUrl": "https://www.aseanbiodiversity.org/wp-content/uploads/JAIF/ACBFG3_Deer-Cave-Trail_GMNP-Sarawak.pdf#page=80",
+  "quote": "Grows on the ground in abundance in open areas.",
+  "sourced": true,
+  "note": "The regional account explicitly includes Peninsular Malaysia.",
+  "extra": []
+ },
+ {
+  "species": "Acacia mangium",
+  "role": "An invasive tree that can disturb heath forest and exclude native vegetation.",
+  "tags": [
+   "invasive"
+  ],
+  "malaysiaInvasive": true,
+  "cultivated": true,
+  "source": "Department of Agriculture Malaysia, Malaysia Factsheet on Invasive Alien Species 2025",
+  "sourceUrl": "https://www.doa.gov.my/doa/resources/aktiviti_sumber/sumber_awam/penerbitan/buku/malaysia_factsheet_invasive_alien_species_agricultural_forestry_sector_2025.pdf#page=35",
+  "quote": "It could invade and disturb the heath forest, causing significant decline and potential exclusion of native vegetation.",
+  "sourced": true,
+  "note": "The source also documents Malaysian plantation use.",
+  "extra": []
+ },
+ {
+  "species": "Melastoma malabathricum",
+  "role": "A medium-sized shrub contributing to the low vegetation layer.",
+  "tags": [
+   "understory"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Forest Research Institute Malaysia Herba Xpress, Senduduk Putih",
+  "sourceUrl": "https://herbaxpress.frim.gov.my/kenaliHerbaDetail_bi.cfm?namaHerba=SENDUDUK+PUTIH",
+  "quote": "Melastoma malabathricum is a medium-sized shrub that grows up to 6m high (Zakaria 1994).",
+  "sourced": true,
+  "note": "The FRIM page describes the white-flowered form.",
+  "extra": []
+ },
+ {
+  "species": "Eugeissona tristis",
+  "role": "Its fermenting floral nectar is a primary food source for pen-tailed treeshrews.",
+  "tags": [
+   "food-for-wildlife"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Malaysia Biodiversity Information System, Ptilocercus lowii Gray, 1848",
+  "sourceUrl": "https://www.mybis.gov.my/art/178",
+  "quote": "This mammal will spend an average of two hours every night sipping the naturally fermenting nectar from the flower of the Bertam palm (Eugeissona tristis Griff.) which is its primary food source.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Ficus grossularioides",
+  "role": "Its edible figs provide food for Malaysian forest birds and other wildlife.",
+  "tags": [
+   "food-for-wildlife"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Forest Department Sarawak, All Ficus Species: Ara, Figs",
+  "sourceUrl": "https://forestry.sarawak.gov.my/web/subpage/webpage_view/706",
+  "quote": "Many species produce edible fruits which is an important food source for birds and wild animals.",
+  "sourced": true,
+  "note": "The wildlife statement is genus-wide; the page identifies this species as an edible fig.",
+  "extra": []
+ },
+ {
+  "species": "Nepenthes gracilis",
+  "role": "A common carnivorous plant of forest margins, riversides and freshwater swamps.",
+  "tags": [
+   "edge",
+   "wetland"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Malaysia Biodiversity Information System, Nepenthes gracilis Korthals",
+  "sourceUrl": "https://www.mybis.gov.my/art/230",
+  "quote": "In Peninsular Malaysia, it is the most widespread and common species from the lowlands to 800 m altitude, growing in open places, on poor, acidic waterlogged soil, ranging from the coasts, riversides, forest margins to freshwater swamps.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Dicranopteris linearis",
+  "role": "Pioneer fern that dominates bare road-cut slopes in Malaysia, where plant cover improved slope stability.",
+  "tags": [
+   "pioneer",
+   "soil"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "University of Malaya, Dynamics of plant ecology and soil conservation: implications for cut-slope protection",
+  "sourceUrl": "https://eprints.um.edu.my/28299/",
+  "quote": "Dicranopteris linearis, a fern species was the most dominant species in all treatments for it is a pioneer species that thrives in harsh environment.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Dillenia suffruticosa",
+  "role": "A pioneer shrub of eroded soil, forest margins, wetlands and swampy ground.",
+  "tags": [
+   "pioneer",
+   "edge",
+   "wetland"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "Malaysia Biodiversity Information System, Dillenia suffruticosa (Dilleniaceae)",
+  "sourceUrl": "https://www.mybis.gov.my/art/134",
+  "quote": "It is a pioneer species and grows vigorously on eroded soil, wasteland, and forest margins or in swampy areas.",
+  "sourced": true,
+  "note": "The source also reports ornamental roadside planting.",
+  "extra": []
+ },
+ {
+  "species": "Ipomoea cairica",
+  "role": null,
+  "tags": [],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": null,
+  "sourceUrl": null,
+  "quote": null,
+  "sourced": false,
+  "note": "MyBIS records it as introduced, but no qualifying ecological-role sentence was available.",
+  "extra": []
+ },
+ {
+  "species": "Muntingia calabura",
+  "role": "Its continuously produced fruits feed birds, bats, squirrels and monkeys in disturbed lowlands.",
+  "tags": [
+   "food-for-wildlife"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Malaysia Biodiversity Information System, Muntingia calabura (Muntingiaceae)",
+  "sourceUrl": "https://www.mybis.gov.my/art/193",
+  "quote": "Birds, bats, squirrels, monkeys, and even children, hunt for its edible, sweet and juicy fruits.",
+  "sourced": true,
+  "note": "MyBIS classifies it as naturalised, not invasive.",
+  "extra": []
+ },
+ {
+  "species": "Bidens alba",
+  "role": "Its flowers supply nectar and pollen to bees and other pollinating insects.",
+  "tags": [
+   "pollinators",
+   "planted"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "Urban Biodiversity Initiative Malaysia, Beggarticks",
+  "sourceUrl": "https://ubi-my.com/category/species-guide-urban-wildflowers/",
+  "quote": "It is used by beekeepers as a source of nectar and pollen for bees.",
+  "sourced": true,
+  "note": "The source treats Bidens alba and Bidens pilosa together.",
+  "extra": []
+ },
+ {
+  "species": "Trichosanthes scabra",
+  "role": "A climbing annual native to Malaya's wet tropical vegetation.",
+  "tags": [
+   "climber"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Royal Botanic Gardens, Kew, Plants of the World Online: Trichosanthes scabra",
+  "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294294-1",
+  "quote": "It is a climbing annual and grows primarily in the wet tropical biome.",
+  "sourced": true,
+  "note": "Regional botanical source explicitly lists Malaya in its native range.",
+  "extra": []
+ },
+ {
+  "species": "Phanera semibifida",
+  "role": "A woody liana occupying Peninsular Malaysian forest margins at moderate to high elevations.",
+  "tags": [
+   "climber",
+   "edge"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "PROSEA via Pl@ntUse, Bauhinia semibifida",
+  "sourceUrl": "https://plantuse.plantnet.org/en/Bauhinia_semibifida_(PROSEA)",
+  "quote": "It is found in forest margins at 200-2000 m altitude.",
+  "sourced": true,
+  "note": "PROSEA treats Phanera semibifida under its synonym Bauhinia semibifida.",
+  "extra": []
+ },
+ {
+  "species": "Cassytha filiformis",
+  "role": "A parasitic twining plant that forms dense mats and can kill host shrubs.",
+  "tags": [
+   "climber"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "PROSEA via Pl@ntUse, Cassytha filiformis",
+  "sourceUrl": "https://plantuse.plantnet.org/en/Cassytha_filiformis_(PROSEA)",
+  "quote": "It attaches itself by means of its haustoria indiscriminately to various herbs and shrubs, often forming dense mats that can kill the host.",
+  "sourced": true,
+  "note": "PROSEA calls it a weed, but no Malaysian authority was found listing it as invasive.",
+  "extra": []
+ },
+ {
+  "species": "Blechnopsis orientalis",
+  "role": "A colonial pioneer fern of sunny, wet roadbanks in rainforest landscapes.",
+  "tags": [
+   "pioneer"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Australian Tropical Herbarium, Blechnopsis orientalis",
+  "sourceUrl": "https://apps.lucidcentral.org/ferns/pdf/entities/blechnopsis_orientalis.pdf",
+  "quote": "It is a common pioneer of roadbanks in rainforest areas and can form large colonies.",
+  "sourced": true,
+  "note": "Regional source states that the species is widespread in Malesia.",
+  "extra": []
+ },
+ {
+  "species": "Burmannia coelestis",
+  "role": "A semi-mycoheterotrophic herb using fungal association to survive on nutrient-poor substrates.",
+  "tags": [],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Malaysia Biodiversity Information System, Burmannia coelestis D. Don",
+  "sourceUrl": "https://www.mybis.gov.my/art/78",
+  "quote": "Burmannia coelestis is a semi-mycoheterotrophic because it has small green leaves as well as having an association with fungi. It is probably this association that enables it to live on nutrient poor substrates.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Gnetum gnemon",
+  "role": "A secondary-forest tree pollinated by moths and associated with ectomycorrhizal fungi.",
+  "tags": [
+   "pollinators",
+   "planted"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "Malaysia Biodiversity Information System, Gnetum gnemon L. (Gnetaceae)",
+  "sourceUrl": "https://www.mybis.gov.my/art/253",
+  "quote": "It is pollinated by insects (moths) (Gong et al., 2015; Kato et al., 1995) while the seeds are probably dispersed by birds.",
+  "sourced": true,
+  "note": "The source also says it is planted ornamentally.",
+  "extra": []
+ },
+ {
+  "species": "Strobilanthes reptans",
+  "role": "A low creeper inhabiting shady ground.",
+  "tags": [
+   "understory"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Urban Biodiversity Initiative, Red flame",
+  "sourceUrl": "https://ubi-my.com/tag/hemigraphis-reptans/",
+  "quote": "A small creeper that grows close to the ground, usually in shady areas.",
+  "sourced": true,
+  "note": "The source uses the synonym Hemigraphis reptans.",
+  "extra": []
+ },
+ {
+  "species": "Amydrium medium",
+  "role": "A climbing forest herb recorded from Malaysian limestone and rocky coastal habitats.",
+  "tags": [
+   "climber"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Forest Department Sarawak, Plants of Sarawak Limestone",
+  "sourceUrl": "https://forestry.sarawak.gov.my/web/attachment/show/?docid=eFhFN0paR3JDMGs2NnRMbmdOeXJOUT09Ojo8evopzQVO8bi-1Wux3lh7#page=17",
+  "quote": "Amydrium medium (Zoll. & Mor.) Nicolson. Climbing herb, recorded from limestone areas of Dered Krian NP, in rocky coastal of Bako NP.",
+  "sourced": true,
+  "note": "Habitat evidence is from Sarawak rather than Peninsular Malaysia.",
+  "extra": []
+ },
+ {
+  "species": "Pometia pinnata",
+  "role": "A canopy tree dispersed by fruit bats, birds and sometimes water along riverbanks.",
+  "tags": [
+   "canopy",
+   "food-for-wildlife",
+   "water"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Forest Research Institute Malaysia, Tree Flora of Sabah and Sarawak: Sapindaceae",
+  "sourceUrl": "https://myflora.frim.gov.my/PDF/TFSS/Sapindaceae.pdf#page=101",
+  "quote": "Lower storey and canopy trees of tropical rain forest, primary as well as secondary, at low to medium altitudes. Dispersal probably mainly by fruit-bats and by birds (Lane-Poole, For. Res., 1925, 109; Sody, Indon. J. Nat. Sc. 111 (1955) 195), possibly also to some extent by water as at least some forms of P. pinnata are common along river banks and as the fruits are buoyant for a few days (Guppy, Observ. Natur. Pacific 2 (1906) 532).",
+  "sourced": true,
+  "note": "The first sentence describes the two-species genus; the dispersal sentence explicitly names P. pinnata.",
+  "extra": []
+ },
+ {
+  "species": "Globba pendula",
+  "role": "A forest-floor ginger occurring under canopies, beside streams and in deep damp shade.",
+  "tags": [
+   "understory",
+   "water"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Royal Botanic Garden Edinburgh, Globba in Malaya I: Taxonomy",
+  "sourceUrl": "https://journals.rbge.org.uk/notes/article/download/2890/2710#page=22",
+  "quote": "The plants usually occur in abundance where they are found, on stream banks, under forest canopies, among grasses in relatively exposed areas or in the deep damp shade of primary forests.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Vitex pinnata",
+  "role": "A common secondary-forest tree of open habitats and riverbanks.",
+  "tags": [
+   "water",
+   "canopy"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "PROSEA, Vitex pinnata",
+  "sourceUrl": "https://prosea.prota4u.org/view.aspx?id=4747",
+  "quote": "Vitex pinnata is common in many areas, especially in more open habitats, secondary forest and on river banks.",
+  "sourced": true,
+  "note": null,
+  "extra": [
+   {
+    "tags": [
+     "canopy"
+    ],
+    "title": "plantuse.plantnet.org",
+    "url": "https://plantuse.plantnet.org/en/Vitex_pinnata_%28PROSEA%29",
+    "quote": "A small to medium-sized tree, up to 25(-30) m tall, with often crooked bole up to 70 cm in diameter;"
+   }
+  ]
+ },
+ {
+  "species": "Baccaurea parviflora",
+  "role": "Its abundant acidic fruits provide food for forest birds in shaded rainforest.",
+  "tags": [
+   "food-for-wildlife"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Pulai Trail Urban Forest, Baccaurea parviflora",
+  "sourceUrl": "https://pulaitrail.info/ms/baccaurea-parviflorabm/",
+  "quote": "Isi buahnya yang berisi menawarkan rasa masam yang tajam dan lazat, menjadikannya sumber makanan kegemaran burung hutan.",
+  "sourced": true,
+  "note": "The quotation is in Malay.",
+  "extra": []
+ },
+ {
+  "species": "Castanopsis megacarpa",
+  "role": "A riverbank and hillside tree occurring across Peninsular Malaysia and Borneo.",
+  "tags": [
+   "canopy"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Transactions on Science and Technology, Chemical Characterization and Biological Activities of Methanol Extract From Castanopsis megacarpa Seeds of Sarawak",
+  "sourceUrl": "https://tost.unise.org/pdfs/vol4/no3-3/4x3-3x330x335.pdf#page=1",
+  "quote": "Castanopsis megacarpa can be found along river and hillside areas and nuts were widely distributed at Peninsular Malaysia and Borneo with the characteristics of the nut is brown in colour and the shell is hard (Gamble, 1914).",
+  "sourced": true,
+  "note": "The quotation retains the source's grammar.",
+  "extra": [
+   {
+    "tags": [
+     "canopy"
+    ],
+    "title": "plantuse.plantnet.org",
+    "url": "https://plantuse.plantnet.org/en/Castanopsis_megacarpa_%28PROSEA%29",
+    "quote": "A medium-sized to large tree up to 45 m tall, bole up to 105 cm in diameter, with buttresses up to 2 m high"
+   }
+  ]
+ },
+ {
+  "species": "Polygala paniculata",
+  "role": "An introduced, planted annual herb of open, unshaded Malaysian ground.",
+  "tags": [
+   "planted"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "Urban Biodiversity Initiative Malaysia, Milkwort",
+  "sourceUrl": "https://ubi-my.com/category/species-guide-urban-wildflowers/",
+  "quote": "An upright plant with very small leaves and flowers.",
+  "sourced": true,
+  "note": "The source explicitly lists its ecological function as unknown.",
+  "extra": []
+ },
+ {
+  "species": "Sphagneticola trilobata",
+  "role": "An alien plant recorded in Sabah with high invasion risk.",
+  "tags": [
+   "invasive"
+  ],
+  "malaysiaInvasive": true,
+  "cultivated": false,
+  "source": "Sabah Parks Nature Journal, Checklist of Alien Plant Species in Tuaran, Sabah",
+  "sourceUrl": "https://naturejournal.sabahparks.org.my/index.php/spnj/article/view/24",
+  "quote": "Several species, including Chromolaena odorata, Lantana camara, Miconia crenata, Mikania micrantha, and Sphagneticola trilobata, are listed among the 100 worst invasive alien species globally, highlighting a high invasion risk.",
+  "sourced": true,
+  "note": "The Malaysian checklist records it locally but describes its invasive listing as global.",
+  "extra": []
+ },
+ {
+  "species": "Cocos nucifera",
+  "role": "A planted coastal palm that thrives on sandy tropical soils.",
+  "tags": [
+   "planted"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "Federal Agricultural Marketing Authority, Kelapa Kupas",
+  "sourceUrl": "https://www.fama.gov.my/documents/20143/0/kelapa%2Bred.pdf/f90f7ae1-d5de-7439-84ed-919489f161d0?version=1.0#page=2",
+  "quote": "Hidup subur di atas tanah jenis berpasir yang terdapat di kebanyakan pesisiran pantai negara-negara beriklim tropika. Terdapat beberapa varieti kelapa yang ditanam seperti Kelapa Tinggi Malaya, Kelapa Rendah Malaya, Kelapa Pandan, Kelapa MATAG dan Kelapa MAWA.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Ficus kerkhovenii",
+  "role": "Its figs form part of the Blue-crowned Hanging Parrot's diet.",
+  "tags": [
+   "food-for-wildlife"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Malaysian Bird Report, Diet and Foraging Behaviour of the Blue-crowned Hanging Parrot",
+  "sourceUrl": "https://malaysianbird.report/wp-content/uploads/Malaysian-Bird-Report-March-2024-Final-07April2024-2.pdf#page=27",
+  "quote": "Wells (1999) notes their diet includes the mesocarp of oil-palm fruits and a number of figs including Ficus caulocarpa, F. virens, F. delosyce, F. pisocarpa, F. kerkhovenii, F. crassiramea and F. stupenda.",
+  "sourced": true,
+  "note": "The report covers observations and food records from Peninsular Malaysian forests.",
+  "extra": []
+ },
+ {
+  "species": "Dracaena maingayi",
+  "role": null,
+  "tags": [],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": null,
+  "sourceUrl": null,
+  "quote": null,
+  "sourced": false,
+  "note": "Only source found described coastal forest, not this species.",
+  "extra": []
+ },
+ {
+  "species": "Calophyllum pulcherrimum",
+  "role": "A medium-sized tree of mixed dipterocarp forest below 300 metres.",
+  "tags": [
+   "canopy"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "PROSEA via Pl@ntUse, Calophyllum pulcherrimum",
+  "sourceUrl": "https://plantuse.plantnet.org/en/Calophyllum_pulcherrimum_%28PROSEA%29",
+  "quote": "C. pulcherrimum usually grows in mixed dipterocarp forest up to 300 m altitude.",
+  "sourced": true,
+  "note": "Regional PROSEA account explicitly includes Peninsular Malaysia.",
+  "extra": [
+   {
+    "tags": [
+     "canopy"
+    ],
+    "title": "plantuse.plantnet.org",
+    "url": "https://plantuse.plantnet.org/en/Calophyllum_pulcherrimum_%28PROSEA%29",
+    "quote": "A medium-sized tree up to 30 m tall with bole up to 45 cm in diameter, usually without buttresses but rarely buttresses present;"
+   }
+  ]
+ },
+ {
+  "species": "Ardisia elliptica",
+  "role": "Common in estuarine, sandy and muddy coastal vegetation.",
+  "tags": [
+   "wetland"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Wetlands International Malaysia, Guidebook for Malaysia",
+  "sourceUrl": "https://malaysia.wetlands.org/download/501/?tmstv=1778479436#page=47",
+  "quote": "Commonly found at estuarine, sandy and muddy coasts.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Acacia auriculiformis",
+  "role": "A planted pioneer that enriches soil and prepares conditions for later vegetation.",
+  "tags": [
+   "pioneer",
+   "planted",
+   "soil"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "Universiti Malaysia Pahang Al-Sultan Abdullah, Planting a Right Tree at a Right Place Approach",
+  "sourceUrl": "https://mygreen.umpsa.edu.my/index.php/planting-a-right-tree-at-a-right-place-approach",
+  "quote": "Having that in mind, we started our trees planting programme by introducing two pioneer tree species from Leguminosae (Fabaceae) family that is widely available, Acacia mangium and Acacia auriculiformis. The trees grow fast, provide shade, enrich soil nutrients, reduce water evaporation from the soil and provide humus through litter, thus making the environment condition ideal for the next stage of the trees planting programme.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Nepenthes rafflesiana",
+  "role": "A pitcher plant of exposed Malaysian roadsides and forest edges.",
+  "tags": [
+   "edge"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Enhanced Knowledge in Sciences and Technology, Mapping the distribution of the Nepenthes in Malaysia using Geographical Information System",
+  "sourceUrl": "https://publisher.uthm.edu.my/periodicals/index.php/ekst/article/download/14416/5882/105240#page=6",
+  "quote": "Nepenthes species like N. ampullaria and N. rafflesiana are found in exposed habitats like roadside and forest edges [8].",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Senna alata",
+  "role": "A planted ornamental tree in FRIM's Kepong breeding plot.",
+  "tags": [
+   "planted"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "FRIM Proceedings No. 23, Establishment of Senna alata Breeding Stocks Plot for Future Breeding Programme",
+  "sourceUrl": "https://info.frim.gov.my/infocenter_applications/web/pdf/PEM.PDF#page=187",
+  "quote": "Senna alata (L.) Roxb. or locally known as gelenggang is an important medicinal and ornamental flowering tree from the family of Fabaceae. Due to this, therefore, under the 11th Malaysian Plan project, plant breeders from Plant Improvement Programme, Forest Research Institute Malaysia (FRIM) have taken an initiative to collect and plant this species in a breeding stocks plot located in FRIM, Kepong.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Lemna minor",
+  "role": "This aquatic plant removes water contaminants and indicates eutrophication.",
+  "tags": [
+   "water",
+   "indicator"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Journal of Academia, Effect of Eutrophic Water on Color and Reproduction of Common Duckweed, Lemna minor",
+  "sourceUrl": "https://ir.uitm.edu.my/id/eprint/70058/1/70058.pdf#page=1",
+  "quote": "Lemna minor purify the water contaminant and act as indicator.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Terminalia molinetii",
+  "role": null,
+  "tags": [],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": null,
+  "sourceUrl": null,
+  "quote": null,
+  "sourced": false,
+  "note": "Only a Malaysian taxonomic record was found, without qualifying ecological-role text.",
+  "extra": []
+ },
+ {
+  "species": "Syzygium myrtifolium",
+  "role": "A coastal Peninsular tree also planted as hedges, topiary and shade.",
+  "tags": [
+   "planted"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "Journal of Agrobiotechnology, Paclobutrazol Effects on Growth Performance and Public Preference on Potted Syzygium myrtifolium",
+  "sourceUrl": "https://journal.unisza.edu.my/agrobiotechnology/index.php/agrobiotechnology/article/download/55/61/#page=2",
+  "quote": "It is found by the coastal regions of the Peninsular Malaysia especially in Terengganu, Kelantan, Pahang and Johor (Anonymous, 2001). Due to its reddish young foliage and dense branching, S. myrtifolium is widely planted as a hedge plant, topiary or shade tree in the urban landscapes.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Axonopus compressus",
+  "role": "This carpet grass reduces soil erosion, runoff and nutrient loss.",
+  "tags": [
+   "soil"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "UiTM Institutional Repository, Effectiveness of soil cover in controlling soil erosion in oil palm plantation",
+  "sourceUrl": "https://ir.uitm.edu.my/id/eprint/17327/",
+  "quote": "This result has proved that applying carpet grass as soil cover can help in reducing the soil erosion and nutrient loss.",
+  "sourced": true,
+  "note": "The experiment concerned plantation slopes rather than natural forest.",
+  "extra": []
+ },
+ {
+  "species": "Lygodium longifolium",
+  "role": "A twining climbing fern associated mainly with secondary forest.",
+  "tags": [
+   "climber"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Fern Gazette, Notes on the genus Lygodium Sw. (Schizaeaceae) in Malaysia",
+  "sourceUrl": "https://www.academia.edu/84245775/Notes_on_the_genus_Lygodium_Sw_Schizaeaceae_in_Malaysia",
+  "quote": "The plants are twining climbers mainly in secondary forest.",
+  "sourced": true,
+  "note": "The sentence describes Malaysian Lygodium generally; the same account explicitly includes L. longifolium.",
+  "extra": []
+ },
+ {
+  "species": "Phaleria macrocarpa",
+  "role": "An Indonesian fruit tree readily cultivated in Malaysia.",
+  "tags": [
+   "planted"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "Malaysian Journal of Analytical Sciences, Extraction of Bioactive Compounds from Mahkota Dewa Fruits",
+  "sourceUrl": "https://umpir.ump.edu.my/id/eprint/18007/1/Nurmaryam_21_3_22.pdf#page=2",
+  "quote": "Though originated from Indonesia, due to the resemblance of climate, Mahkota Dewa can be easily cultivated and discovered in Malaysia.",
+  "sourced": true,
+  "note": "The quotation retains the source's grammar.",
+  "extra": []
+ },
+ {
+  "species": "Ficus fistulosa",
+  "role": "Its leaves and fruits feed wild dusky langurs in Penang.",
+  "tags": [
+   "food-for-wildlife"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Journal of Sustainability Science and Management, Activities, Habitat Use and Diet of Wild Dusky Langurs",
+  "sourceUrl": "https://jssm.umt.edu.my/wp-content/uploads/sites/51/2020/02/6-V14N4.pdf#page=8",
+  "quote": "Table 2: Food plant species and plant parts consumed by a wild group of Trachypithecus obscurus in Penang Island from March 2016 to September 2017\n\nFicus fistulosa | Moraceae | Yellow Stem Fig | leaves, fruits",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Annona muricata",
+  "role": "A cultivated fruit tree occurring in small Southeast Asian orchards.",
+  "tags": [
+   "planted"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "Malaysia Biodiversity Information System, Annona muricata",
+  "sourceUrl": "https://www.mybis.gov.my/art/877",
+  "quote": "Soursop can be found in small family orchards in Southeast Asia, the Philippines, India, Hawaii and other Pacific islands. In Malaysia, the production of soursop fruit has increased significantly because of its nutritional and health-protective values.",
+  "sourced": true,
+  "note": "MyBIS classifies the species as non-native.",
+  "extra": []
+ },
+ {
+  "species": "Epipremnum giganteum",
+  "role": "A forest climber recorded in Royal Belum State Park.",
+  "tags": [
+   "climber"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Malaysian Journal of Science, Review of the Plant Diversity of Royal Belum State Park and Temengor Forest Reserve",
+  "sourceUrl": "https://adab.um.edu.my/index.php/MJS/issue/download/2704/959#page=93",
+  "quote": "Araceae | Epipremnum giganteum | Akar Resdung | NE | Climber | Royal Belum State Park | Ghazalli et al. (2015)",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Codonoboea quinquevulnera",
+  "role": "A scarce plant scattered through deep shade in primary lowland forest.",
+  "tags": [
+   "understory",
+   "rare"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "PhytoKeys, Codonoboea in Terengganu, Peninsular Malaysia, including three new species",
+  "sourceUrl": "https://phytokeys.pensoft.net/issue/1847/pdf/817015#page=23",
+  "quote": "Not common, with a scattered distribution in deep shade in primary lowland forest to 200 m altitude.",
+  "sourced": true,
+  "note": "No rare tag because the statement is not a Malaysian threatened-status assessment.",
+  "extra": [
+   {
+    "tags": [
+     "rare"
+    ],
+    "title": "PhytoKeys (PMC), Codonoboea of Peninsular Malaysia",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6733809/",
+    "quote": "Distribution. Endemic in Peninsular Malaysia – Johor (Ulu Endau), Kelantan (Kampung La), Melaka, Pahang (Fraser’s Hill, Semangkok Pass, Tahan Valleys), Selangor (Klang Gates, Batu Tiga, Kanching FR) and Terengganu (Hulu Terengganu District)."
+   }
+  ]
+ },
+ {
+  "species": "Terminalia catappa",
+  "role": "Its fruit feeds bats, which disperse its seeds through coastal vegetation.",
+  "tags": [
+   "food-for-wildlife",
+   "planted",
+   "canopy"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": true,
+  "source": "Malaysia Biodiversity Information System, Terminalia catappa (Combretaceae)",
+  "sourceUrl": "https://www.mybis.gov.my/art/785",
+  "quote": "Terminalia catappa, also known as Ketapang, is commonly found wild in coastal areas. It grows rapidly and is often planted for its shade. Bats are known to eat the fruit pulp and disperse the seeds.",
+  "sourced": true,
+  "note": null,
+  "extra": [
+   {
+    "tags": [
+     "canopy"
+    ],
+    "title": "aciar.gov.au",
+    "url": "https://www.aciar.gov.au/sites/default/files/mn201_trees_for_life_-_final_artwork_-_15052018_web_upload_version.pdf#page=224",
+    "quote": "Habit medium to large tree to 25–40 m tall and with a similar crown spread in open situations;"
+   }
+  ]
+ },
+ {
+  "species": "Cyrtosperma merkusii",
+  "role": "A lowland swamp herb occupying open or shaded wet places.",
+  "tags": [
+   "understory",
+   "wetland"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Forest Department Sarawak, Peat Swamp Forest: Monocotyledon Plants",
+  "sourceUrl": "https://forestry.sarawak.gov.my/web/attachment/show/?docid=SEFaaVZ0bm1qRnV2TFBmUDNOOHkzUT09OjrAINgxZ2FzTuXsGV5kPbOm#page=58",
+  "quote": "Description: Medium-sized herb up to 2 m tall. Ecology: open or shady swampy places in the lowlands.",
+  "sourced": true,
+  "note": "The ecological description is from Sarawak, not Peninsular Malaysia.",
+  "extra": []
+ },
+ {
+  "species": "Lantana camara",
+  "role": "An alien plant recorded in Sabah with high invasion risk.",
+  "tags": [
+   "invasive"
+  ],
+  "malaysiaInvasive": true,
+  "cultivated": false,
+  "source": "Sabah Parks Nature Journal, Checklist of Alien Plant Species in Tuaran, Sabah",
+  "sourceUrl": "https://naturejournal.sabahparks.org.my/index.php/spnj/article/view/24",
+  "quote": "Several species, including Chromolaena odorata, Lantana camara, Miconia crenata, Mikania micrantha, and Sphagneticola trilobata, are listed among the 100 worst invasive alien species globally, highlighting a high invasion risk.",
+  "sourced": true,
+  "note": "The Malaysian checklist records it locally but describes its invasive listing as global.",
+  "extra": []
+ },
+ {
+  "species": "Clitoria ternatea",
+  "role": "Its leaves and flowers feed wild dusky langurs in Penang.",
+  "tags": [
+   "food-for-wildlife"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Journal of Sustainability Science and Management, Activities, Habitat Use and Diet of Wild Dusky Langurs",
+  "sourceUrl": "https://jssm.umt.edu.my/wp-content/uploads/sites/51/2020/02/6-V14N4.pdf#page=8",
+  "quote": "Table 2: Food plant species and plant parts consumed by a wild group of Trachypithecus obscurus in Penang Island from March 2016 to September 2017\n\nClitoria ternatea | Fabaceae | Blue Pea Flower | leaves, flowers",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Murraya paniculata",
+  "role": "A small forest tree of tropical rainforest, lowland and hill forest, including limestone.",
+  "tags": [],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Malaysia Biodiversity Information System, Murraya paniculata (L.) Jack (Rutaceae)",
+  "sourceUrl": "https://www.mybis.gov.my/art/214",
+  "quote": "It can be found in tropical rain forest, lowland and hill forest up to 600 m above sea level. It can also grow on rocky soil or limestone.",
+  "sourced": true,
+  "note": null,
+  "extra": []
+ },
+ {
+  "species": "Magnolia villosa",
+  "role": null,
+  "tags": [
+   "canopy",
+   "rare"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": null,
+  "sourceUrl": null,
+  "quote": null,
+  "sourced": false,
+  "note": "Malaysian sources confirmed occurrence and chemistry but not a checkable forest ecological role.",
+  "extra": [
+   {
+    "tags": [
+     "canopy"
+    ],
+    "title": "researchgate.net",
+    "url": "https://www.researchgate.net/publication/371490849_Chemical_Composition_and_Anticholinesterase_Inhibitory_Activity_of_Essential_Oils_from_Magnolia_villosa_Miq_HKeng_and_Magnolia_maingayi_King_Leaves",
+    "quote": "Magnolia villosa is a small or medium–sized tree that can grow up to 30 m tall with a diameter of the bole of 30 cm."
+   },
+   {
+    "tags": [
+     "rare"
+    ],
+    "title": "Malaysia Plant Red List, Peninsular Malaysia (copy on Scribd)",
+    "url": "https://www.scribd.com/document/522986861/Part-I-full",
+    "quote": "Magnolia villosa Magnoliaceae NT B2b(iii) N"
+   }
+  ]
+ },
+ {
+  "species": "Asystasia gangetica",
+  "role": "Its leaves and flowers feed wild dusky langurs in Penang.",
+  "tags": [
+   "food-for-wildlife"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Journal of Sustainability Science and Management, Activities, Habitat Use and Diet of Wild Dusky Langurs",
+  "sourceUrl": "https://jssm.umt.edu.my/wp-content/uploads/sites/51/2020/02/6-V14N4.pdf#page=8",
+  "quote": "Table 2: Food plant species and plant parts consumed by a wild group of Trachypithecus obscurus in Penang Island from March 2016 to September 2017\n\nAsystasia gangetica | Acanthaceae | Chinese violet | leaves, flowers",
+  "sourced": true,
+  "note": "Malaysian agriculture material calls it a weed, but no qualifying Malaysian invasive listing was found.",
+  "extra": []
+ },
+ {
+  "species": "Urena lobata",
+  "role": "A subshrub of disturbed forest, riparian, swampy and forest-edge habitats.",
+  "tags": [
+   "edge",
+   "wetland"
+  ],
+  "malaysiaInvasive": false,
+  "cultivated": false,
+  "source": "Malaysia Biodiversity Information System, Urena lobata L. (Malvaceae-Malvoideae)",
+  "sourceUrl": "https://www.mybis.gov.my/art/397",
+  "quote": "Locally, U. lobata is found growing in disturbed forests, sunny roadsides, waste, riparian or swampy areas, and at the edges of forests or rice fields. It is a subshrub from 15 cm to 1.5 m tall.",
+  "sourced": true,
+  "note": "The source explicitly says invasion has not been reported in Peninsular Malaysia.",
+  "extra": []
+ }
 ]

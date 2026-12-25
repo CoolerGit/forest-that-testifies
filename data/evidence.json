@@ -19560,17 +19560,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "aliciatww",
    "insideForest": false,
-   "role": "Creeping daisy groundcover that smothers neighbours and is among the world's worst alien species.",
+   "role": "An alien plant recorded in Sabah with high invasion risk.",
    "status": "invasive",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206643430"
+   },
    "tags": [
-    "invasive",
-    "edge"
+    "invasive"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Sphagneticola trilobata",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3350",
-    "quote": "Regarded as invasive in tropics due to fast growth and difficulty of eradication."
+    "title": "Sabah Parks Nature Journal, Checklist of Alien Plant Species in Tuaran, Sabah",
+    "url": "https://naturejournal.sabahparks.org.my/index.php/spnj/article/view/24",
+    "quote": "Several species, including Chromolaena odorata, Lantana camara, Miconia crenata, Mikania micrantha, and Sphagneticola trilobata, are listed among the 100 worst invasive alien species globally, highlighting a high invasion risk."
    },
+   "extraSources": [],
    "distanceM": 10,
    "uncertaintyM": 3,
    "photo": {
@@ -19593,17 +19597,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "lunarjade",
    "insideForest": false,
-   "role": "Fig whose fruit feeds birds such as bulbuls; fig wasps pollinate it and it hosts butterfly caterpillars.",
+   "role": "Its edible figs provide food for Malaysian forest birds and other wildlife.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207312371"
+   },
    "tags": [
-    "food-for-wildlife",
-    "edge"
+    "food-for-wildlife"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Ficus grossularioides",
-    "url": "https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/9/2909",
-    "quote": "pollinated by fig-wasps"
+    "title": "Forest Department Sarawak, All Ficus Species: Ara, Figs",
+    "url": "https://forestry.sarawak.gov.my/web/subpage/webpage_view/706",
+    "quote": "Many species produce edible fruits which is an important food source for birds and wild animals."
    },
+   "extraSources": [],
    "distanceM": 11,
    "uncertaintyM": 208,
    "photo": {
@@ -19626,16 +19634,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "suhaila rosli",
    "insideForest": false,
-   "role": "Carnivorous pitcher plant of open, exposed ground that traps insects in its pitchers.",
+   "role": "A common pitcher plant of lowland swamps in Peninsular Malaysia.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207319342"
+   },
    "tags": [
-    "edge"
+    "wetland"
    ],
    "roleSource": {
-    "title": "Plant Signaling & Behavior (PMC), Interspecific variation in prey capture behavior by co-occurring Nepenthes pitcher plants",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4091343",
-    "quote": "N. gracilis and N. mirabilis are abundant in open, exposed areas."
+    "title": "Journal of Sustainable Natural Resources, Nepenthes of Peninsular Malaysia",
+    "url": "https://publisher.uthm.edu.my/ojs/index.php/jsunr/article/download/13879/5856/103975#page=15",
+    "quote": "Nepenthes mirabilis is a common swamp pitcher plant and has a very extensive distribution that covers most of the Southeast Asian countries and adjacent regions (Table 1)."
    },
+   "extraSources": [],
    "distanceM": 11,
    "uncertaintyM": 209,
    "photo": {
@@ -19658,17 +19671,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Tan Yan Hong",
    "insideForest": false,
-   "role": "Slender rainforest climber that climbs tree trunks; animals disperse its seeds.",
+   "role": "A climbing forest herb recorded from Malaysian limestone and rocky coastal habitats.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206541101"
+   },
    "tags": [
-    "climber",
-    "rare"
+    "climber"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Amydrium medium",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/4/5463",
-    "quote": "Its flowers are insect-pollinated."
+    "title": "Forest Department Sarawak, Plants of Sarawak Limestone",
+    "url": "https://forestry.sarawak.gov.my/web/attachment/show/?docid=eFhFN0paR3JDMGs2NnRMbmdOeXJOUT09Ojo8evopzQVO8bi-1Wux3lh7#page=17",
+    "quote": "Amydrium medium (Zoll. & Mor.) Nicolson. Climbing herb, recorded from limestone areas of Dered Krian NP, in rocky coastal of Bako NP."
    },
+   "extraSources": [],
    "distanceM": 11,
    "uncertaintyM": 206,
    "photo": null,
@@ -19686,17 +19703,32 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Tan Yan Hong",
    "insideForest": false,
-   "role": "Fast-growing pioneer tree that colonises gaps and cleared forest ground.",
+   "role": "A fast-growing pioneer of Malaysian roadsides and disturbed lowland forest gaps.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207037877"
+   },
    "tags": [
     "pioneer",
-    "edge"
+    "edge",
+    "canopy"
    ],
    "roleSource": {
-    "title": "Wikipedia, Macaranga gigantea",
-    "url": "https://en.wikipedia.org/wiki/Macaranga_gigantea",
-    "quote": "pioneer tree species in the spurge family Euphorbiaceae"
+    "title": "Universiti Malaysia Sarawak, The Establishment of Surface Sterilisation for Macaranga gigantea",
+    "url": "https://ir.unimas.my/id/eprint/36424/1/KU%20NUR%20AZWA%20%2824%20pgs%29.pdf#page=15",
+    "quote": "Macaranga gigantea is a fast-growing pioneer species that is easily recognized along the roadside of Malaysia. Naturally, this giant Mahang would grow in lowland tropical forest, particularly in gaps that are affected by the timber harvesting, forest fires, and shifting cultivation (Lawrence, 2005)."
    },
+   "extraSources": [
+    {
+     "tags": [
+      "canopy"
+     ],
+     "title": "pubs.h.kyoto-u.ac.jp",
+     "url": "https://pubs.h.kyoto-u.ac.jp/plants/plants/macaranga-gigantea-rchb-f-zoll-mull-arg/",
+     "quote": "Observation: Tree to 30 m tall, common in secondary forest, and at riversides and edges of primary forest."
+    }
+   ],
    "distanceM": 11,
    "uncertaintyM": 206,
    "photo": null,
@@ -19714,17 +19746,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Darimi Kalam",
    "insideForest": false,
-   "role": "Tropical American tree whose fruit attracts bats and whose flowers attract bees.",
+   "role": "Its continuously produced fruits feed birds, bats, squirrels and monkeys in disturbed lowlands.",
    "status": "introduced",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207315558"
+   },
    "tags": [
-    "food-for-wildlife",
-    "pollinators"
+    "food-for-wildlife"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Muntingia calabura",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3036",
-    "quote": "Bats are also attracted to the fruits."
+    "title": "Malaysia Biodiversity Information System, Muntingia calabura (Muntingiaceae)",
+    "url": "https://www.mybis.gov.my/art/193",
+    "quote": "Birds, bats, squirrels, monkeys, and even children, hunt for its edible, sweet and juicy fruits."
    },
+   "extraSources": [],
    "distanceM": 11,
    "uncertaintyM": 209,
    "photo": {
@@ -19747,18 +19783,31 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Darimi Kalam",
    "insideForest": false,
-   "role": "Tree whose fragrant flowers attract bees and whose fruits are eaten by birds.",
+   "role": "A common secondary-forest tree of open habitats and riverbanks.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207201002"
+   },
    "tags": [
-    "canopy",
-    "pollinators",
-    "food-for-wildlife"
+    "water",
+    "canopy"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Vitex pinnata",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/6/5628",
-    "quote": "The fruits are eaten by birds."
+    "title": "PROSEA, Vitex pinnata",
+    "url": "https://prosea.prota4u.org/view.aspx?id=4747",
+    "quote": "Vitex pinnata is common in many areas, especially in more open habitats, secondary forest and on river banks."
    },
+   "extraSources": [
+    {
+     "tags": [
+      "canopy"
+     ],
+     "title": "plantuse.plantnet.org",
+     "url": "https://plantuse.plantnet.org/en/Vitex_pinnata_%28PROSEA%29",
+     "quote": "A small to medium-sized tree, up to 25(-30) m tall, with often crooked bole up to 70 cm in diameter;"
+    }
+   ],
    "distanceM": 11,
    "uncertaintyM": 209,
    "photo": {
@@ -19781,17 +19830,15 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Darimi Kalam",
    "insideForest": false,
-   "role": "Fast-growing creeping climber that roots at its nodes and is flagged as invasive.",
-   "status": "invasive",
-   "tags": [
-    "climber",
-    "invasive"
-   ],
-   "roleSource": {
-    "title": "NParks Flora & Fauna Web, Ipomoea cairica",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1428",
-    "quote": "Invasive / Potentially Invasive"
+   "role": null,
+   "status": "introduced",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206922108"
    },
+   "tags": [],
+   "roleSource": null,
+   "extraSources": [],
    "distanceM": 11,
    "uncertaintyM": 209,
    "photo": {
@@ -19801,7 +19848,7 @@
     "local": "/photos/5229984008.jpg"
    },
    "grade": "trap",
-   "reason": "invasive species, so it says nothing about the native forest"
+   "reason": "introduced species, so it says nothing about the native forest"
   },
   {
    "gbifId": 6441139741,
@@ -19814,18 +19861,23 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "chinotto_chena",
    "insideForest": false,
-   "role": "Pioneer shrub that shades the ground for other plants; carpenter bees pollinate it and birds use it.",
+   "role": "A pioneer shrub of eroded soil, forest margins, wetlands and swampy ground.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206958113"
+   },
    "tags": [
     "pioneer",
-    "pollinators",
-    "food-for-wildlife"
+    "edge",
+    "wetland"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Dillenia suffruticosa",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847",
-    "quote": "As a pioneer species, it provides shade for other less hardy plants to establish themselves."
+    "title": "Malaysia Biodiversity Information System, Dillenia suffruticosa (Dilleniaceae)",
+    "url": "https://www.mybis.gov.my/art/134",
+    "quote": "It is a pioneer species and grows vigorously on eroded soil, wasteland, and forest margins or in swampy areas."
    },
+   "extraSources": [],
    "distanceM": 11,
    "uncertaintyM": 208,
    "photo": {
@@ -19848,17 +19900,32 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "chinotto_chena",
    "insideForest": false,
-   "role": "Fast-growing pioneer tree that colonises gaps and cleared forest ground.",
+   "role": "A fast-growing pioneer of Malaysian roadsides and disturbed lowland forest gaps.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207037877"
+   },
    "tags": [
     "pioneer",
-    "edge"
+    "edge",
+    "canopy"
    ],
    "roleSource": {
-    "title": "Wikipedia, Macaranga gigantea",
-    "url": "https://en.wikipedia.org/wiki/Macaranga_gigantea",
-    "quote": "pioneer tree species in the spurge family Euphorbiaceae"
+    "title": "Universiti Malaysia Sarawak, The Establishment of Surface Sterilisation for Macaranga gigantea",
+    "url": "https://ir.unimas.my/id/eprint/36424/1/KU%20NUR%20AZWA%20%2824%20pgs%29.pdf#page=15",
+    "quote": "Macaranga gigantea is a fast-growing pioneer species that is easily recognized along the roadside of Malaysia. Naturally, this giant Mahang would grow in lowland tropical forest, particularly in gaps that are affected by the timber harvesting, forest fires, and shifting cultivation (Lawrence, 2005)."
    },
+   "extraSources": [
+    {
+     "tags": [
+      "canopy"
+     ],
+     "title": "pubs.h.kyoto-u.ac.jp",
+     "url": "https://pubs.h.kyoto-u.ac.jp/plants/plants/macaranga-gigantea-rchb-f-zoll-mull-arg/",
+     "quote": "Observation: Tree to 30 m tall, common in secondary forest, and at riversides and edges of primary forest."
+    }
+   ],
    "distanceM": 11,
    "uncertaintyM": 208,
    "photo": {
@@ -19881,17 +19948,22 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "elynntan97",
    "insideForest": false,
-   "role": "Weedy herb of open ground; bees and butterflies visit it and barbed fruits cling to fur.",
-   "status": "introduced",
+   "role": "Its flowers supply nectar and pollen to bees and other pollinating insects.",
+   "status": "cultivated",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206719262"
+   },
    "tags": [
     "pollinators",
-    "edge"
+    "planted"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Bidens alba",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/3/6/3616",
-    "quote": "Non-native (Horticultural / Cultivated Only)"
+    "title": "Urban Biodiversity Initiative Malaysia, Beggarticks",
+    "url": "https://ubi-my.com/category/species-guide-urban-wildflowers/",
+    "quote": "It is used by beekeepers as a source of nectar and pollen for bees."
    },
+   "extraSources": [],
    "distanceM": 14,
    "uncertaintyM": 4,
    "photo": {
@@ -19901,7 +19973,7 @@
     "local": "/photos/4987436059.jpg"
    },
    "grade": "trap",
-   "reason": "introduced species, so it says nothing about the native forest"
+   "reason": "cultivated species, so it says nothing about the native forest"
   },
   {
    "gbifId": 4987840726,
@@ -19914,17 +19986,22 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "elynntan97",
    "insideForest": false,
-   "role": "Weedy herb of open ground; bees and butterflies visit it and barbed fruits cling to fur.",
-   "status": "introduced",
+   "role": "Its flowers supply nectar and pollen to bees and other pollinating insects.",
+   "status": "cultivated",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206719262"
+   },
    "tags": [
     "pollinators",
-    "edge"
+    "planted"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Bidens alba",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/3/6/3616",
-    "quote": "Non-native (Horticultural / Cultivated Only)"
+    "title": "Urban Biodiversity Initiative Malaysia, Beggarticks",
+    "url": "https://ubi-my.com/category/species-guide-urban-wildflowers/",
+    "quote": "It is used by beekeepers as a source of nectar and pollen for bees."
    },
+   "extraSources": [],
    "distanceM": 17,
    "uncertaintyM": 7,
    "photo": {
@@ -19934,7 +20011,7 @@
     "local": "/photos/4987840726.jpg"
    },
    "grade": "trap",
-   "reason": "introduced species, so it says nothing about the native forest"
+   "reason": "cultivated species, so it says nothing about the native forest"
   },
   {
    "gbifId": 6441321574,
@@ -19947,17 +20024,32 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Darimi Kalam",
    "insideForest": true,
-   "role": "Fast-growing pioneer tree that colonises gaps and cleared forest ground.",
+   "role": "A fast-growing pioneer of Malaysian roadsides and disturbed lowland forest gaps.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207037877"
+   },
    "tags": [
     "pioneer",
-    "edge"
+    "edge",
+    "canopy"
    ],
    "roleSource": {
-    "title": "Wikipedia, Macaranga gigantea",
-    "url": "https://en.wikipedia.org/wiki/Macaranga_gigantea",
-    "quote": "pioneer tree species in the spurge family Euphorbiaceae"
+    "title": "Universiti Malaysia Sarawak, The Establishment of Surface Sterilisation for Macaranga gigantea",
+    "url": "https://ir.unimas.my/id/eprint/36424/1/KU%20NUR%20AZWA%20%2824%20pgs%29.pdf#page=15",
+    "quote": "Macaranga gigantea is a fast-growing pioneer species that is easily recognized along the roadside of Malaysia. Naturally, this giant Mahang would grow in lowland tropical forest, particularly in gaps that are affected by the timber harvesting, forest fires, and shifting cultivation (Lawrence, 2005)."
    },
+   "extraSources": [
+    {
+     "tags": [
+      "canopy"
+     ],
+     "title": "pubs.h.kyoto-u.ac.jp",
+     "url": "https://pubs.h.kyoto-u.ac.jp/plants/plants/macaranga-gigantea-rchb-f-zoll-mull-arg/",
+     "quote": "Observation: Tree to 30 m tall, common in secondary forest, and at riversides and edges of primary forest."
+    }
+   ],
    "distanceM": 27,
    "uncertaintyM": 58,
    "photo": {
@@ -19980,17 +20072,22 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Masatoshi Sone",
    "insideForest": true,
-   "role": "Woody climber of forest edges and open areas; animals pollinate its flowers.",
+   "role": "A woody liana occupying Peninsular Malaysian forest margins at moderate to high elevations.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207091610"
+   },
    "tags": [
     "climber",
     "edge"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Phanera semibifida var. semibifida",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1326",
-    "quote": "along open areas in forests, and forest edges up to 2000 m altitude"
+    "title": "PROSEA via Pl@ntUse, Bauhinia semibifida",
+    "url": "https://plantuse.plantnet.org/en/Bauhinia_semibifida_(PROSEA)",
+    "quote": "It is found in forest margins at 200-2000 m altitude."
    },
+   "extraSources": [],
    "distanceM": 33,
    "uncertaintyM": null,
    "photo": {
@@ -20013,17 +20110,32 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "kels21",
    "insideForest": true,
-   "role": "Fast-growing pioneer tree that colonises gaps and cleared forest ground.",
+   "role": "A fast-growing pioneer of Malaysian roadsides and disturbed lowland forest gaps.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207037877"
+   },
    "tags": [
     "pioneer",
-    "edge"
+    "edge",
+    "canopy"
    ],
    "roleSource": {
-    "title": "Wikipedia, Macaranga gigantea",
-    "url": "https://en.wikipedia.org/wiki/Macaranga_gigantea",
-    "quote": "pioneer tree species in the spurge family Euphorbiaceae"
+    "title": "Universiti Malaysia Sarawak, The Establishment of Surface Sterilisation for Macaranga gigantea",
+    "url": "https://ir.unimas.my/id/eprint/36424/1/KU%20NUR%20AZWA%20%2824%20pgs%29.pdf#page=15",
+    "quote": "Macaranga gigantea is a fast-growing pioneer species that is easily recognized along the roadside of Malaysia. Naturally, this giant Mahang would grow in lowland tropical forest, particularly in gaps that are affected by the timber harvesting, forest fires, and shifting cultivation (Lawrence, 2005)."
    },
+   "extraSources": [
+    {
+     "tags": [
+      "canopy"
+     ],
+     "title": "pubs.h.kyoto-u.ac.jp",
+     "url": "https://pubs.h.kyoto-u.ac.jp/plants/plants/macaranga-gigantea-rchb-f-zoll-mull-arg/",
+     "quote": "Observation: Tree to 30 m tall, common in secondary forest, and at riversides and edges of primary forest."
+    }
+   ],
    "distanceM": 36,
    "uncertaintyM": 33,
    "photo": {
@@ -20046,16 +20158,22 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Adam hood",
    "insideForest": true,
-   "role": "Commonest wild Globba of Malaya; a forest herb that also propagates by bulbils.",
+   "role": "A forest-floor ginger occurring under canopies, beside streams and in deep damp shade.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207877351"
+   },
    "tags": [
-    "understory"
+    "understory",
+    "water"
    ],
    "roleSource": {
-    "title": "Notes from the Royal Botanic Garden Edinburgh, Lim S.N., Cytogenetics and taxonomy of the genus Globba (Zingiberaceae) in Malaya I: Taxonomy",
-    "url": "https://journals.rbge.org.uk/notes/article/download/2890/2710/12878",
-    "quote": "G. pendula is the commonest Globba in Malaya"
+    "title": "Royal Botanic Garden Edinburgh, Globba in Malaya I: Taxonomy",
+    "url": "https://journals.rbge.org.uk/notes/article/download/2890/2710#page=22",
+    "quote": "The plants usually occur in abundance where they are found, on stream banks, under forest canopies, among grasses in relatively exposed areas or in the deep damp shade of primary forests."
    },
+   "extraSources": [],
    "distanceM": 42,
    "uncertaintyM": 340,
    "photo": {
@@ -20078,17 +20196,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "scyong57",
    "insideForest": false,
-   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "role": "An invasive alien shrub capable of colonising even undisturbed tropical rainforest.",
    "status": "invasive",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207304997"
+   },
    "tags": [
-    "invasive",
-    "edge"
+    "invasive"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
-    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+    "title": "Universiti Malaysia Sabah, The invasion of alien species Miconia crenata in Malaysian forests",
+    "url": "https://eprints.ums.edu.my/id/eprint/36768/1/ABSTRACT.pdf",
+    "quote": "Miconia crenata is one of the few IAPS that can colonize undisturbed tropical rainforests."
    },
+   "extraSources": [],
    "distanceM": 50,
    "uncertaintyM": 445,
    "photo": {
@@ -20111,14 +20233,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "kaiqianlim",
    "insideForest": true,
-   "role": null,
+   "role": "A climbing annual native to Malaya's wet tropical vegetation.",
    "status": "native",
-   "tags": [],
-   "roleSource": {
-    "title": "Wikipedia, Trichosanthes scabra (status only; no ecological role found)",
-    "url": "https://en.wikipedia.org/wiki/Trichosanthes_scabra",
-    "quote": null
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206943567"
    },
+   "tags": [
+    "climber"
+   ],
+   "roleSource": {
+    "title": "Royal Botanic Gardens, Kew, Plants of the World Online: Trichosanthes scabra",
+    "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294294-1",
+    "quote": "It is a climbing annual and grows primarily in the wet tropical biome."
+   },
+   "extraSources": [],
    "distanceM": 62,
    "uncertaintyM": 435,
    "photo": {
@@ -20141,19 +20270,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "kels21",
    "insideForest": true,
-   "role": "Pioneer shrub of open ground whose fruit is eaten by birds, squirrels and monkeys.",
+   "role": "A medium-sized shrub contributing to the low vegetation layer.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207306167"
+   },
    "tags": [
-    "pioneer",
-    "edge",
-    "food-for-wildlife",
-    "pollinators"
+    "understory"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Melastoma malabathricum",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221",
-    "quote": "It is a pioneer species frequently found in wastelands and secondary forests."
+    "title": "Forest Research Institute Malaysia Herba Xpress, Senduduk Putih",
+    "url": "https://herbaxpress.frim.gov.my/kenaliHerbaDetail_bi.cfm?namaHerba=SENDUDUK+PUTIH",
+    "quote": "Melastoma malabathricum is a medium-sized shrub that grows up to 6m high (Zakaria 1994)."
    },
+   "extraSources": [],
    "distanceM": 65,
    "uncertaintyM": 4,
    "photo": {
@@ -20176,17 +20307,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Tan Yan Hong",
    "insideForest": true,
-   "role": "Parasitic twining climber that draws water and nutrients from hosts; birds spread its fruit.",
+   "role": "A parasitic twining plant that forms dense mats and can kill host shrubs.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207199550"
+   },
    "tags": [
-    "climber",
-    "edge"
+    "climber"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Cassytha filiformis",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1363",
-    "quote": "Its fruits are dispersed by birds."
+    "title": "PROSEA via Pl@ntUse, Cassytha filiformis",
+    "url": "https://plantuse.plantnet.org/en/Cassytha_filiformis_(PROSEA)",
+    "quote": "It attaches itself by means of its haustoria indiscriminately to various herbs and shrubs, often forming dense mats that can kill the host."
    },
+   "extraSources": [],
    "distanceM": 71,
    "uncertaintyM": null,
    "photo": null,
@@ -20204,16 +20339,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": null,
    "insideForest": true,
-   "role": "Terrestrial sword fern of semi-shade that spreads by wind-borne spores.",
+   "role": "A ground fern abundant in open, disturbed lowlands and occasionally inside forest.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207577246"
+   },
    "tags": [
     "understory"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Nephrolepis biserrata",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1554",
-    "quote": "Native to Singapore (Least Concern (LC))"
+    "title": "ASEAN Centre for Biodiversity, Field Guide to the Plants of the Deer Cave Trail",
+    "url": "https://www.aseanbiodiversity.org/wp-content/uploads/JAIF/ACBFG3_Deer-Cave-Trail_GMNP-Sarawak.pdf#page=80",
+    "quote": "Grows on the ground in abundance in open areas."
    },
+   "extraSources": [],
    "distanceM": 71,
    "uncertaintyM": 14,
    "photo": null,
@@ -20231,17 +20371,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "zylim",
    "insideForest": true,
-   "role": "Understorey palm that thickens after logging and can block timber tree regeneration.",
+   "role": "Its fermenting floral nectar is a primary food source for pen-tailed treeshrews.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206581164"
+   },
    "tags": [
-    "understory",
-    "soil"
+    "food-for-wildlife"
    ],
    "roleSource": {
-    "title": "PROSEA via Pl@ntUse, Eugeissona triste",
-    "url": "https://plantuse.plantnet.org/en/Eugeissona_triste_(PROSEA)",
-    "quote": "prevents regeneration of commercially important timber trees"
+    "title": "Malaysia Biodiversity Information System, Ptilocercus lowii Gray, 1848",
+    "url": "https://www.mybis.gov.my/art/178",
+    "quote": "This mammal will spend an average of two hours every night sipping the naturally fermenting nectar from the flower of the Bertam palm (Eugeissona tristis Griff.) which is its primary food source."
    },
+   "extraSources": [],
    "distanceM": 90,
    "uncertaintyM": 9,
    "photo": {
@@ -20264,22 +20408,26 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": null,
    "insideForest": true,
-   "role": "Creeping groundcover that attracts bees and butterflies and can spread aggressively.",
-   "status": "native",
+   "role": "Its leaves and flowers feed wild dusky langurs in Penang.",
+   "status": "introduced",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206476255"
+   },
    "tags": [
-    "pollinators",
-    "edge"
+    "food-for-wildlife"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Asystasia gangetica",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1703",
-    "quote": "In Australia, this species is considered invasive and a serious threat to native ecosystems."
+    "title": "Journal of Sustainability Science and Management, Activities, Habitat Use and Diet of Wild Dusky Langurs",
+    "url": "https://jssm.umt.edu.my/wp-content/uploads/sites/51/2020/02/6-V14N4.pdf#page=8",
+    "quote": "Table 2: Food plant species and plant parts consumed by a wild group of Trachypithecus obscurus in Penang Island from March 2016 to September 2017\n\nAsystasia gangetica | Acanthaceae | Chinese violet | leaves, flowers"
    },
+   "extraSources": [],
    "distanceM": 93,
    "uncertaintyM": null,
    "photo": null,
-   "grade": "inferred",
-   "reason": "location uncertainty not recorded"
+   "grade": "trap",
+   "reason": "introduced species, so it says nothing about the native forest"
   },
   {
    "gbifId": 3956706431,
@@ -20292,16 +20440,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": null,
    "insideForest": false,
-   "role": "Terrestrial sword fern of semi-shade that spreads by wind-borne spores.",
+   "role": "A ground fern abundant in open, disturbed lowlands and occasionally inside forest.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207577246"
+   },
    "tags": [
     "understory"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Nephrolepis biserrata",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1554",
-    "quote": "Native to Singapore (Least Concern (LC))"
+    "title": "ASEAN Centre for Biodiversity, Field Guide to the Plants of the Deer Cave Trail",
+    "url": "https://www.aseanbiodiversity.org/wp-content/uploads/JAIF/ACBFG3_Deer-Cave-Trail_GMNP-Sarawak.pdf#page=80",
+    "quote": "Grows on the ground in abundance in open areas."
    },
+   "extraSources": [],
    "distanceM": 98,
    "uncertaintyM": 19,
    "photo": null,
@@ -20319,17 +20472,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "mickeylow",
    "insideForest": true,
-   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "role": "An invasive alien shrub capable of colonising even undisturbed tropical rainforest.",
    "status": "invasive",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207304997"
+   },
    "tags": [
-    "invasive",
-    "edge"
+    "invasive"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
-    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+    "title": "Universiti Malaysia Sabah, The invasion of alien species Miconia crenata in Malaysian forests",
+    "url": "https://eprints.ums.edu.my/id/eprint/36768/1/ABSTRACT.pdf",
+    "quote": "Miconia crenata is one of the few IAPS that can colonize undisturbed tropical rainforests."
    },
+   "extraSources": [],
    "distanceM": 99,
    "uncertaintyM": 8,
    "photo": {
@@ -20352,22 +20509,27 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": null,
    "insideForest": true,
-   "role": "Coastal subshrub that tolerates salt spray and attracts butterflies with its nectar.",
-   "status": "unknown",
+   "role": "A subshrub of disturbed forest, riparian, swampy and forest-edge habitats.",
+   "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207284509"
+   },
    "tags": [
     "edge",
-    "pollinators"
+    "wetland"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Urena lobata",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5748",
-    "quote": "This species can tolerate salt spray and moderately saline soils."
+    "title": "Malaysia Biodiversity Information System, Urena lobata L. (Malvaceae-Malvoideae)",
+    "url": "https://www.mybis.gov.my/art/397",
+    "quote": "Locally, U. lobata is found growing in disturbed forests, sunny roadsides, waste, riparian or swampy areas, and at the edges of forests or rice fields. It is a subshrub from 15 cm to 1.5 m tall."
    },
+   "extraSources": [],
    "distanceM": 100,
    "uncertaintyM": 22,
    "photo": null,
-   "grade": "inferred",
-   "reason": "no published source for its role here"
+   "grade": "cited",
+   "reason": "role sourced, no usable photo"
   },
   {
    "gbifId": 2283178202,
@@ -20380,17 +20542,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "lindeming",
    "insideForest": false,
-   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "role": "An invasive alien shrub capable of colonising even undisturbed tropical rainforest.",
    "status": "invasive",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207304997"
+   },
    "tags": [
-    "invasive",
-    "edge"
+    "invasive"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
-    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+    "title": "Universiti Malaysia Sabah, The invasion of alien species Miconia crenata in Malaysian forests",
+    "url": "https://eprints.ums.edu.my/id/eprint/36768/1/ABSTRACT.pdf",
+    "quote": "Miconia crenata is one of the few IAPS that can colonize undisturbed tropical rainforests."
    },
+   "extraSources": [],
    "distanceM": 108,
    "uncertaintyM": 1,
    "photo": {
@@ -20413,17 +20579,15 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Akmal Idham",
    "insideForest": true,
-   "role": "Evergreen tree of coastal and swamp forests, Endangered in Singapore.",
+   "role": null,
    "status": "native",
-   "tags": [
-    "wetland",
-    "rare"
-   ],
-   "roleSource": {
-    "title": "NParks Flora & Fauna Web, Dracaena maingayi",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2861",
-    "quote": "It grows in coastal forests and swamp forests."
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206595791"
    },
+   "tags": [],
+   "roleSource": null,
+   "extraSources": [],
    "distanceM": 109,
    "uncertaintyM": 179,
    "photo": {
@@ -20433,7 +20597,7 @@
     "local": "/photos/4935877867.jpg"
    },
    "grade": "inferred",
-   "reason": "location only good to 179 m"
+   "reason": "no published source for its role here"
   },
   {
    "gbifId": 4945666359,
@@ -20446,16 +20610,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "zylim",
    "insideForest": false,
-   "role": "Coastal palm planted along shores and roads; its leaves host caterpillars.",
+   "role": "A planted coastal palm that thrives on sandy tropical soils.",
    "status": "cultivated",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206581667"
+   },
    "tags": [
     "planted"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Cocos nucifera",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/6/5618",
-    "quote": "Originally Western Pacific, today Pantropical"
+    "title": "Federal Agricultural Marketing Authority, Kelapa Kupas",
+    "url": "https://www.fama.gov.my/documents/20143/0/kelapa%2Bred.pdf/f90f7ae1-d5de-7439-84ed-919489f161d0?version=1.0#page=2",
+    "quote": "Hidup subur di atas tanah jenis berpasir yang terdapat di kebanyakan pesisiran pantai negara-negara beriklim tropika. Terdapat beberapa varieti kelapa yang ditanam seperti Kelapa Tinggi Malaya, Kelapa Rendah Malaya, Kelapa Pandan, Kelapa MATAG dan Kelapa MAWA."
    },
+   "extraSources": [],
    "distanceM": 123,
    "uncertaintyM": 9,
    "photo": {
@@ -20478,17 +20647,19 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "tansh91",
    "insideForest": true,
-   "role": "Slender herb of sandy places and wet grasslands, now rare in Singapore.",
+   "role": "A semi-mycoheterotrophic herb using fungal association to survive on nutrient-poor substrates.",
    "status": "native",
-   "tags": [
-    "rare",
-    "wetland"
-   ],
-   "roleSource": {
-    "title": "NParks Flora & Fauna Web, Burmannia coelestis",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1739",
-    "quote": "It grows in sandy places and wet grasslands up to 300 m altitude."
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206819165"
    },
+   "tags": [],
+   "roleSource": {
+    "title": "Malaysia Biodiversity Information System, Burmannia coelestis D. Don",
+    "url": "https://www.mybis.gov.my/art/78",
+    "quote": "Burmannia coelestis is a semi-mycoheterotrophic because it has small green leaves as well as having an association with fungi. It is probably this association that enables it to live on nutrient poor substrates."
+   },
+   "extraSources": [],
    "distanceM": 133,
    "uncertaintyM": 278,
    "photo": {
@@ -20511,18 +20682,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "zylim",
    "insideForest": true,
-   "role": "Large strangling fig; fig wasps pollinate it and birds and mammals eat the figs.",
+   "role": "Its figs form part of the Blue-crowned Hanging Parrot's diet.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207312074"
+   },
    "tags": [
-    "canopy",
-    "food-for-wildlife",
-    "rare"
+    "food-for-wildlife"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Ficus kerkhovenii",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/4/1/4185",
-    "quote": "The ripe syconia (figs) are eaten by frugivorous birds and mammals."
+    "title": "Malaysian Bird Report, Diet and Foraging Behaviour of the Blue-crowned Hanging Parrot",
+    "url": "https://malaysianbird.report/wp-content/uploads/Malaysian-Bird-Report-March-2024-Final-07April2024-2.pdf#page=27",
+    "quote": "Wells (1999) notes their diet includes the mesocarp of oil-palm fruits and a number of figs including Ficus caulocarpa, F. virens, F. delosyce, F. pisocarpa, F. kerkhovenii, F. crassiramea and F. stupenda."
    },
+   "extraSources": [],
    "distanceM": 145,
    "uncertaintyM": 8,
    "photo": {
@@ -20545,17 +20719,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Hazim",
    "insideForest": true,
-   "role": "Shrub of wet wasteland and flood plains; ants guard it and feed on its nectaries.",
-   "status": "introduced",
+   "role": "A planted ornamental tree in FRIM's Kepong breeding plot.",
+   "status": "cultivated",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207096594"
+   },
    "tags": [
-    "edge",
-    "pollinators"
+    "planted"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Senna alata",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2450",
-    "quote": "Often occurs on wet soil in wastelands and flood plains."
+    "title": "FRIM Proceedings No. 23, Establishment of Senna alata Breeding Stocks Plot for Future Breeding Programme",
+    "url": "https://info.frim.gov.my/infocenter_applications/web/pdf/PEM.PDF#page=187",
+    "quote": "Senna alata (L.) Roxb. or locally known as gelenggang is an important medicinal and ornamental flowering tree from the family of Fabaceae. Due to this, therefore, under the 11th Malaysian Plan project, plant breeders from Plant Improvement Programme, Forest Research Institute Malaysia (FRIM) have taken an initiative to collect and plant this species in a breeding stocks plot located in FRIM, Kepong."
    },
+   "extraSources": [],
    "distanceM": 176,
    "uncertaintyM": 768,
    "photo": {
@@ -20565,7 +20743,7 @@
     "local": "/photos/3032091703.jpg"
    },
    "grade": "trap",
-   "reason": "introduced species, so it says nothing about the native forest"
+   "reason": "cultivated species, so it says nothing about the native forest"
   },
   {
    "gbifId": 3416026553,
@@ -20578,18 +20756,31 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Akmal Idham",
    "insideForest": true,
-   "role": "Shade-loving herb of primary lowland forest, endemic to Peninsular Malaysia and not common.",
+   "role": "A scarce plant scattered through deep shade in primary lowland forest.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207148842"
+   },
    "tags": [
     "understory",
-    "rare",
-    "indicator"
+    "rare"
    ],
    "roleSource": {
-    "title": "PhytoKeys (PMC), Codonoboea (Gesneriaceae) in Terengganu, Peninsular Malaysia, including three new species",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6733809",
+    "title": "PhytoKeys, Codonoboea in Terengganu, Peninsular Malaysia, including three new species",
+    "url": "https://phytokeys.pensoft.net/issue/1847/pdf/817015#page=23",
     "quote": "Not common, with a scattered distribution in deep shade in primary lowland forest to 200 m altitude."
    },
+   "extraSources": [
+    {
+     "tags": [
+      "rare"
+     ],
+     "title": "PhytoKeys (PMC), Codonoboea of Peninsular Malaysia",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6733809/",
+     "quote": "Distribution. Endemic in Peninsular Malaysia – Johor (Ulu Endau), Kelantan (Kampung La), Melaka, Pahang (Fraser’s Hill, Semangkok Pass, Tahan Valleys), Selangor (Klang Gates, Batu Tiga, Kanching FR) and Terengganu (Hulu Terengganu District)."
+    }
+   ],
    "distanceM": 259,
    "uncertaintyM": 16,
    "photo": {
@@ -20612,17 +20803,35 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "tansh91",
    "insideForest": true,
-   "role": "Rare primary-forest tree with insect-pollinated flowers, Critically Endangered in Singapore.",
+   "role": null,
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207254278"
+   },
    "tags": [
     "canopy",
     "rare"
    ],
-   "roleSource": {
-    "title": "NParks Flora & Fauna Web, Magnolia villosa",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/7/4/7467",
-    "quote": "insect-pollinated"
-   },
+   "roleSource": null,
+   "extraSources": [
+    {
+     "tags": [
+      "canopy"
+     ],
+     "title": "researchgate.net",
+     "url": "https://www.researchgate.net/publication/371490849_Chemical_Composition_and_Anticholinesterase_Inhibitory_Activity_of_Essential_Oils_from_Magnolia_villosa_Miq_HKeng_and_Magnolia_maingayi_King_Leaves",
+     "quote": "Magnolia villosa is a small or medium–sized tree that can grow up to 30 m tall with a diameter of the bole of 30 cm."
+    },
+    {
+     "tags": [
+      "rare"
+     ],
+     "title": "Malaysia Plant Red List, Peninsular Malaysia (copy on Scribd)",
+     "url": "https://www.scribd.com/document/522986861/Part-I-full",
+     "quote": "Magnolia villosa Magnoliaceae NT B2b(iii) N"
+    }
+   ],
    "distanceM": 293,
    "uncertaintyM": 560,
    "photo": {
@@ -20632,7 +20841,7 @@
     "local": "/photos/6352851863.jpg"
    },
    "grade": "inferred",
-   "reason": "location only good to 560 m"
+   "reason": "no published source for its role here"
   },
   {
    "gbifId": 3956351795,
@@ -20645,23 +20854,26 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": null,
    "insideForest": false,
-   "role": "Planted wattle from Australasia that attracts birds; bees pollinate it and animals spread its seeds.",
-   "status": "introduced",
+   "role": "An invasive tree that can disturb heath forest and exclude native vegetation.",
+   "status": "invasive",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207075082"
+   },
    "tags": [
-    "planted",
-    "food-for-wildlife",
-    "pollinators"
+    "invasive"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Acacia mangium",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2695",
-    "quote": "Bird-Attracting Plant"
+    "title": "Department of Agriculture Malaysia, Malaysia Factsheet on Invasive Alien Species 2025",
+    "url": "https://www.doa.gov.my/doa/resources/aktiviti_sumber/sumber_awam/penerbitan/buku/malaysia_factsheet_invasive_alien_species_agricultural_forestry_sector_2025.pdf#page=35",
+    "quote": "It could invade and disturb the heath forest, causing significant decline and potential exclusion of native vegetation."
    },
+   "extraSources": [],
    "distanceM": 325,
    "uncertaintyM": null,
    "photo": null,
    "grade": "trap",
-   "reason": "introduced species, so it says nothing about the native forest"
+   "reason": "invasive species, so it says nothing about the native forest"
   },
   {
    "gbifId": 4126925795,
@@ -20674,18 +20886,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Akmal Idham",
    "insideForest": false,
-   "role": "Estuary shrub whose leaves feed caterpillars and whose fruits are dispersed by birds.",
+   "role": "Common in estuarine, sandy and muddy coastal vegetation.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207603400"
+   },
    "tags": [
-    "food-for-wildlife",
-    "pollinators",
-    "edge"
+    "wetland"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Ardisia elliptica",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2727",
-    "quote": "The fruits are dispersed by birds."
+    "title": "Wetlands International Malaysia, Guidebook for Malaysia",
+    "url": "https://malaysia.wetlands.org/download/501/?tmstv=1778479436#page=47",
+    "quote": "Commonly found at estuarine, sandy and muddy coasts."
    },
+   "extraSources": [],
    "distanceM": 331,
    "uncertaintyM": null,
    "photo": {
@@ -20708,17 +20923,23 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "jidan",
    "insideForest": false,
-   "role": "Rainforest tree whose fruits are eaten and dispersed by small mammals, bats and birds.",
+   "role": "A canopy tree dispersed by fruit bats, birds and sometimes water along riverbanks.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207801466"
+   },
    "tags": [
     "canopy",
-    "food-for-wildlife"
+    "food-for-wildlife",
+    "water"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Pometia pinnata",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3084",
-    "quote": "Its fruits and seeds are probably eaten and dispersed by small mammals, bats and birds."
+    "title": "Forest Research Institute Malaysia, Tree Flora of Sabah and Sarawak: Sapindaceae",
+    "url": "https://myflora.frim.gov.my/PDF/TFSS/Sapindaceae.pdf#page=101",
+    "quote": "Lower storey and canopy trees of tropical rain forest, primary as well as secondary, at low to medium altitudes. Dispersal probably mainly by fruit-bats and by birds (Lane-Poole, For. Res., 1925, 109; Sody, Indon. J. Nat. Sc. 111 (1955) 195), possibly also to some extent by water as at least some forms of P. pinnata are common along river banks and as the fruits are buoyant for a few days (Guppy, Observ. Natur. Pacific 2 (1906) 532)."
    },
+   "extraSources": [],
    "distanceM": 350,
    "uncertaintyM": null,
    "photo": {
@@ -20741,17 +20962,22 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Akmal Idham",
    "insideForest": true,
-   "role": "Woody climber of forest edges and open areas; animals pollinate its flowers.",
+   "role": "A woody liana occupying Peninsular Malaysian forest margins at moderate to high elevations.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207091610"
+   },
    "tags": [
     "climber",
     "edge"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Phanera semibifida var. semibifida",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1326",
-    "quote": "along open areas in forests, and forest edges up to 2000 m altitude"
+    "title": "PROSEA via Pl@ntUse, Bauhinia semibifida",
+    "url": "https://plantuse.plantnet.org/en/Bauhinia_semibifida_(PROSEA)",
+    "quote": "It is found in forest margins at 200-2000 m altitude."
    },
+   "extraSources": [],
    "distanceM": 378,
    "uncertaintyM": 6,
    "photo": {
@@ -20774,17 +21000,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Masatoshi Sone",
    "insideForest": true,
-   "role": "Understorey palm that thickens after logging and can block timber tree regeneration.",
+   "role": "Its fermenting floral nectar is a primary food source for pen-tailed treeshrews.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206581164"
+   },
    "tags": [
-    "understory",
-    "soil"
+    "food-for-wildlife"
    ],
    "roleSource": {
-    "title": "PROSEA via Pl@ntUse, Eugeissona triste",
-    "url": "https://plantuse.plantnet.org/en/Eugeissona_triste_(PROSEA)",
-    "quote": "prevents regeneration of commercially important timber trees"
+    "title": "Malaysia Biodiversity Information System, Ptilocercus lowii Gray, 1848",
+    "url": "https://www.mybis.gov.my/art/178",
+    "quote": "This mammal will spend an average of two hours every night sipping the naturally fermenting nectar from the flower of the Bertam palm (Eugeissona tristis Griff.) which is its primary food source."
    },
+   "extraSources": [],
    "distanceM": 397,
    "uncertaintyM": null,
    "photo": {
@@ -20807,17 +21037,30 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Akmal Idham",
    "insideForest": true,
-   "role": "Large forest tree with insect-pollinated flowers and fruits probably eaten by birds and frugivores.",
+   "role": "A medium-sized tree of mixed dipterocarp forest below 300 metres.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206831412"
+   },
    "tags": [
-    "canopy",
-    "food-for-wildlife"
+    "canopy"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Calophyllum pulcherrimum",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2775",
-    "quote": "probably eaten by birds and other forest frugivores"
+    "title": "PROSEA via Pl@ntUse, Calophyllum pulcherrimum",
+    "url": "https://plantuse.plantnet.org/en/Calophyllum_pulcherrimum_%28PROSEA%29",
+    "quote": "C. pulcherrimum usually grows in mixed dipterocarp forest up to 300 m altitude."
    },
+   "extraSources": [
+    {
+     "tags": [
+      "canopy"
+     ],
+     "title": "plantuse.plantnet.org",
+     "url": "https://plantuse.plantnet.org/en/Calophyllum_pulcherrimum_%28PROSEA%29",
+     "quote": "A medium-sized tree up to 30 m tall with bole up to 45 cm in diameter, usually without buttresses but rarely buttresses present;"
+    }
+   ],
    "distanceM": 408,
    "uncertaintyM": null,
    "photo": {
@@ -20840,18 +21083,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "mickeylow",
    "insideForest": false,
-   "role": "Planted wattle from Australasia that attracts birds; bees pollinate it and animals spread its seeds.",
-   "status": "introduced",
+   "role": "An invasive tree that can disturb heath forest and exclude native vegetation.",
+   "status": "invasive",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207075082"
+   },
    "tags": [
-    "planted",
-    "food-for-wildlife",
-    "pollinators"
+    "invasive"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Acacia mangium",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2695",
-    "quote": "Bird-Attracting Plant"
+    "title": "Department of Agriculture Malaysia, Malaysia Factsheet on Invasive Alien Species 2025",
+    "url": "https://www.doa.gov.my/doa/resources/aktiviti_sumber/sumber_awam/penerbitan/buku/malaysia_factsheet_invasive_alien_species_agricultural_forestry_sector_2025.pdf#page=35",
+    "quote": "It could invade and disturb the heath forest, causing significant decline and potential exclusion of native vegetation."
    },
+   "extraSources": [],
    "distanceM": 422,
    "uncertaintyM": 1414,
    "photo": {
@@ -20861,7 +21107,7 @@
     "local": "/photos/3112338893.jpg"
    },
    "grade": "trap",
-   "reason": "introduced species, so it says nothing about the native forest"
+   "reason": "invasive species, so it says nothing about the native forest"
   },
   {
    "gbifId": 5936181163,
@@ -20874,17 +21120,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Matt Saunders",
    "insideForest": true,
-   "role": "Lowland forest tree with insect-pollinated flowers; birds and mammals eat its fruit.",
+   "role": "Its abundant acidic fruits provide food for forest birds in shaded rainforest.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207479058"
+   },
    "tags": [
-    "understory",
     "food-for-wildlife"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Baccaurea parviflora",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2740",
-    "quote": "The fruits are eaten by birds and mammals."
+    "title": "Pulai Trail Urban Forest, Baccaurea parviflora",
+    "url": "https://pulaitrail.info/ms/baccaurea-parviflorabm/",
+    "quote": "Isi buahnya yang berisi menawarkan rasa masam yang tajam dan lazat, menjadikannya sumber makanan kegemaran burung hutan."
    },
+   "extraSources": [],
    "distanceM": 425,
    "uncertaintyM": null,
    "photo": {
@@ -20907,16 +21157,22 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Chloe K.",
    "insideForest": false,
-   "role": "Climbing pitcher plant whose modified leaves trap small crawling insects such as ants.",
+   "role": "A common carnivorous plant of forest margins, riversides and freshwater swamps.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207319145"
+   },
    "tags": [
-    "climber"
+    "edge",
+    "wetland"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Nepenthes gracilis",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1458",
-    "quote": "The pitchers are modified leaves which trap small, crawling insects"
+    "title": "Malaysia Biodiversity Information System, Nepenthes gracilis Korthals",
+    "url": "https://www.mybis.gov.my/art/230",
+    "quote": "In Peninsular Malaysia, it is the most widespread and common species from the lowlands to 800 m altitude, growing in open places, on poor, acidic waterlogged soil, ranging from the coasts, riversides, forest margins to freshwater swamps."
    },
+   "extraSources": [],
    "distanceM": 449,
    "uncertaintyM": 4,
    "photo": {
@@ -20939,17 +21195,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "黑乎乎君",
    "insideForest": false,
-   "role": "Understorey palm that thickens after logging and can block timber tree regeneration.",
+   "role": "Its fermenting floral nectar is a primary food source for pen-tailed treeshrews.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206581164"
+   },
    "tags": [
-    "understory",
-    "soil"
+    "food-for-wildlife"
    ],
    "roleSource": {
-    "title": "PROSEA via Pl@ntUse, Eugeissona triste",
-    "url": "https://plantuse.plantnet.org/en/Eugeissona_triste_(PROSEA)",
-    "quote": "prevents regeneration of commercially important timber trees"
+    "title": "Malaysia Biodiversity Information System, Ptilocercus lowii Gray, 1848",
+    "url": "https://www.mybis.gov.my/art/178",
+    "quote": "This mammal will spend an average of two hours every night sipping the naturally fermenting nectar from the flower of the Bertam palm (Eugeissona tristis Griff.) which is its primary food source."
    },
+   "extraSources": [],
    "distanceM": 471,
    "uncertaintyM": null,
    "photo": {
@@ -20972,19 +21232,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": null,
    "insideForest": false,
-   "role": "Pioneer shrub of open ground whose fruit is eaten by birds, squirrels and monkeys.",
+   "role": "A medium-sized shrub contributing to the low vegetation layer.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207306167"
+   },
    "tags": [
-    "pioneer",
-    "edge",
-    "food-for-wildlife",
-    "pollinators"
+    "understory"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Melastoma malabathricum",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221",
-    "quote": "It is a pioneer species frequently found in wastelands and secondary forests."
+    "title": "Forest Research Institute Malaysia Herba Xpress, Senduduk Putih",
+    "url": "https://herbaxpress.frim.gov.my/kenaliHerbaDetail_bi.cfm?namaHerba=SENDUDUK+PUTIH",
+    "quote": "Melastoma malabathricum is a medium-sized shrub that grows up to 6m high (Zakaria 1994)."
    },
+   "extraSources": [],
    "distanceM": 495,
    "uncertaintyM": 18,
    "photo": null,
@@ -21002,17 +21264,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Masatoshi Sone",
    "insideForest": true,
-   "role": "Understorey palm that thickens after logging and can block timber tree regeneration.",
+   "role": "Its fermenting floral nectar is a primary food source for pen-tailed treeshrews.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206581164"
+   },
    "tags": [
-    "understory",
-    "soil"
+    "food-for-wildlife"
    ],
    "roleSource": {
-    "title": "PROSEA via Pl@ntUse, Eugeissona triste",
-    "url": "https://plantuse.plantnet.org/en/Eugeissona_triste_(PROSEA)",
-    "quote": "prevents regeneration of commercially important timber trees"
+    "title": "Malaysia Biodiversity Information System, Ptilocercus lowii Gray, 1848",
+    "url": "https://www.mybis.gov.my/art/178",
+    "quote": "This mammal will spend an average of two hours every night sipping the naturally fermenting nectar from the flower of the Bertam palm (Eugeissona tristis Griff.) which is its primary food source."
    },
+   "extraSources": [],
    "distanceM": 516,
    "uncertaintyM": null,
    "photo": {
@@ -21035,16 +21301,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": null,
    "insideForest": false,
-   "role": "Terrestrial sword fern of semi-shade that spreads by wind-borne spores.",
+   "role": "A ground fern abundant in open, disturbed lowlands and occasionally inside forest.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207577246"
+   },
    "tags": [
     "understory"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Nephrolepis biserrata",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1554",
-    "quote": "Native to Singapore (Least Concern (LC))"
+    "title": "ASEAN Centre for Biodiversity, Field Guide to the Plants of the Deer Cave Trail",
+    "url": "https://www.aseanbiodiversity.org/wp-content/uploads/JAIF/ACBFG3_Deer-Cave-Trail_GMNP-Sarawak.pdf#page=80",
+    "quote": "Grows on the ground in abundance in open areas."
    },
+   "extraSources": [],
    "distanceM": 520,
    "uncertaintyM": null,
    "photo": null,
@@ -21062,16 +21333,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": null,
    "insideForest": false,
-   "role": "Terrestrial sword fern of semi-shade that spreads by wind-borne spores.",
+   "role": "A ground fern abundant in open, disturbed lowlands and occasionally inside forest.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207577246"
+   },
    "tags": [
     "understory"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Nephrolepis biserrata",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1554",
-    "quote": "Native to Singapore (Least Concern (LC))"
+    "title": "ASEAN Centre for Biodiversity, Field Guide to the Plants of the Deer Cave Trail",
+    "url": "https://www.aseanbiodiversity.org/wp-content/uploads/JAIF/ACBFG3_Deer-Cave-Trail_GMNP-Sarawak.pdf#page=80",
+    "quote": "Grows on the ground in abundance in open areas."
    },
+   "extraSources": [],
    "distanceM": 520,
    "uncertaintyM": null,
    "photo": null,
@@ -21089,16 +21365,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": null,
    "insideForest": false,
-   "role": "Terrestrial sword fern of semi-shade that spreads by wind-borne spores.",
+   "role": "A ground fern abundant in open, disturbed lowlands and occasionally inside forest.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207577246"
+   },
    "tags": [
     "understory"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Nephrolepis biserrata",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1554",
-    "quote": "Native to Singapore (Least Concern (LC))"
+    "title": "ASEAN Centre for Biodiversity, Field Guide to the Plants of the Deer Cave Trail",
+    "url": "https://www.aseanbiodiversity.org/wp-content/uploads/JAIF/ACBFG3_Deer-Cave-Trail_GMNP-Sarawak.pdf#page=80",
+    "quote": "Grows on the ground in abundance in open areas."
    },
+   "extraSources": [],
    "distanceM": 520,
    "uncertaintyM": null,
    "photo": null,
@@ -21116,17 +21397,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "tansh91",
    "insideForest": false,
-   "role": "Parasitic twining climber that draws water and nutrients from hosts; birds spread its fruit.",
+   "role": "A parasitic twining plant that forms dense mats and can kill host shrubs.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207199550"
+   },
    "tags": [
-    "climber",
-    "edge"
+    "climber"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Cassytha filiformis",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1363",
-    "quote": "Its fruits are dispersed by birds."
+    "title": "PROSEA via Pl@ntUse, Cassytha filiformis",
+    "url": "https://plantuse.plantnet.org/en/Cassytha_filiformis_(PROSEA)",
+    "quote": "It attaches itself by means of its haustoria indiscriminately to various herbs and shrubs, often forming dense mats that can kill the host."
    },
+   "extraSources": [],
    "distanceM": 696,
    "uncertaintyM": 814,
    "photo": {
@@ -21149,17 +21434,32 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "tansh91",
    "insideForest": false,
-   "role": "Fast-growing pioneer tree that colonises gaps and cleared forest ground.",
+   "role": "A fast-growing pioneer of Malaysian roadsides and disturbed lowland forest gaps.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207037877"
+   },
    "tags": [
     "pioneer",
-    "edge"
+    "edge",
+    "canopy"
    ],
    "roleSource": {
-    "title": "Wikipedia, Macaranga gigantea",
-    "url": "https://en.wikipedia.org/wiki/Macaranga_gigantea",
-    "quote": "pioneer tree species in the spurge family Euphorbiaceae"
+    "title": "Universiti Malaysia Sarawak, The Establishment of Surface Sterilisation for Macaranga gigantea",
+    "url": "https://ir.unimas.my/id/eprint/36424/1/KU%20NUR%20AZWA%20%2824%20pgs%29.pdf#page=15",
+    "quote": "Macaranga gigantea is a fast-growing pioneer species that is easily recognized along the roadside of Malaysia. Naturally, this giant Mahang would grow in lowland tropical forest, particularly in gaps that are affected by the timber harvesting, forest fires, and shifting cultivation (Lawrence, 2005)."
    },
+   "extraSources": [
+    {
+     "tags": [
+      "canopy"
+     ],
+     "title": "pubs.h.kyoto-u.ac.jp",
+     "url": "https://pubs.h.kyoto-u.ac.jp/plants/plants/macaranga-gigantea-rchb-f-zoll-mull-arg/",
+     "quote": "Observation: Tree to 30 m tall, common in secondary forest, and at riversides and edges of primary forest."
+    }
+   ],
    "distanceM": 696,
    "uncertaintyM": 814,
    "photo": {
@@ -21182,17 +21482,19 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "tansh91",
    "insideForest": false,
-   "role": "Slender herb of sandy places and wet grasslands, now rare in Singapore.",
+   "role": "A semi-mycoheterotrophic herb using fungal association to survive on nutrient-poor substrates.",
    "status": "native",
-   "tags": [
-    "rare",
-    "wetland"
-   ],
-   "roleSource": {
-    "title": "NParks Flora & Fauna Web, Burmannia coelestis",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/7/1739",
-    "quote": "It grows in sandy places and wet grasslands up to 300 m altitude."
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206819165"
    },
+   "tags": [],
+   "roleSource": {
+    "title": "Malaysia Biodiversity Information System, Burmannia coelestis D. Don",
+    "url": "https://www.mybis.gov.my/art/78",
+    "quote": "Burmannia coelestis is a semi-mycoheterotrophic because it has small green leaves as well as having an association with fungi. It is probably this association that enables it to live on nutrient poor substrates."
+   },
+   "extraSources": [],
    "distanceM": 696,
    "uncertaintyM": 814,
    "photo": {
@@ -21215,22 +21517,24 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": null,
    "insideForest": false,
-   "role": "Hedge shrub planted for fragrant flowers; listed as a bird-attracting plant.",
-   "status": "cultivated",
-   "tags": [
-    "planted",
-    "food-for-wildlife"
-   ],
-   "roleSource": {
-    "title": "NParks Flora & Fauna Web, Murraya paniculata",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2239",
-    "quote": "Bird-Attracting Plant"
+   "role": "A small forest tree of tropical rainforest, lowland and hill forest, including limestone.",
+   "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207781652"
    },
+   "tags": [],
+   "roleSource": {
+    "title": "Malaysia Biodiversity Information System, Murraya paniculata (L.) Jack (Rutaceae)",
+    "url": "https://www.mybis.gov.my/art/214",
+    "quote": "It can be found in tropical rain forest, lowland and hill forest up to 600 m above sea level. It can also grow on rocky soil or limestone."
+   },
+   "extraSources": [],
    "distanceM": 700,
    "uncertaintyM": null,
    "photo": null,
-   "grade": "trap",
-   "reason": "cultivated species, so it says nothing about the native forest"
+   "grade": "inferred",
+   "reason": "location uncertainty not recorded"
   },
   {
    "gbifId": 3384195854,
@@ -21243,17 +21547,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "hudzrul",
    "insideForest": false,
-   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "role": "An invasive alien shrub capable of colonising even undisturbed tropical rainforest.",
    "status": "invasive",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207304997"
+   },
    "tags": [
-    "invasive",
-    "edge"
+    "invasive"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
-    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+    "title": "Universiti Malaysia Sabah, The invasion of alien species Miconia crenata in Malaysian forests",
+    "url": "https://eprints.ums.edu.my/id/eprint/36768/1/ABSTRACT.pdf",
+    "quote": "Miconia crenata is one of the few IAPS that can colonize undisturbed tropical rainforests."
    },
+   "extraSources": [],
    "distanceM": 712,
    "uncertaintyM": 800,
    "photo": {
@@ -21276,17 +21584,22 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "hajarxami",
    "insideForest": true,
-   "role": "Sprawling fern of secondary forest, used as groundcover and for slope stabilisation.",
+   "role": "Pioneer fern that dominates bare road-cut slopes in Malaysia, where plant cover improved slope stability.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207154780"
+   },
    "tags": [
-    "soil",
-    "edge"
+    "pioneer",
+    "soil"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Dicranopteris linearis var. linearis",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1547",
-    "quote": "Large fern, sprawling up to 3 metres, has characteristic forking stems growing along the ground."
+    "title": "University of Malaya, Dynamics of plant ecology and soil conservation: implications for cut-slope protection",
+    "url": "https://eprints.um.edu.my/28299/",
+    "quote": "Dicranopteris linearis, a fern species was the most dominant species in all treatments for it is a pioneer species that thrives in harsh environment."
    },
+   "extraSources": [],
    "distanceM": 716,
    "uncertaintyM": 31428,
    "photo": {
@@ -21309,17 +21622,22 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "hajarxami",
    "insideForest": true,
-   "role": "Sprawling fern of secondary forest, used as groundcover and for slope stabilisation.",
+   "role": "Pioneer fern that dominates bare road-cut slopes in Malaysia, where plant cover improved slope stability.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207154780"
+   },
    "tags": [
-    "soil",
-    "edge"
+    "pioneer",
+    "soil"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Dicranopteris linearis var. linearis",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1547",
-    "quote": "Large fern, sprawling up to 3 metres, has characteristic forking stems growing along the ground."
+    "title": "University of Malaya, Dynamics of plant ecology and soil conservation: implications for cut-slope protection",
+    "url": "https://eprints.um.edu.my/28299/",
+    "quote": "Dicranopteris linearis, a fern species was the most dominant species in all treatments for it is a pioneer species that thrives in harsh environment."
    },
+   "extraSources": [],
    "distanceM": 730,
    "uncertaintyM": 5,
    "photo": {
@@ -21342,17 +21660,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "hajarxami",
    "insideForest": true,
-   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "role": "An invasive alien shrub capable of colonising even undisturbed tropical rainforest.",
    "status": "invasive",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207304997"
+   },
    "tags": [
-    "invasive",
-    "edge"
+    "invasive"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
-    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+    "title": "Universiti Malaysia Sabah, The invasion of alien species Miconia crenata in Malaysian forests",
+    "url": "https://eprints.ums.edu.my/id/eprint/36768/1/ABSTRACT.pdf",
+    "quote": "Miconia crenata is one of the few IAPS that can colonize undisturbed tropical rainforests."
    },
+   "extraSources": [],
    "distanceM": 732,
    "uncertaintyM": 5,
    "photo": {
@@ -21375,17 +21697,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "黑乎乎君",
    "insideForest": false,
-   "role": "Epiphytic climber on limestone and forest trees; birds probably eat its fruit.",
+   "role": "A forest climber recorded in Royal Belum State Park.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206541342"
+   },
    "tags": [
-    "climber",
-    "food-for-wildlife"
+    "climber"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Epipremnum giganteum",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5887",
-    "quote": "Its fruits are probably eaten by birds."
+    "title": "Malaysian Journal of Science, Review of the Plant Diversity of Royal Belum State Park and Temengor Forest Reserve",
+    "url": "https://adab.um.edu.my/index.php/MJS/issue/download/2704/959#page=93",
+    "quote": "Araceae | Epipremnum giganteum | Akar Resdung | NE | Climber | Royal Belum State Park | Ghazalli et al. (2015)"
    },
+   "extraSources": [],
    "distanceM": 753,
    "uncertaintyM": null,
    "photo": {
@@ -21408,17 +21734,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "hajarxami",
    "insideForest": true,
-   "role": "Invasive shrub from tropical America that displaces native plants and forms monocultures.",
+   "role": "An invasive alien shrub capable of colonising even undisturbed tropical rainforest.",
    "status": "invasive",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207304997"
+   },
    "tags": [
-    "invasive",
-    "edge"
+    "invasive"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Miconia crenata (Koster's Curse)",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1832",
-    "quote": "Outside of its native range, it is an invasive species that displaces native species and forms monocultures."
+    "title": "Universiti Malaysia Sabah, The invasion of alien species Miconia crenata in Malaysian forests",
+    "url": "https://eprints.ums.edu.my/id/eprint/36768/1/ABSTRACT.pdf",
+    "quote": "Miconia crenata is one of the few IAPS that can colonize undisturbed tropical rainforests."
    },
+   "extraSources": [],
    "distanceM": 790,
    "uncertaintyM": 5,
    "photo": {
@@ -21441,19 +21771,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "aliciatww",
    "insideForest": true,
-   "role": "Pioneer shrub of open ground whose fruit is eaten by birds, squirrels and monkeys.",
+   "role": "A medium-sized shrub contributing to the low vegetation layer.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207306167"
+   },
    "tags": [
-    "pioneer",
-    "edge",
-    "food-for-wildlife",
-    "pollinators"
+    "understory"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Melastoma malabathricum",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221",
-    "quote": "It is a pioneer species frequently found in wastelands and secondary forests."
+    "title": "Forest Research Institute Malaysia Herba Xpress, Senduduk Putih",
+    "url": "https://herbaxpress.frim.gov.my/kenaliHerbaDetail_bi.cfm?namaHerba=SENDUDUK+PUTIH",
+    "quote": "Melastoma malabathricum is a medium-sized shrub that grows up to 6m high (Zakaria 1994)."
    },
+   "extraSources": [],
    "distanceM": 810,
    "uncertaintyM": 3,
    "photo": {
@@ -21476,14 +21808,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Christopher Caine",
    "insideForest": false,
-   "role": null,
-   "status": "unknown",
-   "tags": [],
-   "roleSource": {
-    "title": "NParks Flora & Fauna Web, Strobilanthes reptans",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/0/2088",
-    "quote": null
+   "role": "A low creeper inhabiting shady ground.",
+   "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206478415"
    },
+   "tags": [
+    "understory"
+   ],
+   "roleSource": {
+    "title": "Urban Biodiversity Initiative, Red flame",
+    "url": "https://ubi-my.com/tag/hemigraphis-reptans/",
+    "quote": "A small creeper that grows close to the ground, usually in shady areas."
+   },
+   "extraSources": [],
    "distanceM": 855,
    "uncertaintyM": null,
    "photo": {
@@ -21493,7 +21832,7 @@
     "local": "/photos/6519800330.jpg"
    },
    "grade": "inferred",
-   "reason": "no published source for its role here"
+   "reason": "location uncertainty not recorded"
   },
   {
    "gbifId": 6518726596,
@@ -21506,16 +21845,22 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Chloe K.",
    "insideForest": false,
-   "role": "Climbing pitcher plant whose modified leaves trap small crawling insects such as ants.",
+   "role": "A common carnivorous plant of forest margins, riversides and freshwater swamps.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207319145"
+   },
    "tags": [
-    "climber"
+    "edge",
+    "wetland"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Nepenthes gracilis",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1458",
-    "quote": "The pitchers are modified leaves which trap small, crawling insects"
+    "title": "Malaysia Biodiversity Information System, Nepenthes gracilis Korthals",
+    "url": "https://www.mybis.gov.my/art/230",
+    "quote": "In Peninsular Malaysia, it is the most widespread and common species from the lowlands to 800 m altitude, growing in open places, on poor, acidic waterlogged soil, ranging from the coasts, riversides, forest margins to freshwater swamps."
    },
+   "extraSources": [],
    "distanceM": 860,
    "uncertaintyM": 9,
    "photo": {
@@ -21538,18 +21883,23 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "arislooi",
    "insideForest": false,
-   "role": "Planted wattle from Australasia whose nitrogen-fixing bacteria help restore poor wasteland soils.",
-   "status": "introduced",
+   "role": "A planted pioneer that enriches soil and prepares conditions for later vegetation.",
+   "status": "cultivated",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207079887"
+   },
    "tags": [
+    "pioneer",
     "planted",
-    "soil",
-    "food-for-wildlife"
+    "soil"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Acacia auriculiformis",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2693",
-    "quote": "Grown on wastelands as it contains nitrogen-fixing bacteria which can rejuvenate soils poor in nutrients."
+    "title": "Universiti Malaysia Pahang Al-Sultan Abdullah, Planting a Right Tree at a Right Place Approach",
+    "url": "https://mygreen.umpsa.edu.my/index.php/planting-a-right-tree-at-a-right-place-approach",
+    "quote": "Having that in mind, we started our trees planting programme by introducing two pioneer tree species from Leguminosae (Fabaceae) family that is widely available, Acacia mangium and Acacia auriculiformis. The trees grow fast, provide shade, enrich soil nutrients, reduce water evaporation from the soil and provide humus through litter, thus making the environment condition ideal for the next stage of the trees planting programme."
    },
+   "extraSources": [],
    "distanceM": 905,
    "uncertaintyM": 4,
    "photo": {
@@ -21559,7 +21909,7 @@
     "local": "/photos/6479204670.jpg"
    },
    "grade": "trap",
-   "reason": "introduced species, so it says nothing about the native forest"
+   "reason": "cultivated species, so it says nothing about the native forest"
   },
   {
    "gbifId": 6452367580,
@@ -21572,16 +21922,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Jia-En Ho",
    "insideForest": true,
-   "role": "Carnivorous pitcher plant of open, exposed ground that traps insects in its pitchers.",
+   "role": "A common pitcher plant of lowland swamps in Peninsular Malaysia.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/207319342"
+   },
    "tags": [
-    "edge"
+    "wetland"
    ],
    "roleSource": {
-    "title": "Plant Signaling & Behavior (PMC), Interspecific variation in prey capture behavior by co-occurring Nepenthes pitcher plants",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4091343",
-    "quote": "N. gracilis and N. mirabilis are abundant in open, exposed areas."
+    "title": "Journal of Sustainable Natural Resources, Nepenthes of Peninsular Malaysia",
+    "url": "https://publisher.uthm.edu.my/ojs/index.php/jsunr/article/download/13879/5856/103975#page=15",
+    "quote": "Nepenthes mirabilis is a common swamp pitcher plant and has a very extensive distribution that covers most of the Southeast Asian countries and adjacent regions (Table 1)."
    },
+   "extraSources": [],
    "distanceM": 962,
    "uncertaintyM": 9,
    "photo": {
@@ -21604,17 +21959,21 @@
    "basisOfRecord": "HUMAN_OBSERVATION",
    "recordedBy": "Akmal Idham",
    "insideForest": true,
-   "role": "Sun-loving fern of creek banks, seepage areas, swamps and open forest margins.",
+   "role": "A colonial pioneer fern of sunny, wet roadbanks in rainforest landscapes.",
    "status": "native",
+   "statusSource": {
+    "title": "Kew World Checklist of Vascular Plants, distribution in Malaya",
+    "url": "https://www.gbif.org/species/206621787"
+   },
    "tags": [
-    "edge",
-    "water"
+    "pioneer"
    ],
    "roleSource": {
-    "title": "NParks Flora & Fauna Web, Blechnopsis orientalis",
-    "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/5/5542",
-    "quote": "a range of habitats"
+    "title": "Australian Tropical Herbarium, Blechnopsis orientalis",
+    "url": "https://apps.lucidcentral.org/ferns/pdf/entities/blechnopsis_orientalis.pdf",
+    "quote": "It is a common pioneer of roadbanks in rainforest areas and can form large colonies."
    },
+   "extraSources": [],
    "distanceM": 972,
    "uncertaintyM": 6,
    "photo": {

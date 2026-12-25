@@ -15,6 +15,7 @@ const walk = startWalk(evidence, {
 const title = document.getElementById('title');
 document.getElementById('start').addEventListener('click', () => {
   title.classList.add('gone');
+  document.body.classList.remove('intro');
   walk.play();
 });
 document.getElementById('start').focus();
