@@ -8,7 +8,16 @@ export const ICONS = {
   cited: '<path d="M2 3h4.5A1.5 1.5 0 0 1 8 4.5V14a1.5 1.5 0 0 0-1.5-1.5H2zM14 3H9.5A1.5 1.5 0 0 0 8 4.5V14a1.5 1.5 0 0 1 1.5-1.5H14z"/>',
   inferred: '<path d="M5.5 6a2.5 2.5 0 1 1 3.6 2.2C8.4 8.6 8 9 8 10"/><circle cx="8" cy="13" r=".5"/>',
   trap: '<path d="M8 1.5 15 14H1z"/><path d="M8 6v4"/><circle cx="8" cy="12" r=".5"/>',
+  sealed: '<rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/>',
 };
+// A card's grade stays sealed until the hearing reveals it.
+export const shownGrade = (plant) => (plant.revealed ? plant.grade : 'sealed');
+export function setRibbon(el, plant) {
+  const g = shownGrade(plant);
+  el.className = `stamp stamp-${g}`;
+  el.innerHTML = `${icon(g)}<span></span>`;
+  el.querySelector('span').textContent = g;
+}
 export const icon = (grade) =>
   `<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[grade]}</svg>`;
 
@@ -40,13 +49,13 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   $('cardCredit').replaceChildren(...(plant.photo ? ['Photo: ', plant.photo.creator, ', ', link(licenceName(plant.photo.licence), plant.photo.licence)] : []));
 
   const stamp = $('cardStamp');
-  stamp.className = `stamp stamp-${plant.grade}`;
-  stamp.innerHTML = `${icon(plant.grade)}<span></span>`;
-  stamp.querySelector('span').textContent = plant.grade;
+  setRibbon(stamp, plant);
 
   $('cardName').textContent = plant.species;
   $('cardFamily').textContent = [plant.vernacular, plant.family].filter(Boolean).join(', ');
-  $('cardReason').textContent = plant.reason[0].toUpperCase() + plant.reason.slice(1) + '.';
+  $('cardReason').textContent = plant.revealed
+    ? plant.reason[0].toUpperCase() + plant.reason.slice(1) + '.'
+    : 'Graded at the hearing. Judge it by its status, location accuracy and source before you keep it.';
   $('cardRole').textContent = plant.role || 'No published role found for this plant.';
   $('cardTags').replaceChildren(...(plant.tags.length ? plant.tags : ['nothing the hearing asks for']).map((t) => {
     const li = document.createElement('li');
@@ -80,8 +89,8 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   } else src.textContent = 'No published source for its role here.';
 
   const add = $('cardAdd');
-  add.textContent = inCase ? 'Remove from case file' : 'Add to case file';
-  add.disabled = !inCase && full;
+  add.textContent = plant.discredited ? 'Discredited at the hearing' : inCase ? 'Remove from case file' : 'Add to case file';
+  add.disabled = plant.discredited || (!inCase && full);
   $('cardFull').hidden = inCase || !full;
   add.onclick = () => {
     if (inCase) { onRemove(); dialog.close(); return; }
@@ -155,9 +164,9 @@ export function renderCaseFile(cards, max, onOpen) {
       const b = document.createElement('button');
       b.className = 'slot';
       b.dataset.gbif = p.gbifId;
-      b.setAttribute('aria-label', `${p.species}, ${p.grade}. Open card`);
+      b.setAttribute('aria-label', `${p.species}, ${p.revealed ? p.grade : 'not yet graded'}. Open card`);
       if (p.photo) b.style.backgroundImage = `url("${p.photo.local || p.photo.url}")`;
-      b.innerHTML = `<span class="badge stamp-${p.grade}">${icon(p.grade)}</span>`;
+      b.innerHTML = `<span class="badge stamp-${shownGrade(p)}">${icon(shownGrade(p))}</span>`;
       b.onclick = () => onOpen(p);
       li.append(b);
     } else li.className = 'slot-empty';

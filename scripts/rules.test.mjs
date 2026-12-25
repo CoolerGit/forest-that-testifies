@@ -33,15 +33,21 @@ test('grades', () => {
   assert.equal(g({ ...near(0.001), coordinateUncertaintyInMeters: 10, media: [cc] }, { ...native, status: 'invasive' }), 'trap');
 });
 
-test('developer attacks the weakest card and the hearing turns on it', () => {
+test('developer attacks weakest first until a card holds', () => {
   const claim = { needs: ['soil', 'canopy'] };
   const obs = { grade: 'observed', distanceM: 50, tags: ['soil'] };
   const cit = { grade: 'cited', distanceM: 400, tags: ['canopy'] };
   const trap = { grade: 'trap', distanceM: 20, tags: ['canopy'] };
+  const inf = { grade: 'inferred', distanceM: 900, tags: ['canopy'] };
   assert.equal(pickAttack([obs, cit, trap]), trap);
-  assert.deepEqual(resolveHearing(claim, [obs, trap]), { attacked: trap, broke: true, won: false, missing: ['canopy'] });
-  const r = resolveHearing(claim, [obs, cit]);
-  assert.equal(r.attacked, cit);
-  assert.equal(r.broke, false);
-  assert.equal(r.won, true);
+
+  const lost = resolveHearing(claim, [obs, trap, inf]);
+  assert.deepEqual(lost.attacks.map((a) => [a.card, a.broke]), [[trap, true], [inf, true], [obs, false]]);
+  assert.equal(lost.won, false);
+  assert.deepEqual(lost.missing, ['canopy']);
+
+  const won = resolveHearing(claim, [obs, cit, trap]);
+  assert.deepEqual(won.attacks.map((a) => a.card), [trap, cit]);
+  assert.equal(won.won, true);
+  assert.equal(resolveHearing(claim, []).won, false);
 });

@@ -39,7 +39,7 @@ export function startWalk(evidence, { onHearing }) {
   const cam = { x: player.x, y: player.y };
   const keys = new Set();
   const puffs = [];
-  let playing = false, cardOpen = false, near = null, t = 0, last = performance.now(), moved = false;
+  let playing = false, paused = false, cardOpen = false, near = null, t = 0, last = performance.now(), moved = false;
 
   // Soft light through the canopy, drawn once and stamped around the screen.
   const light = document.createElement('canvas');
@@ -79,7 +79,7 @@ export function startWalk(evidence, { onHearing }) {
 
   addEventListener('keydown', (e) => {
     const k = e.key.toLowerCase();
-    if (!playing || cardOpen) return;
+    if (!playing || paused || cardOpen) return;
     if (KEYS[k] || k === 'shift') {
       keys.add(k);
       player.target = player.pending = null;
@@ -92,7 +92,7 @@ export function startWalk(evidence, { onHearing }) {
   addEventListener('blur', () => keys.clear());
 
   canvas.addEventListener('pointerdown', (e) => {
-    if (!playing || cardOpen) return;
+    if (!playing || paused || cardOpen) return;
     const [wx, wy] = toWorld(e.clientX, e.clientY);
     const hit = world.plants.find((p) => Math.hypot(p.x - wx, p.y - wy) < 3.2 * SPRITE + 14 / Z);
     if (hit && Math.hypot(hit.x - player.x, hit.y - player.y) < NEAR) return examine(hit);
@@ -117,7 +117,7 @@ export function startWalk(evidence, { onHearing }) {
     const ease = Math.min(1, dt * 10);
     player.vx += ((dx / len) * speed - player.vx) * ease;
     player.vy += ((dy / len) * speed - player.vy) * ease;
-    if (!playing || cardOpen) { player.vx = player.vy = 0; }
+    if (!playing || paused || cardOpen) { player.vx = player.vy = 0; }
     const b = world.bounds;
     player.x = Math.max(b.x0, Math.min(b.x1, player.x + player.vx * dt));
     player.y = Math.max(b.y0, Math.min(b.y1, player.y + player.vy * dt));
@@ -160,7 +160,7 @@ export function startWalk(evidence, { onHearing }) {
   }
 
   function drawPlant(p) {
-    const state = inCase(p) ? 'kept' : examined.has(p.gbifId) ? 'seen' : 'fresh';
+    const state = inCase(p) ? 'kept' : p.discredited || examined.has(p.gbifId) ? 'seen' : 'fresh';
     const isNear = p === near;
     const px = 1 / Z / SPRITE;
     const still = reduced();
@@ -208,7 +208,7 @@ export function startWalk(evidence, { onHearing }) {
   }
 
   function drawPrompt() {
-    if (!near || cardOpen || !playing) return;
+    if (!near || cardOpen || !playing || paused) return;
     const sx = (near.x - cam.x) * Z + W / 2, sy = (near.y - cam.y) * Z + H / 2 - 3.2 * SPRITE * Z * 1.25 - 14;
     const label = coarse ? 'Tap to examine' : 'Examine';
     ctx.font = '600 15px Chillax, sans-serif';
@@ -294,6 +294,9 @@ export function startWalk(evidence, { onHearing }) {
     : 'Walk with WASD or the arrow keys. Hold Shift to run. Press E beside a marked plant.';
 
   return {
+    cards,
+    pause() { paused = true; keys.clear(); player.target = player.pending = null; },
+    resume() { paused = false; syncCase(); canvas.focus(); },
     play() {
       playing = true;
       canvas.focus();

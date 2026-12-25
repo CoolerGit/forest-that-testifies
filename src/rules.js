@@ -51,13 +51,19 @@ export function pickAttack(cards) {
 
 export const breaks = (card) => card.grade === 'trap' || card.grade === 'inferred';
 
-// Play a hand against a claim. Returns which card was attacked, whether it broke, and the verdict.
+// Play a hand against a claim. The developer attacks weakest first and keeps going until a card holds,
+// so every Trap or Inferred card in the hand breaks. Returns the attacks in order and the verdict.
 export function resolveHearing(claim, hand) {
-  if (!hand.length) return { attacked: null, broke: false, won: false, missing: claim.needs };
-  const attacked = pickAttack(hand);
-  const broke = breaks(attacked);
-  const standing = broke ? hand.filter((c) => c !== attacked) : hand;
+  const order = [...hand].sort(
+    (a, b) => GRADES.indexOf(a.grade) - GRADES.indexOf(b.grade) || b.distanceM - a.distanceM,
+  );
+  const attacks = [];
+  for (const card of order) {
+    attacks.push({ card, broke: breaks(card) });
+    if (!breaks(card)) break;
+  }
+  const standing = hand.filter((c) => !breaks(c));
   const covered = new Set(standing.flatMap((c) => c.tags || []));
   const missing = claim.needs.filter((t) => !covered.has(t));
-  return { attacked, broke, won: missing.length === 0, missing };
+  return { attacks, standing, won: hand.length > 0 && missing.length === 0, missing };
 }
