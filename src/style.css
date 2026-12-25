@@ -71,7 +71,7 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 .stamp-observed { background: var(--canopy); color: var(--fern); border-color: var(--fern); }
 .stamp-cited { background: var(--label); color: var(--ink); border-color: var(--ink); }
 .stamp-inferred { background: var(--label); color: var(--laterite); border-color: var(--laterite); border-style: dashed; }
-.stamp-sealed { background: var(--ink); color: var(--label); border-color: var(--rule); }
+.stamp-ungraded { background: var(--ink); color: var(--label); border-color: var(--rule); }
 .stamp-trap { background: var(--laterite); color: var(--paper); border-color: var(--ink); }
 
 /* Evidence card: the specimen-label layer. */
@@ -79,7 +79,7 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 .card::backdrop { background: color-mix(in srgb, var(--ink) 60%, transparent); }
 .card-grid { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: var(--s6); padding: var(--s6); }
 .card-photo { position: relative; }
-.card-photo img, .no-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: var(--canopy); }
+#cardImg, .no-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: var(--canopy); }
 .no-photo { display: grid; place-items: center; padding: var(--s6); text-align: center; color: var(--label); font-weight: 600; }
 .no-photo[hidden] { display: none; }
 .card-photo figcaption { margin-top: var(--s2); font-size: var(--t13); }
@@ -91,6 +91,18 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 .zoom { position: absolute; right: var(--s3); bottom: var(--s3); display: grid; place-items: center; width: 40px; height: 40px; border: var(--border); border-radius: var(--radius); background: var(--label); color: var(--ink); box-shadow: 2px 2px 0 var(--ink); cursor: zoom-in; transition: transform 160ms var(--ease); }
 .zoom:hover { transform: translate(-1px, -1px); }
 .zoom[hidden] { display: none; }
+.thumbs { display: flex; gap: var(--s2); margin-top: var(--s2); padding: 0; list-style: none; overflow-x: auto; }
+.thumb { display: block; width: 52px; height: 52px; padding: 0; border: var(--border); border-radius: 6px; overflow: hidden; cursor: pointer; background: var(--canopy); }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb[aria-current="true"] { outline: 3px solid var(--fern); outline-offset: 1px; }
+.range { display: grid; grid-template-columns: 160px 1fr; gap: var(--s4); align-items: start; margin-top: var(--s4); padding-top: var(--s4); border-top: 1px solid var(--rule); }
+.range[hidden] { display: none; }
+.range-title { font-weight: 600; font-size: var(--t13); }
+.range-map { position: relative; display: grid; grid-template-columns: 1fr 1fr; width: 160px; aspect-ratio: 1; margin-top: 0; border: var(--border); border-radius: 6px; overflow: hidden; background: var(--paper); }
+.range-map > img, .range-dots img { width: 100%; height: 100%; display: block; }
+.range-dots { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; }
+.range-pin { position: absolute; left: 52%; top: 72%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border: 2px solid var(--ink); border-radius: 50%; background: var(--survey); box-shadow: 0 0 0 3px var(--paper); }
+.range-credit { margin-top: var(--s1); font-size: var(--t13); }
 #cardImg { cursor: zoom-in; }
 .lightbox { margin: auto; padding: 0; max-width: 94vw; max-height: 94dvh; background: var(--ink); border: var(--border); border-radius: var(--radius); box-shadow: 8px 8px 0 var(--ink); color: var(--paper); overflow: hidden; }
 .lightbox::backdrop { background: color-mix(in srgb, var(--ink) 85%, transparent); }
@@ -205,7 +217,7 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 
 @media (max-width: 720px) {
   .card-grid { grid-template-columns: 1fr; padding: var(--s4); }
-  .card-photo img, .no-photo { aspect-ratio: 4 / 3; }
+  #cardImg, .no-photo { aspect-ratio: 4 / 3; }
   .binomial { font-size: var(--t31); }
   .hud-place { padding: var(--s2) var(--s3); }
   .place-name { font-size: var(--t16); }

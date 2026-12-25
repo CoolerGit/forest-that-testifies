@@ -50,7 +50,7 @@ export function buildWorld(ev) {
 
   const plants = ev.plants.map((p, i) => {
     const [x, y] = P([p.lon, p.lat]);
-    return { ...p, x, y, phase: i * 1.7 };
+    return { ...p, x, y, phase: i * 1.7, gallery: ev.gallery?.[p.species] || [] };
   });
   const pb = bboxOf(plants.map((p) => [p.x, p.y]), 220);
   const bounds = { x0: pb[0], y0: pb[1], x1: pb[2], y1: pb[3] };

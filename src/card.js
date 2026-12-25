@@ -8,10 +8,10 @@ export const ICONS = {
   cited: '<path d="M2 3h4.5A1.5 1.5 0 0 1 8 4.5V14a1.5 1.5 0 0 0-1.5-1.5H2zM14 3H9.5A1.5 1.5 0 0 0 8 4.5V14a1.5 1.5 0 0 1 1.5-1.5H14z"/>',
   inferred: '<path d="M5.5 6a2.5 2.5 0 1 1 3.6 2.2C8.4 8.6 8 9 8 10"/><circle cx="8" cy="13" r=".5"/>',
   trap: '<path d="M8 1.5 15 14H1z"/><path d="M8 6v4"/><circle cx="8" cy="12" r=".5"/>',
-  sealed: '<rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/>',
+  ungraded: '<rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/>',
 };
-// A card's grade stays sealed until the hearing reveals it.
-export const shownGrade = (plant) => (plant.revealed ? plant.grade : 'sealed');
+// A card's grade stays hidden ("ungraded") until the hearing reveals it.
+export const shownGrade = (plant) => (plant.revealed ? plant.grade : 'ungraded');
 export function setRibbon(el, plant) {
   const g = shownGrade(plant);
   el.className = `stamp stamp-${g}`;
@@ -38,15 +38,69 @@ function link(text, href) {
 const dialog = $('card');
 let current = null;
 
+// The record's own photo, or one borrowed from another Malaysian record of the species.
+export const mainPhoto = (p) => p.photo || p.speciesPhoto || null;
+const src = (shot) => shot.local || shot.url;
+
+// Every photo the card can show: this record first, then the species gallery.
+function shots(plant) {
+  const own = plant.photo ? [{ ...plant.photo, own: true }] : [];
+  const gal = (plant.gallery || []).map((g) => ({ ...g, local: g.gbifId === plant.speciesPhoto?.gbifId ? plant.speciesPhoto.local : undefined }));
+  return [...own, ...gal];
+}
+
+function showShot(plant, shot) {
+  const img = $('cardImg');
+  img.src = src(shot);
+  img.alt = `Photo of ${plant.species}`;
+  const credit = ['Photo: ', shot.creator, ', ', link(licenceName(shot.licence), shot.licence)];
+  if (!shot.own) credit.push('. From ', link(`another record of this species in Malaysia`, `https://www.gbif.org/occurrence/${shot.gbifId}`), shot.place ? ` (${shot.place})` : '');
+  $('cardCredit').replaceChildren(...credit);
+  $('cardZoom').onclick = img.onclick = () => enlarge(plant, shot);
+  for (const t of $('cardThumbs').children) t.firstChild.setAttribute('aria-current', String(t.dataset.url === shot.url));
+}
+
+// Where the species is recorded in Peninsular Malaysia: GBIF occurrence density over GBIF's base map, zoom 6.
+const TILES = [[49, 30], [50, 30], [49, 31], [50, 31]];
+function renderMap(plant) {
+  const box = $('cardMap');
+  box.closest('.range').hidden = !plant.speciesKey;
+  if (!plant.speciesKey) return;
+  box.replaceChildren(...TILES.flatMap(([x, y]) => [
+    Object.assign(document.createElement('img'), { src: `https://tile.gbif.org/3857/omt/6/${x}/${y}@1x.png?style=gbif-light`, alt: '', loading: 'lazy' }),
+  ]));
+  const dots = document.createElement('div');
+  dots.className = 'range-dots';
+  dots.append(...TILES.map(([x, y]) => Object.assign(document.createElement('img'), {
+    src: `https://api.gbif.org/v2/map/occurrence/density/6/${x}/${y}@1x.png?taxonKey=${plant.speciesKey}&style=green.poly&bin=hex&hexPerTile=18`, alt: '', loading: 'lazy',
+  })));
+  const pin = Object.assign(document.createElement('span'), { className: 'range-pin', title: 'Shah Alam Community Forest' });
+  box.append(dots, pin);
+  box.querySelectorAll('img').forEach((i) => { i.onerror = () => { box.closest('.range').hidden = true; }; });
+}
+
 export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   current = { plant, onClose };
   const img = $('cardImg');
-  img.hidden = !plant.photo;
-  $('cardNoPhoto').hidden = !!plant.photo;
-  if (plant.photo) { img.src = plant.photo.local || plant.photo.url; img.alt = `Photo of ${plant.species}`; }
-  $('cardZoom').hidden = !plant.photo;
-  $('cardZoom').onclick = img.onclick = () => enlarge(plant);
-  $('cardCredit').replaceChildren(...(plant.photo ? ['Photo: ', plant.photo.creator, ', ', link(licenceName(plant.photo.licence), plant.photo.licence)] : []));
+  const all = shots(plant);
+  img.hidden = !all.length;
+  $('cardNoPhoto').hidden = !!all.length;
+  $('cardZoom').hidden = !all.length;
+  $('cardThumbs').replaceChildren(...(all.length > 1 ? all : []).map((shot, i) => {
+    const li = document.createElement('li');
+    li.dataset.url = shot.url;
+    const b = Object.assign(document.createElement('button'), { type: 'button', className: 'thumb' });
+    b.setAttribute('aria-label', `Show photo ${i + 1} of ${all.length}`);
+    const t = Object.assign(document.createElement('img'), { src: src(shot), alt: '', loading: 'lazy' });
+    t.onerror = () => li.remove();
+    b.append(t);
+    b.onclick = () => showShot(plant, shot);
+    li.append(b);
+    return li;
+  }));
+  if (all.length) showShot(plant, all[0]);
+  else $('cardCredit').replaceChildren();
+  renderMap(plant);
 
   const stamp = $('cardStamp');
   setRibbon(stamp, plant);
@@ -76,17 +130,17 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   const st = STATUS[plant.status] || STATUS.unknown;
   // Kew backs native or introduced only; invasive and cultivated come from the role source below.
   $('cardStatus').replaceChildren(...(plant.statusSource && ['native', 'introduced'].includes(plant.status) ? [st, ' (', link('Kew World Checklist', plant.statusSource.url), ')'] : [st]));
-  const src = $('cardSource');
+  const srcEl = $('cardSource');
   if (plant.roleSource) {
     const q = document.createElement('q');
     q.textContent = plant.roleSource.quote;
-    src.replaceChildren(link(plant.roleSource.title, plant.roleSource.url), document.createElement('br'), q);
+    srcEl.replaceChildren(link(plant.roleSource.title, plant.roleSource.url), document.createElement('br'), q);
     for (const x of plant.extraSources || []) {
       const eq = document.createElement('q');
       eq.textContent = x.quote;
-      src.append(document.createElement('br'), `For ${x.tags.join(', ')}: `, link(x.title, x.url), document.createElement('br'), eq);
+      srcEl.append(document.createElement('br'), `For ${x.tags.join(', ')}: `, link(x.title, x.url), document.createElement('br'), eq);
     }
-  } else src.textContent = 'No published source for its role here.';
+  } else srcEl.textContent = 'No published source for its role here.';
 
   const add = $('cardAdd');
   add.textContent = plant.discredited ? 'Discredited at the hearing' : inCase ? 'Remove from case file' : 'Add to case file';
@@ -94,7 +148,7 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   $('cardFull').hidden = inCase || !full;
   add.onclick = () => {
     if (inCase) { onRemove(); dialog.close(); return; }
-    const from = (plant.photo ? img : stamp).getBoundingClientRect();
+    const from = (mainPhoto(plant) ? img : stamp).getBoundingClientRect();
     onAdd();
     dialog.close();
     fly(plant, from);
@@ -112,14 +166,14 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
 
 // Full-size photo: show the saved copy at once, swap in the original when it arrives (offline keeps the copy).
 const lightbox = $('lightbox');
-function enlarge(plant) {
+function enlarge(plant, shot) {
   const lb = $('lbImg');
-  lb.src = plant.photo.local || plant.photo.url;
+  lb.src = src(shot);
   lb.alt = `Photo of ${plant.species}, enlarged`;
   const hi = new Image();
   hi.onload = () => { if (lightbox.open) lb.src = hi.src; };
-  hi.src = plant.photo.url;
-  $('lbCredit').replaceChildren(plant.species, ' photographed by ', plant.photo.creator, ', ', link(licenceName(plant.photo.licence), plant.photo.licence));
+  hi.src = shot.url.replace('/medium.', '/original.');
+  $('lbCredit').replaceChildren(plant.species, ' photographed by ', shot.creator, ', ', link(licenceName(shot.licence), shot.licence));
   lightbox.showModal();
   if (!reduced()) lb.animate([{ opacity: 0, transform: 'scale(.92)' }, { opacity: 1, transform: 'none' }], { duration: 200, easing: EASE });
 }
@@ -139,7 +193,7 @@ function fly(plant, from) {
   const to = slot.getBoundingClientRect();
   const ghost = document.createElement('div');
   ghost.className = 'fly';
-  if (plant.photo) ghost.style.backgroundImage = `url("${plant.photo.local || plant.photo.url}")`;
+  if (mainPhoto(plant)) ghost.style.backgroundImage = `url("${src(mainPhoto(plant))}")`;
   Object.assign(ghost.style, { left: `${from.left}px`, top: `${from.top}px`, width: `${from.width}px`, height: `${from.height}px` });
   document.body.append(ghost);
   slot.style.opacity = 0;
@@ -165,7 +219,7 @@ export function renderCaseFile(cards, max, onOpen) {
       b.className = 'slot';
       b.dataset.gbif = p.gbifId;
       b.setAttribute('aria-label', `${p.species}, ${p.revealed ? p.grade : 'not yet graded'}. Open card`);
-      if (p.photo) b.style.backgroundImage = `url("${p.photo.local || p.photo.url}")`;
+      if (mainPhoto(p)) b.style.backgroundImage = `url("${src(mainPhoto(p))}")`;
       b.innerHTML = `<span class="badge stamp-${shownGrade(p)}">${icon(shownGrade(p))}</span>`;
       b.onclick = () => onOpen(p);
       li.append(b);

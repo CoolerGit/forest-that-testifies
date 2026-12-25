@@ -1,6 +1,6 @@
 // Hearing scene: the developer makes a claim, the player presents up to three cards, the rules decide.
 import { resolveHearing } from './rules.js';
-import { setRibbon, shownGrade, icon } from './card.js';
+import { setRibbon, shownGrade, icon, mainPhoto } from './card.js';
 
 const $ = (id) => document.getElementById(id);
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -41,7 +41,8 @@ function cardEl(p, big) {
   el.dataset.gbif = p.gbifId;
   const photo = document.createElement('div');
   photo.className = 'ecard-photo';
-  if (p.photo) photo.style.backgroundImage = `url("${p.photo.local || p.photo.url}")`;
+  const ph = mainPhoto(p);
+  if (ph) photo.style.backgroundImage = `url("${ph.local || ph.url}")`;
   if (big) {
     const rib = document.createElement('p');
     setRibbon(rib, p);

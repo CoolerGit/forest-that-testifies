@@ -1,7 +1,7 @@
 // Builds data/evidence.json (the saved snapshot the game falls back to) and downloads usable photos.
 // Usage: node scripts/build-evidence.mjs   (re-run any time; OSM is cached in data/raw/)
 import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
-import { gradeRecord } from '../src/rules.js';
+import { gradeRecord, usablePhoto } from '../src/rules.js';
 import { insideEdges } from '../src/geo.js';
 
 const SACF_RELATION = 18165254;
@@ -94,7 +94,7 @@ for (const rec of records) {
   const g = gradeRecord(rec, road, role);
   if (g.distanceM > WORLD_M) continue;
   plants.push({
-    gbifId: rec.key, species: rec.species, family: rec.family, vernacular: rec.vernacularName || null,
+    gbifId: rec.key, speciesKey: rec.speciesKey, species: rec.species, family: rec.family, vernacular: rec.vernacularName || null,
     lon: rec.decimalLongitude, lat: rec.decimalLatitude, eventDate: rec.eventDate?.slice(0, 10) || null,
     basisOfRecord: rec.basisOfRecord, recordedBy: rec.recordedBy || null,
     insideForest: insideEdges([rec.decimalLongitude, rec.decimalLatitude], boundaryEdges),
@@ -103,6 +103,38 @@ for (const rec of records) {
     extraSources: role?.extra || [],
     ...g,
   });
+}
+
+// Gallery: up to 5 openly licensed photos of each species from other GBIF records in Malaysia.
+const galleryCache = (await exists('data/raw/gallery.json')) ? JSON.parse(await readFile('data/raw/gallery.json', 'utf8')) : {};
+const sized = (url) => url.replace('/original.', '/medium.');
+const gallery = {};
+for (const p of plants) {
+  if (gallery[p.species]) continue;
+  if (!galleryCache[p.species]) {
+    const q = new URLSearchParams({ taxonKey: p.speciesKey, country: 'MY', mediaType: 'StillImage', limit: 60 });
+    const res = await fetch(`https://api.gbif.org/v1/occurrence/search?${q}`, { headers: UA });
+    galleryCache[p.species] = res.ok ? (await res.json()).results.map((r) => ({ gbifId: r.key, photo: usablePhoto(r.media), place: r.stateProvince || null })).filter((r) => r.photo) : [];
+  }
+  const own = new Set(plants.filter((x) => x.species === p.species).map((x) => x.gbifId));
+  gallery[p.species] = galleryCache[p.species]
+    .filter((r) => !own.has(r.gbifId) && /inaturalist/.test(r.photo.url)) // iNaturalist hosts a medium size; others can be huge
+    .slice(0, 5)
+    .map((r) => ({ gbifId: r.gbifId, place: r.place, url: sized(r.photo.url), licence: r.photo.licence, creator: r.photo.creator }));
+}
+await writeFile('data/raw/gallery.json', JSON.stringify(galleryCache));
+
+// Records without their own photo borrow the first gallery photo, saved locally and labelled as such.
+for (const p of plants) {
+  if (p.photo || !gallery[p.species]?.length) continue;
+  const g = gallery[p.species][0];
+  const file = `public/photos/sp-${g.gbifId}.jpg`;
+  if (!(await exists(file))) {
+    const res = await fetch(g.url, { headers: UA });
+    if (!res.ok) continue;
+    await writeFile(file, Buffer.from(await res.arrayBuffer()));
+  }
+  p.speciesPhoto = { ...g, local: `/photos/sp-${g.gbifId}.jpg` };
 }
 
 // Download each usable photo once so the game works offline.
@@ -121,7 +153,7 @@ const evidence = {
   snapshotDate: new Date().toISOString().slice(0, 10),
   forest: { name: rel.tags.name, osmRelation: SACF_RELATION, tags: rel.tags, edges: boundaryEdges },
   corridor: { osmWay: ROAD_WAY, tags: roadEl.tags, line: road, source: `OpenStreetMap way ${ROAD_WAY}` },
-  trails, water, streams,
+  trails, water, streams, gallery,
   claims: JSON.parse(await readFile('data/claims.json', 'utf8')),
   plants: plants.sort((a, b) => a.distanceM - b.distanceM),
 };
