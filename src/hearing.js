@@ -241,7 +241,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     $('hVText').textContent = result.won
       ? `The panel sides with the forest. Your evidence covered ${list(claim.needs.map(words))}.`
       : `The panel sides with the developer. Nothing left standing showed ${list(result.missing.map(words))}. Find it in the forest and come back.`;
-    say(result.won ? (results.every(Boolean) ? 'This is not over.' : "Fine. You won't be so lucky with the next one.") : 'As I said.', result.won ? 'hit' : 'smug');
+    say(result.won ? (results.every(Boolean) ? 'Three for three. My lawyers will be in touch.' : 'Fine. That one goes to you. The next claim is mine.') : 'As I said. Nothing here worth stopping a road for.', result.won ? 'hit' : 'smug');
     const actions = [];
     const btn = (text, primary, fn) => {
       const b = Object.assign(document.createElement('button'), { className: `btn${primary ? ' btn-primary' : ''}`, textContent: text });
@@ -281,7 +281,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
           : `: nothing in your case file links to it. In the forest, look for ${list(n.elsewhere.slice(0, 3)) || 'other plants'}.`);
         return p;
       }),
-      Object.assign(document.createElement('p'), { className: 'links-note', textContent: 'Paths found by Graphify. They show what a card claims to prove, not whether it will hold.' }),
+      Object.assign(document.createElement('p'), { className: 'links-note', textContent: 'Traced through the case graph built with Graphify. It shows what each card can prove, not whether it will hold.' }),
     );
   }
   $('hNotesBtn').onclick = () => {

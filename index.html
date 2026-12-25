@@ -104,6 +104,10 @@
         <p>Each claim lists what you must show, such as canopy or understory. Pick up to three cards that cover it. The developer attacks your weakest card first and keeps going until one holds. Cards that break leave your case file for good. You win the hearing if the cards still standing cover the whole checklist. Lose, and you can go back to the forest for better evidence.</p>
       </section>
       <section>
+        <h3>The case graph</h3>
+        <p><strong>Graphify</strong> is an open-source tool that builds knowledge graphs. Before the game ships, it reads the case notes behind it, one note for each plant, each kind of evidence and each claim, and links them into one graph. The game uses that graph in two places. On every card, <strong>Connected in the case graph</strong> lists other plants that can prove the same thing. At the hearing, <strong>Field notes</strong> trace a path from the developer's claim, through what it needs, to the cards in your case file. Grades are kept out of the graph, so it can never tell you which cards will hold. <a href="/case-graph.html" target="_blank" rel="noopener noreferrer">Open the case graph</a></p>
+      </section>
+      <section>
         <h3>Credibility</h3>
         <p>You start at 100%. Each card that breaks costs 15 points and each lost hearing costs 10. Your final credibility is printed on the brief. If it reaches 0%, the panel stops listening and the case is over.</p>
       </section>
@@ -178,11 +182,11 @@
     <div class="ending-inner">
       <header class="end-head panel">
         <p class="end-stamp" id="endStamp">Claims rejected</p>
-        <h2 class="end-title" id="endTitle">The forest stands</h2>
-        <p class="end-lede">You answered all three of the developer's claims with real plant records from Shah Alam Community Forest. Below is the brief your evidence makes. Print it, or save it as a PDF.</p>
+        <h2 class="end-title" id="endTitle">The panel sides with the forest</h2>
+        <p class="end-lede">You answered all three of the developer's claims with plant records from Shah Alam Community Forest. Your evidence makes a brief for the panel, with every record and source cited. Want a copy?</p>
         <ul class="end-stats" id="endStats"></ul>
         <div class="h-actions">
-          <button class="btn btn-primary btn-big" id="endPrint" type="button">Print or save the brief</button>
+          <button class="btn btn-primary btn-big" id="endPrint" type="button">Print the brief</button>
           <button class="btn btn-big" id="endAgain" type="button">Play again</button>
         </div>
       </header>
@@ -208,7 +212,7 @@
   <div class="title" id="title">
     <div class="title-card panel">
       <h1>The Forest That Testifies</h1>
-      <p class="title-lede">A road is being built through Shah Alam Community Forest. Walk it before the hearing, and collect the plants that prove what the road would destroy.</p>
+      <p class="title-lede">A road is being built through Shah Alam Community Forest. Walk the forest, collect plant records as evidence, and answer the developer at the hearing.</p>
       <p class="title-fine">Every marked plant is a real GBIF record, placed at the coordinates where someone recorded it.</p>
       <div class="title-actions">
         <button class="btn btn-primary btn-big" id="start">Start walking</button>

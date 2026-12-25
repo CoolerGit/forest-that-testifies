@@ -21,6 +21,6 @@ const edges = g.links
   .filter((e) => nodes[e.source] && nodes[e.target])
   .map((e) => ({ s: e.source, t: e.target, relation: e.relation, confidence: e.confidence }));
 
-await writeFile('data/graph.json', JSON.stringify({ source: 'Graphify (graphifyy), Gemini backend', builtAt: new Date().toISOString().slice(0, 10), nodes, edges }));
+await writeFile('data/graph.json', JSON.stringify({ source: 'Graphify', builtAt: new Date().toISOString().slice(0, 10), nodes, edges }));
 await copyFile('casefile/graphify-out/graph.html', 'public/case-graph.html');
 console.log(`graph: ${Object.keys(nodes).length} nodes, ${edges.length} edges`);

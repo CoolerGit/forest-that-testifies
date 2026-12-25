@@ -244,7 +244,7 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 /* Ending and brief. The brief is the paper layer: square corners, Gambetta, no game chrome. */
 .ending { position: fixed; inset: 0; z-index: 6; overflow: auto; background: radial-gradient(ellipse at 50% 20%, color-mix(in srgb, var(--ink) 40%, transparent), color-mix(in srgb, var(--ink) 88%, transparent)); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 .ending[hidden] { display: none; }
-.ending-inner { max-width: 860px; margin: 0 auto; padding: var(--s8) var(--s4) var(--s12); display: grid; gap: var(--s8); }
+.ending-inner { max-width: 860px; min-height: 100dvh; margin: 0 auto; padding: var(--s8) var(--s4); display: grid; align-content: center; gap: var(--s8); }
 .end-head { padding: var(--s8); display: grid; gap: var(--s4); justify-items: start; }
 .end-stamp { padding: var(--s1) var(--s4); background: var(--fern); color: var(--ink); border: 3px solid var(--ink); border-radius: 6px; font: 700 var(--t20)/1.2 var(--ui); letter-spacing: .08em; text-transform: uppercase; transform: rotate(-4deg); box-shadow: 3px 3px 0 var(--ink); }
 .end-title { font: 700 var(--t49)/1.05 var(--ui); color: var(--paper); }
@@ -253,6 +253,7 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 .end-stats li { display: grid; gap: var(--s1); padding: var(--s3) var(--s4); background: var(--label); color: var(--ink); border: var(--border); border-radius: var(--radius); box-shadow: 2px 2px 0 var(--ink); }
 .end-stats strong { font: 700 var(--t31)/1 var(--ui); }
 .end-stats span { font-size: var(--t13); font-weight: 600; }
+.ending .brief { display: none; } /* the brief exists for print only */
 .brief { padding: var(--s12) var(--s8); background: var(--paper); color: var(--ink); border: var(--border); border-radius: 0; box-shadow: var(--shadow); font: var(--t16)/1.55 var(--label-font); display: grid; gap: var(--s4); }
 .brief h2 { font: italic 400 var(--t39)/1.1 var(--label-font); }
 .brief h3 { margin-top: var(--s4); font: 700 var(--t20)/1.2 var(--ui); }
@@ -274,7 +275,7 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
   html, body { overflow: visible; height: auto; background: white; }
   .ending { position: static; overflow: visible; background: none; backdrop-filter: none; }
   .ending-inner { padding: 0; max-width: none; }
-  .brief { border: 0; box-shadow: none; padding: 0; background: white; }
+  .ending .brief { display: grid; border: 0; box-shadow: none; padding: 0; background: white; }
   .b-card { break-inside: avoid; }
   .brief a::after { content: ' (' attr(href) ')'; font-size: 10px; word-break: break-all; }
 }

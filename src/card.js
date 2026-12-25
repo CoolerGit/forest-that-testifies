@@ -129,7 +129,7 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
       p.append(b, `: also shown by ${words2(l.others)}`);
       return p;
     }),
-    (() => { const p = Object.assign(document.createElement('p'), { className: 'links-note' }); p.append('Links inferred by Graphify from the case notes. ', link('Open the case graph', '/case-graph.html')); return p; })(),
+    (() => { const p = Object.assign(document.createElement('p'), { className: 'links-note' }); p.append('From the case graph built with Graphify. ', link('Open the case graph', '/case-graph.html')); return p; })(),
   ] : []));
   const acc = plant.uncertaintyM == null ? 'accuracy not recorded' : `accurate to ${Math.round(plant.uncertaintyM)} m`;
   $('cardRecord').replaceChildren(link(`GBIF ${plant.gbifId}`, `https://www.gbif.org/occurrence/${plant.gbifId}`),
