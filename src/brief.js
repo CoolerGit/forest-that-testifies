@@ -87,7 +87,7 @@ export function showBrief(evidence, { record, credibility }) {
   root.hidden = false;
   root.scrollTop = 0;
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    $('endStamp').animate([{ transform: 'rotate(-4deg) scale(1.8)', opacity: 0 }, { transform: 'rotate(-4deg)', opacity: 1 }], { duration: 320, delay: 250, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' });
+    $('endStamp').animate([{ transform: 'rotate(-4deg) scale(1.8)', opacity: 0 }, { transform: 'rotate(-4deg)', opacity: 1 }], { duration: 240, delay: 250, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' });
   }
   $('endPrint').focus({ preventScroll: true });
 }

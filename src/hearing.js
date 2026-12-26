@@ -184,7 +184,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     $('hChoose').hidden = true;
     renderTable();
     $('hTable').hidden = false;
-    if (!reduced()) $('hTable').animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }], { duration: 200, easing: EASE });
+    if (!reduced()) $('hTable').animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }], { duration: 240, easing: EASE });
     const claim = claims[index];
     const table = $('hTable');
     const els = () => [...table.querySelectorAll('.ecard')];
@@ -198,7 +198,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
       p.revealed = true;
       const rib = el.querySelector('.stamp');
       setRibbon(rib, p);
-      if (!reduced()) rib.animate([{ transform: 'rotate(-45deg) scale(1.7)', opacity: 0 }, { transform: 'rotate(-45deg)', opacity: 1 }], { duration: 260, easing: EASE });
+      if (!reduced()) rib.animate([{ transform: 'rotate(-45deg) scale(1.7)', opacity: 0 }, { transform: 'rotate(-45deg)', opacity: 1 }], { duration: 240, easing: EASE });
       el.classList.add(`graded-${p.grade}`);
       sfx.stamp();
       await wait(450);
@@ -211,7 +211,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
       if (broke) await burst(card.grade === 'trap' ? 'Not native!' : 'Says who?');
       await say(attackLine(card), broke ? 'point' : 'hit');
       await wait(250);
-      if (!reduced()) el.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-10px) rotate(-2deg)' }, { transform: 'translateX(10px) rotate(2deg)' }, { transform: 'none' }], { duration: 300 });
+      if (!reduced()) el.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-10px) rotate(-2deg)' }, { transform: 'translateX(10px) rotate(2deg)' }, { transform: 'none' }], { duration: 240 });
       await wait(320);
       if (broke) {
         el.classList.add('broken');

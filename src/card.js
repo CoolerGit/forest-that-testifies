@@ -173,9 +173,9 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
       .then(() => { record.classList.remove('teach'); $('cardAdd').focus(); });
   } // autofocus on the button must not scroll the photo away on phones
   if (!reduced()) {
-    dialog.animate([{ opacity: 0.6, transform: 'scale(.97)' }, { opacity: 1, transform: 'none' }], { duration: 120, easing: EASE });
+    dialog.animate([{ opacity: 0.6, transform: 'scale(.97)' }, { opacity: 1, transform: 'none' }], { duration: 160, easing: EASE });
     stamp.animate([{ transform: 'rotate(-45deg) translateX(-110%)' }, { transform: 'rotate(-45deg) translateX(6%)', offset: 0.8 }, { transform: 'rotate(-45deg)' }],
-      { duration: 320, delay: 180, easing: EASE, fill: 'backwards' });
+      { duration: 240, delay: 180, easing: EASE, fill: 'backwards' });
   }
 }
 
@@ -190,7 +190,7 @@ function enlarge(plant, shot) {
   hi.src = shot.url.replace('/medium.', '/original.');
   $('lbCredit').replaceChildren(plant.species, ' photographed by ', shot.creator, ', ', link(licenceName(shot.licence), shot.licence));
   lightbox.showModal();
-  if (!reduced()) lb.animate([{ opacity: 0, transform: 'scale(.92)' }, { opacity: 1, transform: 'none' }], { duration: 200, easing: EASE });
+  if (!reduced()) lb.animate([{ opacity: 0, transform: 'scale(.92)' }, { opacity: 1, transform: 'none' }], { duration: 160, easing: EASE });
 }
 $('lbClose').onclick = () => lightbox.close();
 lightbox.addEventListener('click', (e) => { if (e.target === lightbox || e.target.id === 'lbImg') lightbox.close(); });
@@ -219,7 +219,7 @@ function fly(plant, from) {
   ], { duration: 420, easing: EASE }).finished.then(() => {
     ghost.remove();
     slot.style.opacity = '';
-    slot.animate([{ transform: 'scale(1.18)' }, { transform: 'none' }], { duration: 200, easing: EASE });
+    slot.animate([{ transform: 'scale(1.18)' }, { transform: 'none' }], { duration: 160, easing: EASE });
   });
 }
 
