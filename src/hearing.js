@@ -107,7 +107,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
   function setCred(delta = 0) {
     credibility = Math.max(0, Math.min(100, credibility + delta));
     const bar = $('hCred');
-    bar.style.width = `${credibility}%`;
+    bar.style.transform = `scaleX(${credibility / 100})`;
     bar.classList.toggle('low', credibility < 40);
     $('hCredText').textContent = `${credibility}%`;
     if (delta && !reduced()) bar.parentElement.animate([{ transform: 'translateX(-4px)' }, { transform: 'translateX(4px)' }, { transform: 'none' }], { duration: 240 });

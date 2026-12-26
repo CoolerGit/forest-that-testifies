@@ -37,12 +37,19 @@ export function showBrief(evidence, { record, credibility }) {
   const unique = [...new Map(held.map((p) => [p.gbifId, p])).values()];
   const broke = [...new Map(record.flatMap((r) => r.broke).map((p) => [p.gbifId, p])).values()];
 
-  $('endStats').replaceChildren(...[
-    [`${claims.length} of ${claims.length}`, 'claims rejected'],
-    [`${credibility}%`, 'credibility'],
-    [String(unique.length), unique.length === 1 ? 'record that held' : 'records that held'],
-    [String(broke.length), broke.length === 1 ? 'card broke' : 'cards broke'],
-  ].map(([n, label]) => { const li = el('li'); li.append(el('strong', null, n), el('span', null, label)); return li; }));
+  // The result: credibility as the same meter the hearing used, then the cards that held, photo first.
+  $('endCred').textContent = `${credibility}%`;
+  $('endMeter').style.transform = `scaleX(${credibility / 100})`;
+  $('endMeter').classList.toggle('low', credibility < 40);
+  $('endHeldTitle').textContent = `The evidence that held${broke.length ? `, and ${broke.length} card${broke.length === 1 ? '' : 's'} that broke` : ''}`;
+  $('endCards').replaceChildren(...[...unique, ...broke].map((p) => {
+    const li = el('li', broke.includes(p) ? 'end-card broke' : 'end-card');
+    const ph = p.photo || p.speciesPhoto;
+    const img = el('div', 'end-card-photo');
+    if (ph) img.style.backgroundImage = `url("${ph.local || ph.url}")`;
+    li.append(img, Object.assign(el('em', null, p.species)), el('span', null, broke.includes(p) ? 'Broke' : GRADE[p.grade]));
+    return li;
+  }));
 
   const today = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
   $('briefDate').textContent = today;
