@@ -327,8 +327,8 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 .hud, .snapshot { transition: opacity 200ms var(--ease); }
 .hud-hint { transition: opacity 200ms var(--ease); }
 .title.gone { opacity: 0; pointer-events: none; backdrop-filter: blur(0); -webkit-backdrop-filter: blur(0); }
-.title-card { max-width: 560px; padding: var(--s8); }
-.title h1 { font: 700 var(--t49)/1.05 var(--ui); color: var(--paper); }
+.title-card { max-width: 640px; padding: var(--s8); }
+.title h1 { font: 700 var(--t49)/1.05 var(--ui); color: var(--paper); text-wrap: balance; }
 .title-lede { margin-top: var(--s4); font-size: var(--t20); }
 .title-fine { margin-top: var(--s3); color: var(--label); }
 .title .btn-big { margin-top: var(--s6); }
