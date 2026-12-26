@@ -11,6 +11,7 @@
 <body class="intro">
   <canvas id="world" tabindex="-1" aria-label="Top-down map of Shah Alam Community Forest. Marked plants are real plant records at their recorded positions."></canvas>
   <div class="vignette" aria-hidden="true"></div>
+  <div class="prompt" id="prompt" hidden></div>
 
   <header class="hud hud-place panel">
     <p class="place-name">Shah Alam Community Forest</p>
@@ -23,7 +24,10 @@
   </div>
 
   <p class="hud hud-hint panel" id="hint"></p>
-  <button class="hud hud-guide btn" id="openGuide" type="button">Field guide</button>
+  <div class="hud hud-tools">
+    <button class="btn btn-small" data-sound type="button">Sound on</button>
+    <button class="btn btn-small" id="openGuide" type="button">Field guide</button>
+  </div>
   <div class="hud coach panel" id="coach" data-at="top" hidden role="status"></div>
 
   <section class="hud hud-case panel" aria-label="Case file">
@@ -133,6 +137,7 @@
           <div class="meter"><div id="hCred"></div></div>
           <span id="hCredText"></span>
         </div>
+        <button class="btn" data-sound type="button">Sound on</button>
         <button class="btn" id="hGuide" type="button">Field guide</button>
       </header>
 

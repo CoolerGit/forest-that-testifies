@@ -96,6 +96,7 @@ export function palette() {
   const tok = (n, al = 1) => mix(n, n, 0, al);
   return {
     T, mix, tok,
+    rgb: (a, b, t) => T[a].map((c, i) => Math.round(c + (T[b][i] - c) * t)),
     ground: mix('canopy', 'ink', 0.45),
     speckle: mix('canopy', 'fern', 0.4, 0.35),
     water: mix('ink', 'canopy', 0.45),

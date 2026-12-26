@@ -111,25 +111,20 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   $('cardFamily').replaceChildren(...(plant.malay ? [link(plant.malay.name, plant.malay.url), ' in Malay, '] : []), [plant.vernacular, plant.family].filter(Boolean).join(', '));
   $('cardReason').textContent = plant.revealed
     ? plant.reason[0].toUpperCase() + plant.reason.slice(1) + '.'
-    : 'Graded at the hearing. Judge it by its status, location accuracy and source before you keep it.';
+    : 'Graded at the hearing. Check the clues below before you keep it.';
   $('cardRole').textContent = plant.role || 'No published role found for this plant.';
   $('cardTags').replaceChildren(...(plant.tags.length ? plant.tags : ['nothing the hearing asks for']).map((t) => {
     const li = document.createElement('li');
     li.textContent = t.replaceAll('-', ' ');
     return li;
   }));
-  // Connected evidence from the Graphify case graph.
-  const links = connected(plant.species);
-  const words2 = (xs) => (xs.length <= 3 ? xs.join(', ') : `${xs.slice(0, 3).join(', ')} and ${xs.length - 3} more`);
+  // Connected evidence from the Graphify case graph: one short line per kind of proof, two plants each.
+  const links = connected(plant.species).slice(0, 3);
+  const short = (xs) => (xs.length <= 2 ? xs.join(' and ') : `${xs.slice(0, 2).join(', ')} and ${xs.length - 2} more`);
   $('cardLinks').replaceChildren(...(links.length ? [
     Object.assign(document.createElement('p'), { className: 'links-title', textContent: 'Connected in the case graph' }),
-    ...links.map((l) => {
-      const p = document.createElement('p');
-      const b = Object.assign(document.createElement('strong'), { textContent: l.tag.replaceAll('-', ' ') });
-      p.append(b, `: also shown by ${words2(l.others)}`);
-      return p;
-    }),
-    (() => { const p = Object.assign(document.createElement('p'), { className: 'links-note' }); p.append('From the case graph built with Graphify. ', link('Open the case graph', '/case-graph.html')); return p; })(),
+    ...links.map((l) => Object.assign(document.createElement('p'), { textContent: `Also shows ${l.tag.replaceAll('-', ' ')}: ${short(l.others)}` })),
+    (() => { const p = Object.assign(document.createElement('p'), { className: 'links-note' }); p.append('Built with Graphify. ', link('Open the case graph', '/case-graph.html')); return p; })(),
   ] : []));
   const acc = plant.uncertaintyM == null ? 'accuracy not recorded' : `accurate to ${Math.round(plant.uncertaintyM)} m`;
   $('cardRecord').replaceChildren(link(`GBIF ${plant.gbifId}`, `https://www.gbif.org/occurrence/${plant.gbifId}`),
@@ -175,11 +170,11 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   if (!coached('clues')) {
     const record = dialog.querySelector('.record');
     record.classList.add('teach');
-    coach('clues', $('cardCoach'), { title: 'Read the clues', step: '3 of 4', text: "Its grade stays hidden until the hearing, but the facts below decide it. It will break if its Status says it is not native, if its Record is accurate only to worse than 100 m, or if its Source is missing. A native plant with a source, recorded close to the road, will hold." })
+    coach('clues', $('cardCoach'), { title: 'Read the clues', step: '3 of 4', text: 'A card breaks at the hearing if it is not native, its location is worse than 100 m, or it has no source. The highlighted lines tell you.' })
       .then(() => { record.classList.remove('teach'); $('cardAdd').focus(); });
   } // autofocus on the button must not scroll the photo away on phones
   if (!reduced()) {
-    dialog.animate([{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'none' }], { duration: 220, easing: EASE });
+    dialog.animate([{ opacity: 0.6, transform: 'scale(.97)' }, { opacity: 1, transform: 'none' }], { duration: 120, easing: EASE });
     stamp.animate([{ transform: 'rotate(-45deg) translateX(-110%)' }, { transform: 'rotate(-45deg) translateX(6%)', offset: 0.8 }, { transform: 'rotate(-45deg)' }],
       { duration: 320, delay: 180, easing: EASE, fill: 'backwards' });
   }

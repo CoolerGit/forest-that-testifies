@@ -24,7 +24,7 @@ export function coach(id, box, { title, text, step, button = 'Got it' }) {
     };
     box.replaceChildren(head, body, b);
     box.hidden = false;
-    if (!reduced()) box.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 220, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    if (!reduced()) box.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 140 });
     b.focus({ preventScroll: true });
   });
 }

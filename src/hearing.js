@@ -3,6 +3,7 @@ import { resolveHearing } from './rules.js';
 import { coach } from './coach.js';
 import { fieldNotes } from './graph.js';
 import { mountStage } from './pixelstage.js';
+import { sfx } from './sound.js';
 import { setRibbon, shownGrade, icon, mainPhoto } from './card.js';
 
 const $ = (id) => document.getElementById(id);
@@ -85,7 +86,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     if (reduced()) { line.textContent = text; return Promise.resolve(); }
     return new Promise((resolve) => {
       let i = 0;
-      const tick = setInterval(() => { line.textContent = text.slice(0, ++i); if (i >= text.length) done(); }, 22);
+      const tick = setInterval(() => { line.textContent = text.slice(0, ++i); if (i % 3 === 0 && text[i] !== ' ') sfx.blip(); if (i >= text.length) done(); }, 22);
       const done = () => { clearInterval(tick); line.textContent = text; typing = null; resolve(); };
       typing = { finish: done };
     });
@@ -98,6 +99,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     court.classList.remove('burst', 'shake');
     void court.offsetWidth;
     court.classList.add('burst', 'shake');
+    sfx.shout();
     await wait(750);
     court.classList.remove('burst');
   }
@@ -142,11 +144,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
   function renderTable() {
     const table = $('hTable');
     const slots = [];
-    for (let i = 0; i < HAND; i++) {
-      const p = picked[i];
-      if (p) slots.push(cardEl(p, true));
-      else slots.push(Object.assign(document.createElement('div'), { className: 'ecard-empty', textContent: 'Empty' }));
-    }
+    for (const p of picked) slots.push(cardEl(p, true));
     table.replaceChildren(...slots);
   }
 
@@ -173,10 +171,10 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     renderHand();
     renderNeeds(false);
     root.hidden = false;
-    if (!reduced()) root.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 400, easing: EASE });
+    if (!reduced()) root.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160, easing: EASE });
     root.scrollTop = 0;
     $('hPresent').focus({ preventScroll: true });
-    coach('hearing', $('hCoach'), { title: 'How the hearing works', text: 'Pick up to 3 cards that cover everything in the checklist. When you present, each card shows its real grade. The developer attacks your weakest card first and keeps going until one holds. Every Trap or Inferred card breaks, leaves your case file and costs 15 credibility. Losing a hearing costs 10. At 0% the panel stops listening.' });
+    coach('hearing', $('hCoach'), { title: 'How the hearing works', text: 'Pick up to 3 cards that cover the checklist. Weak cards break, leave your case file and cost credibility. At 0% you lose the case.' });
   }
 
   async function present() {
@@ -186,7 +184,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     $('hChoose').hidden = true;
     renderTable();
     $('hTable').hidden = false;
-    if (!reduced()) $('hTable').animate([{ opacity: 0, transform: 'translateY(30px)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: EASE });
+    if (!reduced()) $('hTable').animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }], { duration: 200, easing: EASE });
     const claim = claims[index];
     const table = $('hTable');
     const els = () => [...table.querySelectorAll('.ecard')];
@@ -202,6 +200,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
       setRibbon(rib, p);
       if (!reduced()) rib.animate([{ transform: 'rotate(-45deg) scale(1.7)', opacity: 0 }, { transform: 'rotate(-45deg)', opacity: 1 }], { duration: 260, easing: EASE });
       el.classList.add(`graded-${p.grade}`);
+      sfx.stamp();
       await wait(450);
     }
 
@@ -219,11 +218,13 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
         el.insertAdjacentHTML('beforeend', '<svg class="crack" viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><path d="M60 -2 L50 30 L64 52 L42 80 L57 104 L40 142 M50 30 L28 42 M42 80 L72 92"/></svg>');
         el.insertAdjacentHTML('beforeend', '<p class="ecard-verdict">Broken</p>');
         card.discredited = true;
+        sfx.crack();
         const at = cards.indexOf(card);
         if (at >= 0) cards.splice(at, 1);
         setCred(-15);
       } else {
         el.classList.add('holds');
+        sfx.hold();
         el.insertAdjacentHTML('beforeend', '<p class="ecard-verdict">Holds</p>');
       }
       await wait(900);
@@ -260,7 +261,8 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
       if (cards.length) btn('Choose other cards', false, () => open(index));
     }
     $('hVActions').replaceChildren(...actions);
-    if (!reduced()) v.animate([{ opacity: 0, transform: 'translateY(16px) scale(.96)' }, { opacity: 1, transform: 'none' }], { duration: 260, easing: EASE });
+    (result.won ? sfx.win : sfx.lose)();
+    if (!reduced()) $('hVStamp').animate([{ opacity: 0, transform: 'rotate(-3deg) scale(1.8)' }, { opacity: 1, transform: 'rotate(-3deg)' }], { duration: 240, easing: EASE });
     actions[0].focus({ preventScroll: true });
     v.scrollIntoView({ block: 'nearest', behavior: reduced() ? 'auto' : 'smooth' });
     busy = false;

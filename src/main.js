@@ -4,6 +4,7 @@ import { startWalk } from './walk.js';
 import { createHearing } from './hearing.js';
 import { icon } from './card.js';
 import { showBrief } from './brief.js';
+import { unlock, isMuted, setMuted } from './sound.js';
 
 await Promise.all([document.fonts.load('600 15px Chillax'), document.fonts.load('italic 39px Gambetta')]).catch(() => {});
 
@@ -33,7 +34,14 @@ for (const id of ['openGuide', 'titleGuide', 'hGuide']) document.getElementById(
 document.getElementById('closeGuide').addEventListener('click', () => guide.close());
 
 const title = document.getElementById('title');
+// Sound toggles (walk HUD and hearing) share one remembered setting.
+const soundBtns = document.querySelectorAll('[data-sound]');
+const paintSound = () => soundBtns.forEach((b) => { b.textContent = isMuted() ? 'Sound off' : 'Sound on'; b.setAttribute('aria-pressed', String(!isMuted())); });
+soundBtns.forEach((b) => b.addEventListener('click', () => { setMuted(!isMuted()); paintSound(); }));
+paintSound();
+
 document.getElementById('start').addEventListener('click', () => {
+  unlock();
   title.classList.add('gone');
   document.body.classList.remove('intro');
   walk.play();
