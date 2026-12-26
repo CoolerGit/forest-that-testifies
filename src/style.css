@@ -158,6 +158,10 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 .controls { display: grid; grid-template-columns: auto 1fr; gap: var(--s2) var(--s4); align-items: center; }
 .controls dt { display: flex; align-items: center; gap: var(--s1); font-weight: 600; font-size: var(--t13); }
 .controls kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; padding: 0 var(--s1); background: var(--ink); color: var(--paper); border-radius: 4px; font: 700 var(--t13)/1 var(--ui); }
+.guide-about { display: grid; gap: var(--s2); width: 100%; font-size: var(--t13); }
+.guide-about hr { border: 0; border-top: 2px solid var(--rule); margin: var(--s2) 0; }
+.guide-about h3 { font-size: var(--t16); }
+.made-by { font-weight: 600; }
 .grades { display: grid; gap: var(--s3); padding: 0; list-style: none; }
 .grades li { display: grid; grid-template-columns: 130px 1fr; gap: var(--s3); align-items: start; }
 .stamp-chip { display: inline-flex; align-items: center; gap: var(--s1); padding: 2px var(--s2); border: 2px solid; border-radius: 6px; font: 700 var(--t13)/1.4 var(--ui); letter-spacing: .08em; text-transform: uppercase; }
