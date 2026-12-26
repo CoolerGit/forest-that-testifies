@@ -395,6 +395,24 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
   .hcard:hover:not(:disabled), .slot:hover, .zoom:hover { outline: 3px solid var(--label); outline-offset: 1px; }
 }
 
+/* Short screens (landscape phones, 200% zoom on a laptop): give the forest back its space. */
+@media (max-height: 520px) {
+  .hud-hint, .place-where, .snapshot { display: none; }
+  .hud-place { right: auto; padding: var(--s2) var(--s3); }
+  .hud-case { flex-wrap: nowrap; width: auto; max-width: calc(100vw - 32px); padding: var(--s2) var(--s3); gap: var(--s2); }
+  .slots li { width: 36px; height: 36px; }
+  #toHearing { white-space: nowrap; padding: var(--s2) var(--s3); font-size: var(--t13); }
+  .hud-tools { bottom: 84px; }
+  .hud-map { display: none; }
+  .hud-tools { top: auto; left: auto; right: var(--s4); width: auto; flex-wrap: nowrap; }
+  .hud-tools .btn-board { flex-basis: auto; }
+  .coach[data-at] { top: var(--s4); bottom: auto; left: var(--s4); right: var(--s4); width: auto; transform: none; max-width: none; }
+}
+
+@media (max-height: 520px) and (max-width: 700px) {
+  .case-count { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
 }
