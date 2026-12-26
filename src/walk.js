@@ -9,8 +9,7 @@ const RUN = 1.6;
 const NEAR = 12; // metres at which a plant can be examined
 const CASE_MAX = 6;
 const MINI = 208;
-const SPRITE = 1.7;
-const ART = 3; // screen pixels per art pixel: the world renders small and scales up with hard edges // player and plant markers drawn larger than life so they read at a glance
+const SPRITE = 1.7; // player and plant markers drawn larger than life so they read at a glance
 const KEYS = { w: [0, -1], arrowup: [0, -1], s: [0, 1], arrowdown: [0, 1], a: [-1, 0], arrowleft: [-1, 0], d: [1, 0], arrowright: [1, 0] };
 const $ = (id) => document.getElementById(id);
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -20,19 +19,16 @@ export function startWalk(evidence, { onHearing }) {
   const world = buildWorld(evidence);
   const pal = palette();
   const canvas = $('world');
-  const ctx = canvas.getContext('2d', { willReadFrequently: true });
+  const ctx = canvas.getContext('2d');
   const mini = $('minimap');
   const mctx = mini.getContext('2d');
-  let W, H, Z, Zl, cw, ch, tiles, mbase;
-  const dpr = 0.5; // minimap drawn at half resolution and scaled up, to match the pixel world
+  let W, H, dpr, Z, tiles, mbase;
 
   function resize() {
-    W = innerWidth; H = innerHeight;
-    cw = Math.ceil(W / ART); ch = Math.ceil(H / ART);
-    canvas.width = cw; canvas.height = ch;
+    W = innerWidth; H = innerHeight; dpr = Math.min(devicePixelRatio || 1, 1.5); // ponytail: 1.5 keeps weak laptops at 60 fps; raise if text looks soft
+    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
     Z = Math.max(1.8, Math.min(3.6, Math.min(W, H) / 300));
-    Zl = Z / ART;
-    tiles = new TileCache(world, pal, Zl, 1);
+    tiles = new TileCache(world, pal, Z, dpr);
     mini.width = mini.height = MINI * dpr;
     mbase = minimapBase(world, pal, MINI, dpr);
   }
@@ -62,31 +58,14 @@ export function startWalk(evidence, { onHearing }) {
 
   const toWorld = (sx, sy) => [cam.x + (sx - W / 2) / Z, cam.y + (sy - H / 2) / Z];
 
-  // Snap every pixel of the frame to a fixed palette mixed from the design tokens. This removes
-  // anti-aliasing, so edges stay crisp like hand-placed pixel art. Results are cached per colour.
-  const PALETTE = [
-    ...[0, 0.12, 0.24, 0.36, 0.48, 0.6, 0.72].map((t) => pal.rgb('canopy', 'fern', t)),
-    pal.rgb('canopy', 'ink', 0.45), pal.rgb('canopy', 'ink', 0.7), pal.rgb('ink', 'ink', 0),
-    pal.rgb('laterite', 'laterite', 0), pal.rgb('laterite', 'ink', 0.3), pal.rgb('laterite', 'canopy', 0.35), pal.rgb('laterite', 'label', 0.3),
-    pal.rgb('ink', 'canopy', 0.45), pal.rgb('survey', 'survey', 0), pal.rgb('survey', 'laterite', 0.4),
-    pal.rgb('label', 'label', 0), pal.rgb('paper', 'paper', 0), pal.rgb('rule', 'rule', 0), pal.rgb('fern', 'fern', 0),
-  ];
-  const snapCache = new Map();
-  function nearest(r, g, b) {
-    let best = 0, bd = Infinity;
-    PALETTE.forEach(([pr, pg, pb], i) => { const d = (r - pr) ** 2 + (g - pg) ** 2 + (b - pb) ** 2; if (d < bd) { bd = d; best = i; } });
-    return PALETTE[best];
-  }
-  function snap() {
-    const img = ctx.getImageData(0, 0, cw, ch), d = img.data;
-    for (let i = 0; i < d.length; i += 4) {
-      const key = (d[i] << 16) | (d[i + 1] << 8) | d[i + 2];
-      let c = snapCache.get(key);
-      if (!c) { c = nearest(d[i], d[i + 1], d[i + 2]); snapCache.set(key, c); }
-      d[i] = c[0]; d[i + 1] = c[1]; d[i + 2] = c[2];
-    }
-    ctx.putImageData(img, 0, 0);
-  }
+  // Soft light through the canopy, drawn once and stamped around the screen.
+  const light = document.createElement('canvas');
+  light.width = light.height = 256;
+  const lg = light.getContext('2d'), grad = lg.createRadialGradient(128, 128, 0, 128, 128, 128);
+  grad.addColorStop(0, pal.tok('paper', 1));
+  grad.addColorStop(1, pal.tok('paper', 0));
+  lg.fillStyle = grad;
+  lg.fillRect(0, 0, 256, 256);
   const inCase = (p) => cards.includes(p);
 
   function examine(p) {
@@ -206,9 +185,9 @@ export function startWalk(evidence, { onHearing }) {
   function drawPlant(p) {
     const state = inCase(p) ? 'kept' : p.discredited || examined.has(p.gbifId) ? 'seen' : 'fresh';
     const isNear = p === near;
-    const px = 1 / Zl / SPRITE;
+    const px = 1 / Z / SPRITE;
     const still = reduced();
-    const bob = state === 'fresh' && !still && Math.sin(t * 3 + p.phase) > 0 ? -1 / Zl : 0; // one art pixel, two frames
+    const bob = state === 'fresh' && !still ? Math.sin(t * 3 + p.phase) * 0.5 : 0; // gentle bob
     ctx.save();
     ctx.translate(p.sx, p.sy + bob);
     ctx.scale(SPRITE, SPRITE);
@@ -228,7 +207,7 @@ export function startWalk(evidence, { onHearing }) {
   }
 
   function drawPlayer() {
-    const px = 1 / Zl / SPRITE / 1.25;
+    const px = 1 / Z / SPRITE / 1.25;
     const moving = Math.hypot(player.vx, player.vy) > 5 && !reduced();
     const bob = moving ? Math.sin(player.step * 1.4) * 0.12 : 0;
     ctx.save();
@@ -290,7 +269,7 @@ export function startWalk(evidence, { onHearing }) {
     const hw = W / 2 / Z, hh = H / 2 / Z;
     const range = tiles.range(cam.x - hw, cam.y - hh, cam.x + hw, cam.y + hh);
     tiles.ensure(range, 3);
-    ctx.setTransform(Zl, 0, 0, Zl, Math.round(cw / 2 - cam.x * Zl), Math.round(ch / 2 - cam.y * Zl));
+    ctx.setTransform(dpr * Z, 0, 0, dpr * Z, Math.round(dpr * (W / 2 - cam.x * Z)), Math.round(dpr * (H / 2 - cam.y * Z)));
     tiles.draw(ctx, range);
 
     for (const p of puffs) {
@@ -302,7 +281,15 @@ export function startWalk(evidence, { onHearing }) {
     }
     drawPlayer();
 
-    snap();
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    for (let i = 0; i < 5; i++) {
+      const span = W + 600, drift = reduced() ? 0 : t * (6 + i);
+      const x = ((((i * 613 - cam.x * Z * 1.15 + drift) % span) + span) % span) - 300;
+      const y = ((((i * 389 - cam.y * Z * 1.15) % (H + 600)) + H + 600) % (H + 600)) - 300;
+      ctx.globalAlpha = 0.07 + 0.03 * Math.sin(t * 0.7 + i);
+      ctx.drawImage(light, x - 220, y - 220, 440, 440);
+    }
+    ctx.globalAlpha = 1;
     drawPrompt();
 
     if (now - hudAt > 120) { hudAt = now; hud(); }
