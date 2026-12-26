@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Forest That Testifies</title>
   <meta name="description" content="Walk Shah Alam Community Forest, collect evidence from real plant records, and defend it at the hearing on the road being built through it.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#12372A">
   <link rel="preload" href="/fonts/chillax-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/gambetta-400i.woff2" as="font" type="font/woff2" crossorigin>
 </head>
@@ -25,6 +27,7 @@
 
   <p class="hud hud-hint panel" id="hint"></p>
   <div class="hud hud-tools">
+    <button class="btn btn-small btn-board" id="openBoard" type="button">Case board</button>
     <button class="btn btn-small" data-sound type="button">Sound on</button>
     <button class="btn btn-small" id="openGuide" type="button">Field guide</button>
   </div>
@@ -116,6 +119,31 @@
         <p>You start at 100%. Each card that breaks costs 15 points and each lost hearing costs 10. Your final credibility is printed on the brief. If it reaches 0%, the panel stops listening and the case is over.</p>
       </section>
       <button class="btn btn-primary" id="closeGuide" type="button">Back to the game</button>
+    </div>
+  </dialog>
+
+  <dialog id="board" class="card board" aria-labelledby="boardTitle">
+    <div class="board-body">
+      <header class="board-head">
+        <h2 id="boardTitle">Case board</h2>
+        <p>Every string here is a link in the case graph that Graphify built from the case notes: each claim, the proof it needs, and the cards in your case file that give it. For a missing link, mark the plants the graph points to and go find them.</p>
+      </header>
+      <div class="board-rows" id="boardRows"></div>
+      <footer class="board-foot">
+        <a href="/case-graph.html" target="_blank" rel="noopener noreferrer">Open the full case graph</a>
+        <button class="btn btn-primary" id="closeBoard" type="button">Back to the forest</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <dialog id="pause" class="card pause" aria-labelledby="pauseTitle">
+    <div class="pause-body">
+      <h2 id="pauseTitle">Paused</h2>
+      <button class="btn btn-primary btn-big" id="pResume" type="button" autofocus>Resume</button>
+      <button class="btn btn-big" id="pBoard" type="button">Case board</button>
+      <button class="btn btn-big" id="pGuide" type="button">Field guide</button>
+      <button class="btn btn-big" data-sound type="button">Sound on</button>
+      <button class="btn btn-big" id="pRestart" type="button">Start over</button>
     </div>
   </dialog>
 

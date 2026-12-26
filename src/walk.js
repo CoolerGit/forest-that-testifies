@@ -50,6 +50,7 @@ export function startWalk(evidence, { onHearing }) {
 
   const cards = [];
   const examined = new Set();
+  let traced = new Set(); // species the case board asked to mark in the forest
   const player = { x: world.spawn[0], y: world.spawn[1], vx: 0, vy: 0, face: 0, step: 0, target: null, pending: null };
   const cam = { x: player.x, y: player.y };
   const keys = new Set();
@@ -193,6 +194,11 @@ export function startWalk(evidence, { onHearing }) {
     ctx.scale(SPRITE, SPRITE);
     const s = isNear ? 1.25 : 1;
     ctx.scale(s, s);
+    if (traced.has(p.species) && !inCase(p) && !p.discredited) {
+      ctx.beginPath(); ctx.arc(0, 0, 4.6, 0, 7);
+      ctx.lineWidth = 5 * px; ctx.strokeStyle = pal.tok('ink'); ctx.stroke();
+      ctx.lineWidth = 2.6 * px; ctx.strokeStyle = pal.tok('fern'); ctx.stroke();
+    }
     ctx.beginPath(); ctx.arc(0.8, 0.9, 3.2, 0, 7); ctx.fillStyle = pal.shadow; ctx.fill();
     ctx.beginPath(); ctx.arc(0, 0, 3.2, 0, 7);
     ctx.fillStyle = state === 'kept' ? pal.tok('fern') : state === 'seen' ? pal.tok('rule') : pal.tok('label');
@@ -213,15 +219,18 @@ export function startWalk(evidence, { onHearing }) {
     ctx.save();
     ctx.translate(player.x, player.y);
     ctx.scale(SPRITE * 1.25, SPRITE * 1.25);
-    ctx.beginPath(); ctx.ellipse(1, 1.2, 3.4, 3.1, 0, 0, 7); ctx.fillStyle = pal.shadow; ctx.fill();
+    // Selection ring at the player's feet: ink, then paper, so it reads on every green and for colour-blind players.
+    ctx.beginPath(); ctx.arc(0, 0, 4.9, 0, 7); ctx.lineWidth = 6 * px; ctx.strokeStyle = pal.tok('ink'); ctx.stroke();
+    ctx.lineWidth = 2.6 * px; ctx.strokeStyle = pal.tok('paper'); ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(1.1, 1.4, 3.8, 3.5, 0, 0, 7); ctx.fillStyle = pal.tok('ink', 0.6); ctx.fill();
     ctx.rotate(player.face);
     ctx.beginPath(); ctx.roundRect(-4.4, -1.7, 2.6, 3.4, 0.8);
-    ctx.fillStyle = pal.tok('laterite'); ctx.fill(); ctx.lineWidth = 1.6 * px; ctx.strokeStyle = pal.tok('ink'); ctx.stroke();
+    ctx.fillStyle = pal.tok('fern'); ctx.fill(); ctx.lineWidth = 1.6 * px; ctx.strokeStyle = pal.tok('ink'); ctx.stroke();
     ctx.scale(1 + bob * 0.3, 1 - bob * 0.3);
     ctx.beginPath(); ctx.arc(0, 0, 3, 0, 7);
-    ctx.fillStyle = pal.tok('paper'); ctx.fill(); ctx.lineWidth = 2 * px; ctx.stroke();
+    ctx.fillStyle = pal.tok('laterite'); ctx.fill(); ctx.lineWidth = 2 * px; ctx.stroke();
     ctx.beginPath(); ctx.arc(0, 0, 1.75, 0, 7);
-    ctx.fillStyle = pal.tok('label'); ctx.fill(); ctx.lineWidth = 0.5; ctx.strokeStyle = pal.tok('laterite'); ctx.stroke();
+    ctx.fillStyle = pal.tok('paper'); ctx.fill(); ctx.lineWidth = 1 * px; ctx.strokeStyle = pal.tok('ink'); ctx.stroke();
     ctx.beginPath(); ctx.arc(0, 0, 1.75 + 0.25, -0.6, 0.6); ctx.lineWidth = 1.2 * px; ctx.strokeStyle = pal.tok('ink'); ctx.stroke();
     ctx.restore();
   }
@@ -243,9 +252,10 @@ export function startWalk(evidence, { onHearing }) {
     mctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     for (const p of world.plants) {
       const [x, y] = mbase.to(p.x, p.y);
-      mctx.fillStyle = inCase(p) ? pal.tok('fern') : examined.has(p.gbifId) ? pal.tok('rule') : pal.tok('label');
-      mctx.fillRect(x - 3, y - 3, 6, 6);
-      mctx.lineWidth = 1; mctx.strokeStyle = pal.tok('ink'); mctx.strokeRect(x - 3, y - 3, 6, 6);
+      const mark = traced.has(p.species) && !inCase(p) && !p.discredited, r = mark ? 5 : 3;
+      mctx.fillStyle = inCase(p) || mark ? pal.tok('fern') : examined.has(p.gbifId) ? pal.tok('rule') : pal.tok('label');
+      mctx.fillRect(x - r, y - r, r * 2, r * 2);
+      mctx.lineWidth = mark ? 2 : 1; mctx.strokeStyle = pal.tok('ink'); mctx.strokeRect(x - r, y - r, r * 2, r * 2);
     }
     const [x, y] = mbase.to(player.x, player.y);
     mctx.beginPath(); mctx.arc(x, y, 5, 0, 7);
@@ -308,6 +318,19 @@ export function startWalk(evidence, { onHearing }) {
 
   return {
     cards,
+    plants: world.plants,
+    get active() { return playing && !paused && !cardOpen; },
+    // Case board trace: mark every plant the Graphify graph links to a missing need.
+    trace(tag, species) {
+      traced = new Set(species);
+      const n = world.plants.filter((p) => traced.has(p.species) && !p.discredited).length;
+      const hint = $('hint');
+      hint.textContent = `Marked ${n} plant${n === 1 ? '' : 's'} the case graph links to ${tag.replaceAll('-', ' ')}. Look for the green rings.`;
+      hint.classList.remove('gone');
+      clearTimeout(this.hintTimer);
+      this.hintTimer = setTimeout(() => hint.classList.add('gone'), 6000);
+      canvas.focus();
+    },
     pause() { paused = true; keys.clear(); player.target = player.pending = null; },
     resume() { paused = false; syncCase(); canvas.focus(); },
     async play() {
