@@ -122,9 +122,8 @@ export function openCard(plant, { inCase, full, onAdd, onRemove, onClose }) {
   const links = connected(plant.species).slice(0, 3);
   const short = (xs) => (xs.length <= 2 ? xs.join(' and ') : `${xs.slice(0, 2).join(', ')} and ${xs.length - 2} more`);
   $('cardLinks').replaceChildren(...(links.length ? [
-    Object.assign(document.createElement('p'), { className: 'links-title', textContent: 'Connected in the case graph' }),
+    Object.assign(document.createElement('p'), { className: 'links-title', textContent: 'Connected evidence' }),
     ...links.map((l) => Object.assign(document.createElement('p'), { textContent: `Also shows ${l.tag.replaceAll('-', ' ')}: ${short(l.others)}` })),
-    (() => { const p = Object.assign(document.createElement('p'), { className: 'links-note' }); p.append('Built with Graphify. ', link('Open the case graph', '/case-graph.html')); return p; })(),
   ] : []));
   const acc = plant.uncertaintyM == null ? 'accuracy not recorded' : `accurate to ${Math.round(plant.uncertaintyM)} m`;
   $('cardRecord').replaceChildren(link(`GBIF ${plant.gbifId}`, `https://www.gbif.org/occurrence/${plant.gbifId}`),

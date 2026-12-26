@@ -325,7 +325,7 @@ export function startWalk(evidence, { onHearing }) {
       traced = new Set(species);
       const n = world.plants.filter((p) => traced.has(p.species) && !p.discredited).length;
       const hint = $('hint');
-      hint.textContent = `Marked ${n} plant${n === 1 ? '' : 's'} the case graph links to ${tag.replaceAll('-', ' ')}. Look for the green rings.`;
+      hint.textContent = `Marked ${n} plant${n === 1 ? '' : 's'} that could show ${tag.replaceAll('-', ' ')}. Look for the green rings.`;
       hint.classList.remove('gone');
       clearTimeout(this.hintTimer);
       this.hintTimer = setTimeout(() => hint.classList.add('gone'), 6000);

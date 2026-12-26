@@ -283,6 +283,7 @@ body { font: 500 var(--t16)/1.45 var(--ui); color: var(--paper); -webkit-font-sm
 .end-cred { display: flex; align-items: center; gap: var(--s3); width: 100%; font-weight: 600; }
 .end-meter { flex: 1; max-width: 320px; }
 .end-cred strong { font: 700 var(--t20)/1 var(--ui); }
+.end-credit { font-size: 11px; color: var(--label); opacity: .75; }
 .end-held-title { font-weight: 600; font-size: var(--t13); }
 .end-cards { display: flex; flex-wrap: wrap; gap: var(--s3); padding: 0; list-style: none; }
 .end-card { width: 112px; display: grid; gap: 2px; background: var(--label); color: var(--ink); border: var(--border); border-radius: var(--radius); overflow: hidden; font-size: var(--t13); }

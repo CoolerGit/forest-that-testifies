@@ -111,8 +111,8 @@
         <p>Each claim lists what you must show, such as canopy or understory. Pick up to three cards that cover it. The developer attacks your weakest card first and keeps going until one holds. Cards that break leave your case file for good. You win the hearing if the cards still standing cover the whole checklist. Lose, and you can go back to the forest for better evidence.</p>
       </section>
       <section>
-        <h3>The case graph</h3>
-        <p><strong>Graphify</strong> is an open-source tool that builds knowledge graphs. Before the game ships, it reads the case notes behind it, one for each plant, each kind of evidence and each claim, and links them into one graph. The <strong>Case board</strong> shows that graph as your case: every claim, the proof it needs and the cards that give it. Pick a missing link and the plants the graph connects to it get green rings in the forest. The same graph powers <strong>Connected in the case graph</strong> on every card and <strong>Field notes</strong> at the hearing. Grades are kept out of the graph, so it never tells you which cards will hold. <a href="/case-graph.html" target="_blank" rel="noopener noreferrer">Open the full case graph</a></p>
+        <h3>The case board</h3>
+        <p>The <strong>Case board</strong> lays out your case: every claim, the proof it needs and the cards that give it. Pick a missing link and the plants that could fill it get green rings in the forest and on the minimap. Each card also lists other plants that prove the same thing, and <strong>Field notes</strong> at the hearing trace the same links. None of this tells you which cards will hold.</p>
       </section>
       <section>
         <h3>Credibility</h3>
@@ -126,11 +126,10 @@
     <div class="board-body">
       <header class="board-head">
         <h2 id="boardTitle">Case board</h2>
-        <p>Every string here is a link in the case graph that Graphify built from the case notes: each claim, the proof it needs, and the cards in your case file that give it. For a missing link, mark the plants the graph points to and go find them.</p>
+        <p>Each claim, the proof it needs, and the cards in your case file that give it. For a missing link, mark the plants that could fill it and go find them.</p>
       </header>
       <div class="board-rows" id="boardRows"></div>
       <footer class="board-foot">
-        <a href="/case-graph.html" target="_blank" rel="noopener noreferrer">Open the full case graph</a>
         <button class="btn btn-primary" id="closeBoard" type="button">Back to the forest</button>
       </footer>
     </div>
@@ -228,6 +227,7 @@
           <button class="btn btn-primary btn-big" id="endPrint" type="button">Print the brief</button>
           <button class="btn btn-big" id="endAgain" type="button">Play again</button>
         </div>
+        <p class="end-credit">Made with Graphify, GBIF, OpenStreetMap and Kew's World Checklist of Vascular Plants.</p>
       </header>
 
       <article class="brief" aria-labelledby="briefTitle">

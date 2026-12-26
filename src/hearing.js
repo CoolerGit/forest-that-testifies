@@ -273,7 +273,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
     const notes = fieldNotes(claims[index].id, cards.map((p) => p.species));
     const box = $('hNotes');
     box.replaceChildren(
-      Object.assign(document.createElement('p'), { className: 'notes-title', textContent: 'Field notes from the case graph' }),
+      Object.assign(document.createElement('p'), { className: 'notes-title', textContent: 'Field notes' }),
       ...notes.map((n) => {
         const p = document.createElement('p');
         p.className = n.inHand.length ? 'note-met' : 'note-gap';
@@ -283,7 +283,7 @@ export function createHearing({ claims, cards, onExit, onFinish }) {
           : `: nothing in your case file links to it. In the forest, look for ${list(n.elsewhere.slice(0, 3)) || 'other plants'}.`);
         return p;
       }),
-      Object.assign(document.createElement('p'), { className: 'links-note', textContent: 'Traced through the case graph built with Graphify. It shows what each card can prove, not whether it will hold.' }),
+      Object.assign(document.createElement('p'), { className: 'links-note', textContent: 'These show what each card can prove, not whether it will hold.' }),
     );
   }
   $('hNotesBtn').onclick = () => {

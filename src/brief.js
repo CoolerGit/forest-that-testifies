@@ -83,7 +83,6 @@ export function showBrief(evidence, { record, credibility }) {
     [`Plant records: GBIF occurrence snapshot of ${date(evidence.snapshotDate)}, every record within 1 km of the road.`],
     ['Native status: ', link('Kew World Checklist of Vascular Plants', 'https://powo.science.kew.org/'), ', distribution in Malaya, read through the GBIF API.'],
     ['Grades are set by fixed rules in the open source code: native status, a published source for the role, location accuracy of 100 m or better, and distance from the road. No AI decides a grade.'],
-    ['Case graph built with ', link('Graphify', 'https://graphify.com'), ' from the case notes; its links are shown in the game as inferred.'],
   ].map((parts) => { const li = el('li'); li.append(...parts); return li; }));
 
   root.hidden = false;
