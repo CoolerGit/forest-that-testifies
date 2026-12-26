@@ -61,9 +61,8 @@ for (const [tag, meaning] of Object.entries(MEANING)) {
 for (const c of ev.claims) {
   await writeFile(`casefile/claims/${c.id}.md`, [
     `# Claim: ${c.id}`, '',
-    `The developer of the road through ${forest('claims')} says: "${c.text}"`, '',
-    `To reject this claim, the evidence must show ${c.needs.map((n) => ev2(n, 'claims')).join(' and ')}.`, '',
-    `Background: ${c.paraphrase}`, `Report: ${c.sources[0]}`,
+    `In the game, the fictional developer of the road through ${forest('claims')} says: "${c.text}"`, '',
+    `To reject this claim, the evidence must show ${c.needs.map((n) => ev2(n, 'claims')).join(' and ')}.`,
   ].join('\n') + '\n');
 }
 

@@ -59,12 +59,10 @@ export function showBrief(evidence, { record, credibility }) {
     const sec = el('section', 'b-claim');
     sec.append(el('h3', null, `Claim ${i + 1}: rejected`));
     const q = el('blockquote', null, c.text);
-    const ctx = el('p', 'b-meta');
-    ctx.append(`${c.paraphrase} `, link('News report', c.sources[0]), '.');
     const need = el('p', null, `To reject it, the evidence had to show ${c.needs.map(words).join(' and ')}. These records held:`);
     const ul = el('ul', 'b-cards');
     ul.append(...record[i].held.map(cardLine));
-    sec.append(q, ctx, need, ul);
+    sec.append(q, need, ul);
     return sec;
   }));
 
@@ -82,6 +80,7 @@ export function showBrief(evidence, { record, credibility }) {
     ['Road: OpenStreetMap way ', link(String(corr.osmWay), `https://www.openstreetmap.org/way/${corr.osmWay}`), `, tagged highway=${corr.tags.highway}.`],
     [`Plant records: GBIF occurrence snapshot of ${date(evidence.snapshotDate)}, every record within 1 km of the road.`],
     ['Native status: ', link('Kew World Checklist of Vascular Plants', 'https://powo.science.kew.org/'), ', distribution in Malaya, read through the GBIF API.'],
+    ["This is a game. The developer, the hearing, the panel and every claim made in it are fictional. They are not based on real events and do not quote or represent any real person, company or government body. Shah Alam Community Forest, the road under construction and the plant records are real, drawn from OpenStreetMap, GBIF and Kew's World Checklist."],
     ['Grades are set by fixed rules in the open source code: native status, a published source for the role, location accuracy of 100 m or better, and distance from the road. No AI decides a grade.'],
   ].map((parts) => { const li = el('li'); li.append(...parts); return li; }));
 
